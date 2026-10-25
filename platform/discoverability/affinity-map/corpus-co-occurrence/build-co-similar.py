@@ -93,7 +93,8 @@ calls = {}  # (term, pid) -> (sim_fn, search_products)
 # statistics graduate from sketch to measurement.
 for sim_dir, search_dir, run in [(C3 / "raw" / "similar", C3 / "raw" / "search", "c3sim"),
                                  (C3 / "raw2" / "similar", C3 / "raw2" / "search", "c3sim2"),
-                                 (C3 / "raw3" / "similar", C3 / "raw3" / "search", "c3sim3")]:
+                                 (C3 / "raw3" / "similar", C3 / "raw3" / "search", "c3sim3"),
+                                 (C3 / "raw4" / "similar", C3 / "raw3" / "search", "c3sim4")]:
     for sf in sorted(search_dir.glob("*.json")):
         term = sf.stem
         try: products = json.loads(sf.read_text()).get("products", [])

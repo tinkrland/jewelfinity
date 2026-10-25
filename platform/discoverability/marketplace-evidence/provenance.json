@@ -935,6 +935,15 @@
    "gating": "unchanged declared gates: titles v3 solimet-checked, attr lift >= 1.25, title count >= 2, sign-to-sign menu-filtered, curated attr map visible in builder",
    "tool": "channel3 API, ~1,180 total calls across all batteries of ~20k available",
    "capture_manifest": "channel3-similar/capture-manifest-3.jsonl + raw3/"
+  },
+  {
+   "name": "channel3 battery 4 + astro-tarot verification 2026-10-25 (run c3sim4-2026-10-25)",
+   "purpose": "owner: continue with a new question - does third-party similarity recover astro-tarot correspondences, or is sign elevation a cross-listing artifact?",
+   "method": "battery 4: 600 similar calls on unseen tarot seeds (up to 45/card; glob matched page-2 search files doubling seed pools, -p2 names normalized); analysis verify-astro-tarot.py: 26,563 tarot-seeded neighbors, 843 sign-title hits, lift vs 20,115-neighbor base rates, themed-share confound metric; family rebuilt with raw4 (1,292 calls, 38,704 neighbors, 481 pairs, 262 edges)",
+   "results": "GD card->sign table NOT recovered: 2/11 top-2 at scale (strength->leo, wheel_of_fortune->sagittarius; justice->libra washed out). Real: card-independent tarot->aquarius audience overlap (median 1.2x, max 2.1x). Cross-listing confound rejected: 0% of sign-name neighbors are tarot-themed products - channel3 clusters the aesthetic space itself. Verdict: no new card->sign edges; prior's restraint (only literal moon->cancer, sun->leo) vindicated. tarot_star->celestial now 1,106 neighbors in the family",
+   "gating": "same declared gates; analysis is a measurement over committed captures, no graph changes beyond the family rebuild",
+   "tool": "channel3 API, ~2,120 total calls of ~20k available",
+   "capture_manifest": "channel3-similar/capture-manifest-4.jsonl + raw4/"
   }
  ],
  "method_notes": "ebay style assignment is deterministic title matching (a listing can match several styles). etsy rows carry their search query. solimet_title_check is a deterministic offline filter flagging stone/plastic terms in titles; false negatives possible (listing photos may show stones). apify free-plan dataset retention is 7 days; these files are the durable snapshot. the skonvirke and scandinavian-modern queries (2026-10-08 follow-up), and the balance pass over the remaining ten styles, are kept as raw listings under style_query organic_modern and are not folded into phrase-frequencies.jsonl, to avoid double-counting that style's bucket.",

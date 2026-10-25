@@ -114,3 +114,21 @@ fusion validation: tarot_star -> celestial 0.408 with prior +
 232x similar; profile-003 surfaces the moon at rank 1 with THREE
 families agreeing in one row (prior via silver's moon facet,
 82x via celestial seeds, 142x via silver seeds).
+
+
+## battery 4 (run c3sim4-2026-10-25): the astro-tarot question
+
+owner: "fair, continue that w a new question then". question: does
+third-party similarity recover the astro-tarot correspondences?
+battery 4: 600 additional /v1/similar calls on unseen tarot seed
+products (up to 45 seeds per card; the capture glob accidentally
+matched page-2 search files, doubling the planned seed pools - more
+data, same gates; -p2 filenames normalized in raw4). total channel3
+usage ~2,120 of ~20k.
+
+the answer lives in corpus-co-occurrence/README.md: GD table not
+recovered (2/11 at scale), generic tarot->aquarius audience overlap
+IS real (1.2x median, card-independent), cross-listing confound
+rejected (0% themed), prior's restraint vindicated. the family
+rebuild with raw4: 1,292 calls, 38,704 neighbors, 481 pairs, 262
+edges; tarot_star->celestial at 1,106 neighbors.

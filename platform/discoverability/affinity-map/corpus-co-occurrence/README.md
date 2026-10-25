@@ -127,10 +127,11 @@ curated, declared attribute map (Stars->celestial, Sterling
 silver/Silver->metal_silver, Gold->metal_gold, Statement->
 special_occasion), with a lift correction against attribute base
 rates (Gold on 40% of products: raw counts are popularity artifacts;
-attr pairs need lift>=1.25). runs c3sim + c3sim2 + c3sim3
+attr pairs need lift>=1.25). runs c3sim + c3sim2 + c3sim3 + c3sim4
 (2026-10-25, owner: "lean into the key", "i have 20k ish free
-keys"): 693 similar calls merged, 20,775 neighbors scanned, 407
-pairs, 191 edges survive the declared gates, menu-
+keys", "continue that w a new question"): 1,292 similar calls
+merged, 38,704 neighbors scanned, 481 pairs, 262 edges survive the
+declared gates, menu-
 filtered, self-similarity reported never emitted. what survives lift
 is correspondence, not base rate: tarot_star->celestial lift 7.88;
 victorian/georgian/edwardian->gold 1.77-2.02 (the antique eras are
@@ -140,3 +141,28 @@ and aesthetic x metal correspondences, measured, which is exactly
 what the physical-axes proposal wanted. loads as (:Term)-
 [:CO_SIMILAR_WITH]->(:Term); suggest() fuses it at 0.175 (opaque
 third-party model corroborates, never dominates).
+
+
+## the astro-tarot question (verify-astro-tarot.py, 2026-10-25)
+
+new question, owner-authorized: does channel3 similarity recover the
+astro-tarot correspondences (the prior encodes only moon->cancer,
+sun->leo via literal facets and refuses the rest)?
+
+answer at scale (batteries 3+4: 21 cards, 26,563 tarot-seeded
+neighbors, 843 sign-title hits):
+- the Golden Dawn card->sign table is NOT recovered: 2/11 cards have
+  the traditional sign in their top-2 lift (strength->leo,
+  wheel->fortune->sagittarius); justice->libra and the battery-3
+  hints wash out under the doubled sample. doctrine is not market
+  structure.
+- what IS in the market: a card-INDEPENDENT tarot->aquarius audience
+  overlap (median 1.2x, up to 2.1x; taurus median 1.0x) - tarot
+  buyers skew aquarius-identified, an audience-level affinity, not a
+  term-term edge; deliberately NOT added to the graph.
+- the cross-listing confound is REJECTED: 0% of the sign-name
+  neighbors are themselves tarot-themed products - the zodiac pieces
+  channel3 clusters next to tarot are plain zodiac jewelry, so the
+  model clusters the aesthetic/market space itself.
+- verdict for the prior: its restraint is vindicated. no new
+  card->sign edges from this evidence.
