@@ -122,12 +122,20 @@ what term projection honestly yields:
 ## the algorithmic-similarity family: channel3 /v1/similar (2026-10-25)
 
 build-co-similar.py projects channel3's cross-retailer nearest-neighbor
-model (run c3sim-2026-10-25, 860 neighbors scanned) onto the phrase
-vocabulary: 17 pairs, menu-filtered, self-similarity reported never
-emitted. the recovered pairs are the story: tarot-to-celestial, the
-astro-tarot correspondences (chariot->leo, strength->taurus,
-magician->aquarius, justice->libra), gothic->tarot_devil - independent
-corroboration of the prior's correspondence structure from product
-images alone. loads as (:Term)-[:CO_SIMILAR_WITH]->(:Term); suggest()
-fuses it at weight 0.175 (between prior and seller - opaque third-
-party model, so it corroborates, never dominates).
+model onto the vocabulary via TWO channels: title phrases and a
+curated, declared attribute map (Stars->celestial, Sterling
+silver/Silver->metal_silver, Gold->metal_gold, Statement->
+special_occasion), with a lift correction against attribute base
+rates (Gold on 40% of products: raw counts are popularity artifacts;
+attr pairs need lift>=1.25). runs c3sim + c3sim2 (2026-10-25, owner:
+"lean into the key"): 247 similar calls merged, 7,387 neighbors
+scanned, 310 pairs, 121 edges survive the declared gates, menu-
+filtered, self-similarity reported never emitted. what survives lift
+is correspondence, not base rate: tarot_star->celestial lift 7.88;
+victorian/georgian/edwardian->gold 1.77-2.02 (the antique eras are
+gold in actual product data); gothic and the tarot cards -> silver
+1.3-2.3 (the witchy aesthetic is silver in the market) - era x metal
+and aesthetic x metal correspondences, measured, which is exactly
+what the physical-axes proposal wanted. loads as (:Term)-
+[:CO_SIMILAR_WITH]->(:Term); suggest() fuses it at 0.175 (opaque
+third-party model corroborates, never dominates).

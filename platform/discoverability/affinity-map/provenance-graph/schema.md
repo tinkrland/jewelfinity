@@ -84,8 +84,11 @@ nothing.
   algorithmic co-similarity, (:Term)-[:CO_SIMILAR_WITH]->(:Term)
   (build-co-similar.py, channel3-similar/, run c3sim-2026-10-25) -
   channel3's cross-retailer nearest-neighbor model projected onto the
-  vocabulary; 17 pairs incl. tarot_star->celestial and the
-  astro-tarot correspondences, independently corroborating the prior - 216 cross-collection products over
+  vocabulary via title + curated attribute channels with a base-rate
+  lift correction (runs c3sim + c3sim2, 7,387 neighbors, 121 edges:
+  tarot_star->celestial lift 7.88; era x metal correspondences
+  victorian/georgian/edwardian->gold, gothic->silver), independently
+  corroborating the prior and grounding the physical-axes proposal - 216 cross-collection products over
   23 themed collections, one brand-asserted cross-term bridge
   (celestial x tarot, aweinspired, family level), the rest gated by
   vocabulary coverage of the brand theme axes (goddess, snake, y2k,

@@ -917,6 +917,15 @@
    "gating": "neighbor titles v3 solimet-checked in build; seeds validated by title match where phrases exist, query_only recorded for phraseless tarot seeds",
    "tool": "channel3 API (search + similar endpoints, key in secrets, recon-then-build authorized by owner)",
    "capture_manifest": "channel3-similar/capture-manifest.json"
+  },
+  {
+   "name": "channel3 battery 2 + attribute projection + lift correction 2026-10-25 (run c3sim2-2026-10-25)",
+   "purpose": "owner: lean into the key as much as helps for build - densify CO_SIMILAR_WITH and mine structured_attributes",
+   "method": "first inventoried attributes over the 1,760 products already captured (free); curated declared attribute map grounded in observed value distributions; battery 2: 53 seed terms (45 + 4 wear-contexts + 4 metals), search limit 30, 5 seeds x similar limit 30, ~320 calls all HTTP 200, raw2/ + capture-manifest-2.jsonl; builder merged both runs (battery 2 supersedes per term+product), title + attribute channels, attr pairs require lift >= 1.25 over the 7,387-neighbor base rate",
+   "results": "310 pairs (was 17), 121 edges survive declared gates; top elevated edges: tarot_star->celestial lift 7.88 count 112; victorian->gold 2.02, georgian/edwardian->gold 1.92/1.77; gothic->silver 1.71, tarot cards silver-dominant (hanged_man 2.31, high_priestess 1.64); ceremony_commitment->gold 1.92. attr base rates: gold .40, silver .28, stars .07, statement .02",
+   "gating": "titles v3 solimet-checked; attribute map curated+declared in builder (vocab changes remain owner-gated); sign-to-sign menu-filtered; lift threshold declared at 1.25",
+   "tool": "channel3 API (search + similar), ~450 total calls of 10k/day default quota",
+   "capture_manifest": "channel3-similar/capture-manifest-2.jsonl + raw2/"
   }
  ],
  "method_notes": "ebay style assignment is deterministic title matching (a listing can match several styles). etsy rows carry their search query. solimet_title_check is a deterministic offline filter flagging stone/plastic terms in titles; false negatives possible (listing photos may show stones). apify free-plan dataset retention is 7 days; these files are the durable snapshot. the skonvirke and scandinavian-modern queries (2026-10-08 follow-up), and the balance pass over the remaining ten styles, are kept as raw listings under style_query organic_modern and are not folded into phrase-frequencies.jsonl, to avoid double-counting that style's bucket.",
