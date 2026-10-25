@@ -926,6 +926,15 @@
    "gating": "titles v3 solimet-checked; attribute map curated+declared in builder (vocab changes remain owner-gated); sign-to-sign menu-filtered; lift threshold declared at 1.25",
    "tool": "channel3 API (search + similar), ~450 total calls of 10k/day default quota",
    "capture_manifest": "channel3-similar/capture-manifest-2.jsonl + raw2/"
+  },
+  {
+   "name": "channel3 battery 3 densification 2026-10-25 (run c3sim3-2026-10-25)",
+   "purpose": "owner: 20k ish free calls available - densify CO_SIMILAR_WITH to measurement grade",
+   "method": "same 53 seed terms, up to 15 seeds per term (page-2 search fetch where validation ran short), /v1/similar limit 30; 671 seeds, 20,775 neighbors scanned; builder dedupe raw3 > raw2 > raw per (term, product_id); page-2 seed-pool lookup bug found and fixed in builder",
+   "results": "407 pairs (was 310), 191 edges (was 121); measured base rates gold .42 / silver .26 / stars .07 / statement .02; tarot_star->celestial 232 neighbors lift 5.39, whole tarot cluster bridges celestial via both channels (moon 82, justice 80, strength 72...); statement cluster emerges (art_deco->special_occasion 6.04); era-x-metal holds (ceremony_commitment->gold 1.96, gothic->silver 1.90); georgian->ceremony_commitment 76 title-channel; fusion validations: tarot_star->celestial 0.408, profile-003 moon rank 1 with three families in one row",
+   "gating": "unchanged declared gates: titles v3 solimet-checked, attr lift >= 1.25, title count >= 2, sign-to-sign menu-filtered, curated attr map visible in builder",
+   "tool": "channel3 API, ~1,180 total calls across all batteries of ~20k available",
+   "capture_manifest": "channel3-similar/capture-manifest-3.jsonl + raw3/"
   }
  ],
  "method_notes": "ebay style assignment is deterministic title matching (a listing can match several styles). etsy rows carry their search query. solimet_title_check is a deterministic offline filter flagging stone/plastic terms in titles; false negatives possible (listing photos may show stones). apify free-plan dataset retention is 7 days; these files are the durable snapshot. the skonvirke and scandinavian-modern queries (2026-10-08 follow-up), and the balance pass over the remaining ten styles, are kept as raw listings under style_query organic_modern and are not folded into phrase-frequencies.jsonl, to avoid double-counting that style's bucket.",

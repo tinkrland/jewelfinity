@@ -75,3 +75,42 @@ what survives lift is REAL correspondence, not base rate:
 run dedupe: battery 2 supersedes battery 1 per (term, product_id).
 seed validation recomputed deterministically from committed search
 responses (title_match / attribute_match for metals / query_only).
+
+
+## battery 3 (run c3sim3-2026-10-25): quota is no constraint
+
+owner 2026-10-25: "i have 20k ish free keys there". battery 3: same
+53 seed terms, up to 15 seed products each (page-2 search fetch
+where validation ran short), /v1/similar limit 30. 671 seeds x 30 =
+20,775 neighbors scanned (was 7,387); total channel3 usage across
+all three batteries ~1,180 calls. raw3/ + capture-manifest-3.jsonl;
+builder dedupes raw3 > raw2 > raw per (term, product_id).
+
+the lift statistics graduate from sketch to measurement (base
+rates on 20,775 neighbors: gold .42, silver .26, stars .07,
+statement .02). 407 pairs, 191 edges survive the declared gates.
+
+findings at measurement grade:
+- tarot_star -> celestial: 232 neighbors (67 title + 165 attribute),
+  lift 5.39. and it is the whole tarot cluster now: moon 82,
+  justice 80 (lift 1.99), strength 72, magician 64, tower 62,
+  temperance 61, sun 56, death 55, devil 51, world 51, hermit 50 -
+  tarot jewelry is VISUALLY STARRY, so a third-party vision model
+  tags Stars on it; title channel independently confirms. the prior's
+  tarot-celestial facet bridge, corroborated in product imagery
+- the statement cluster emerges: art_deco -> special_occasion lift
+  6.04, metal_copper 3.13, tarot_wheel_of_fortune 2.76,
+  organic_modern 2.34, gothic 1.97, retro 1.96 - bold aesthetics
+  are statement necklaces in the market (small counts, low base
+  rate; noted, not over-claimed)
+- era x metal holds at scale: ceremony_commitment -> gold 1.96,
+  egyptian_revival -> gold 1.91, sign_leo -> gold 1.90; gothic ->
+  silver 1.90, sign_libra -> silver 1.97, tarot_hanged_man ->
+  silver 2.46
+- georgian -> ceremony_commitment 76 title-channel (antique
+  wedding) - the strongest pure-title edge in the family
+
+fusion validation: tarot_star -> celestial 0.408 with prior +
+232x similar; profile-003 surfaces the moon at rank 1 with THREE
+families agreeing in one row (prior via silver's moon facet,
+82x via celestial seeds, 142x via silver seeds).

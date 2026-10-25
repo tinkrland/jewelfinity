@@ -127,9 +127,10 @@ curated, declared attribute map (Stars->celestial, Sterling
 silver/Silver->metal_silver, Gold->metal_gold, Statement->
 special_occasion), with a lift correction against attribute base
 rates (Gold on 40% of products: raw counts are popularity artifacts;
-attr pairs need lift>=1.25). runs c3sim + c3sim2 (2026-10-25, owner:
-"lean into the key"): 247 similar calls merged, 7,387 neighbors
-scanned, 310 pairs, 121 edges survive the declared gates, menu-
+attr pairs need lift>=1.25). runs c3sim + c3sim2 + c3sim3
+(2026-10-25, owner: "lean into the key", "i have 20k ish free
+keys"): 693 similar calls merged, 20,775 neighbors scanned, 407
+pairs, 191 edges survive the declared gates, menu-
 filtered, self-similarity reported never emitted. what survives lift
 is correspondence, not base rate: tarot_star->celestial lift 7.88;
 victorian/georgian/edwardian->gold 1.77-2.02 (the antique eras are

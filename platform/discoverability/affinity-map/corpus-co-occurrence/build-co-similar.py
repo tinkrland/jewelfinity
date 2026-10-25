@@ -86,12 +86,22 @@ def attr_terms(p):
 
 # --- collect similar calls across both batteries, run2 supersedes run1
 calls = {}  # (term, pid) -> (sim_fn, search_products)
+# later runs supersede earlier per (term, product_id): raw3 (battery 3)
+# > raw2 > raw. owner 2026-10-25: "i have 20k ish free keys there" -
+# quota is no constraint; battery 3 densified to 15 seeds x 30
+# neighbors (671 seed products, ~20k neighbors), so the lift
+# statistics graduate from sketch to measurement.
 for sim_dir, search_dir, run in [(C3 / "raw" / "similar", C3 / "raw" / "search", "c3sim"),
-                                 (C3 / "raw2" / "similar", C3 / "raw2" / "search", "c3sim2")]:
+                                 (C3 / "raw2" / "similar", C3 / "raw2" / "search", "c3sim2"),
+                                 (C3 / "raw3" / "similar", C3 / "raw3" / "search", "c3sim3")]:
     for sf in sorted(search_dir.glob("*.json")):
         term = sf.stem
         try: products = json.loads(sf.read_text()).get("products", [])
         except Exception: products = []
+        p2 = sf.parent / f"{term}-p2.json"   # battery 3 page-2 seed pool
+        if p2.exists():
+            try: products = products + json.loads(p2.read_text()).get("products", [])
+            except Exception: pass
         for simf in sorted(sim_dir.glob(f"{term}-*-*.json")):
             term2, idx, pid = simf.name[:-5].rsplit("-", 2)
             if term2 != term: continue

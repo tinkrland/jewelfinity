@@ -85,9 +85,11 @@ nothing.
   (build-co-similar.py, channel3-similar/, run c3sim-2026-10-25) -
   channel3's cross-retailer nearest-neighbor model projected onto the
   vocabulary via title + curated attribute channels with a base-rate
-  lift correction (runs c3sim + c3sim2, 7,387 neighbors, 121 edges:
-  tarot_star->celestial lift 7.88; era x metal correspondences
-  victorian/georgian/edwardian->gold, gothic->silver), independently
+  lift correction (runs c3sim/c3sim2/c3sim3, 20,775 neighbors,
+  191 edges: tarot_star->celestial lift 5.39 x 232 neighbors and the
+  whole tarot cluster bridging celestial via both channels; era x
+  metal correspondences at measurement grade; the statement cluster),
+  independently
   corroborating the prior and grounding the physical-axes proposal - 216 cross-collection products over
   23 themed collections, one brand-asserted cross-term bridge
   (celestial x tarot, aweinspired, family level), the rest gated by
