@@ -29,12 +29,17 @@ import { fileURLToPath } from "node:url";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const AM = join(HERE, "..");
 
+// 2026-10-25 rebalance: channel3's algorithmic family (CO_SIMILAR_WITH)
+// enters at 0.175 - third-party, cross-retailer, opaque model, so it
+// corroborates BELOW the prior but ABOVE seller/merch. prior stays the
+// spine. declared priors, not learned - change here, note in README.
 const WEIGHTS = {
-  prior: 0.55,      // the governed structural prior stays the spine
-  seller: 0.20,     // marketplace co-titling, menu-filtered
-  merch: 0.15,      // brand merchandising acts
+  prior: 0.50,      // the governed structural prior stays the spine
+  seller: 0.15,     // marketplace co-titling, menu-filtered
+  merch: 0.10,      // brand merchandising acts
+  similar: 0.175,   // channel3 /v1/similar (run c3sim-2026-10-25)
   curator: 0.025,   // shopmy curator co-endorsement (empty today)
-  popularity: 0.075 // qloo lesson: popularity as prior, sqrt-damped
+  popularity: 0.05  // qloo lesson: popularity as prior, sqrt-damped
 };
 
 const readJsonl = (p) => readFileSync(p, "utf8").split("\n").filter(Boolean).map(JSON.parse);
@@ -42,6 +47,7 @@ const table = JSON.parse(readFileSync(join(AM, "affinity-table.json"), "utf8"));
 const seller = readJsonl(join(AM, "corpus-co-occurrence", "co-occurrence.jsonl"));
 const merch = readJsonl(join(AM, "corpus-co-occurrence", "collection-overlaps.jsonl"));
 const curator = readJsonl(join(AM, "corpus-co-occurrence", "co-curation.jsonl"));
+const similar = readJsonl(join(AM, "corpus-co-occurrence", "co-similar.jsonl"));
 const prevalence = Object.fromEntries(
   readJsonl(join(HERE, "prevalence.jsonl")).map(r => [r.term, r.title_count]));
 
@@ -51,6 +57,7 @@ const MAX = {
   seller: Math.max(...seller.map(r => r.count), 1),
   merch: Math.max(...merch.map(r => r.shared_products), 1),
   curator: Math.max(...curator.map(r => r.shared_count || 0), 1),
+  similar: Math.max(...similar.map(r => r.count), 1),
   prev: Math.max(...Object.values(prevalence), 1)
 };
 const isSign = (t) => t.startsWith("sign_");
@@ -71,6 +78,7 @@ const pairIndex = (rows, val, filt) => {
 const SELLER = pairIndex(seller, null, (r, a, b) => !menuPair(a, b));
 const MERCH = pairIndex(merch, null, (r, a, b) => a && b && a !== b);
 const CURATOR = pairIndex(curator, null, (r, a, b) => a && b);
+const SIMILAR = pairIndex(similar, null, (r, a, b) => a && b);
 
 const PRIOR = new Map(); // neighbor -> [{from, score, shared}]
 for (const t of table.terms)
@@ -112,10 +120,20 @@ function evidence(seeds, candidate) {
       curatorWhy.push(`${r.shared_count} shared curators`);
     }
   }
+  let similarV = 0, similarWhy = [];
+  for (const s2 of seeds) {
+    const hit = SIMILAR.get([s2, candidate].sort().join("|"));
+    if (hit) {
+      const r = hit.rows[0];
+      similarV += norm(r.count, MAX.similar);
+      similarWhy.push(`channel3 deems ${r.count}x similar (${r.exemplars[0]})`);
+    }
+  }
   const pop = Math.sqrt(norm(prevalence[candidate] || 0, MAX.prev));
   return { prior, seller: Math.min(1, sellerV), merch: Math.min(1, merchV),
+           similar: Math.min(1, similarV),
            curator: Math.min(1, curatorV), popularity: pop,
-           priorHits, sellerWhy, merchWhy, curatorWhy };
+           priorHits, sellerWhy, merchWhy, similarWhy, curatorWhy };
 }
 
 function suggest(seeds, topN = 10) {
@@ -134,6 +152,7 @@ function suggest(seeds, topN = 10) {
     }
     why.push(...e.sellerWhy.map(s => `seller: ${s}`));
     why.push(...e.merchWhy.map(s => `merch: ${s}`));
+    why.push(...e.similarWhy.map(s => `similar: ${s}`));
     why.push(...e.curatorWhy.map(s => `curator: ${s}`));
     why.push(`popularity ${e.popularity.toFixed(2)} (${prevalence[cand] || 0} titles)`);
     return { term: cand, name: NAMES[cand], score, evidence: e, why };

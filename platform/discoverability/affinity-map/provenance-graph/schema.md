@@ -78,9 +78,14 @@ nothing.
   (:Term)-[:CO_CURATED_WITH]->(:Term) - is BUILT (build-co-curation.py)
   but empty at search-card depth: 0 co-curated term pairs from 247
   curator-attributed products. gate to non-empty: storefront-level
-  capture of curators' full product lists. a THIRD family exists now:
-  merchandising-act co-membership (build-co-merchandising.py,
-  brand-merchandising-structure/) - 216 cross-collection products over
+  capture of curators' full product lists. a THIRD family exists now: the merchandising-act
+  co-membership family (build-co-merchandising.py,
+  brand-merchandising-structure/), and a FOURTH (2026-10-25):
+  algorithmic co-similarity, (:Term)-[:CO_SIMILAR_WITH]->(:Term)
+  (build-co-similar.py, channel3-similar/, run c3sim-2026-10-25) -
+  channel3's cross-retailer nearest-neighbor model projected onto the
+  vocabulary; 17 pairs incl. tarot_star->celestial and the
+  astro-tarot correspondences, independently corroborating the prior - 216 cross-collection products over
   23 themed collections, one brand-asserted cross-term bridge
   (celestial x tarot, aweinspired, family level), the rest gated by
   vocabulary coverage of the brand theme axes (goddess, snake, y2k,

@@ -908,6 +908,15 @@
     "co-curation.jsonl": "committed",
     "prevalence.jsonl": "derived from the 20 gated corpora, input_hash pinned inside"
    }
+  },
+  {
+   "name": "channel3 algorithmic-similarity family 2026-10-25 (run c3sim-2026-10-25)",
+   "purpose": "owner: fair, do it - build the co-similar family from channel3 /v1/similar after recon showed it helps",
+   "method": "45 seed-term searches + 86 similar calls on title-validated (or query_only tarot) seed products, default-plan quota, throttled, all 131 calls HTTP 200; raw responses + sha256 in channel3-similar/capture-manifest.json; phrase-vocabulary projection of 860 neighbor titles, v3 solimet gate, sign-to-sign menu-filtered, self-similarity reported separately",
+   "results": "17 term pairs; count>=2 edges: georgian->ceremony_commitment (8), edwardian->metal_silver (4), georgian->metal_silver (2), tarot_devil->gothic (2), tarot_star->celestial (2); single-count corroboration of astro-tarot correspondences (chariot->leo, strength->taurus, magician->aquarius, justice->libra, judgement->libra); self-similarity: scorpio 13, celestial 9; suggest() rebalanced to prior .50 / similar .175 / seller .15 / merch .10 / curator .025 / popularity .05",
+   "gating": "neighbor titles v3 solimet-checked in build; seeds validated by title match where phrases exist, query_only recorded for phraseless tarot seeds",
+   "tool": "channel3 API (search + similar endpoints, key in secrets, recon-then-build authorized by owner)",
+   "capture_manifest": "channel3-similar/capture-manifest.json"
   }
  ],
  "method_notes": "ebay style assignment is deterministic title matching (a listing can match several styles). etsy rows carry their search query. solimet_title_check is a deterministic offline filter flagging stone/plastic terms in titles; false negatives possible (listing photos may show stones). apify free-plan dataset retention is 7 days; these files are the durable snapshot. the skonvirke and scandinavian-modern queries (2026-10-08 follow-up), and the balance pass over the remaining ten styles, are kept as raw listings under style_query organic_modern and are not folded into phrase-frequencies.jsonl, to avoid double-counting that style's bucket.",

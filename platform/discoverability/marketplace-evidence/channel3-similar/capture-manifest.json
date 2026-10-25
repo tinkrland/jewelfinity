@@ -1,0 +1,967 @@
+{
+ "run": "c3sim-2026-10-25",
+ "started_utc": "2026-10-25T06:21:46Z",
+ "search_calls": [
+  {
+   "term": "art_deco",
+   "query": "art deco jewelry",
+   "status": 200,
+   "sha256": "5b8274b36726c6eccc3df87731ffd0db704fcb38f52dd6e9d13a490aad1839a4"
+  },
+  {
+   "term": "art_nouveau",
+   "query": "art nouveau jewelry",
+   "status": 200,
+   "sha256": "aafd1b39585bbb56dc7a63d235a9945e4c1fcdd551f6bde3cdddbde061f39f60"
+  },
+  {
+   "term": "biker",
+   "query": "biker jewelry",
+   "status": 200,
+   "sha256": "7c700a34d707f9b76b42ec0b64664331e259ad71c2644612aed7287c95f874e6"
+  },
+  {
+   "term": "brutalist",
+   "query": "brutalist jewelry",
+   "status": 200,
+   "sha256": "675ba6dc5bcb4eb3c0d9b0258f8bded685ae74d41d1543584f828b170fc661db"
+  },
+  {
+   "term": "celestial",
+   "query": "celestial jewelry",
+   "status": 200,
+   "sha256": "3cf3bfaad91ad906b4dc71f3e99c747fbc2eb8f2fedcc48864ec6a098345956f"
+  },
+  {
+   "term": "edwardian",
+   "query": "edwardian jewelry",
+   "status": 200,
+   "sha256": "3020e8b3de4b848b9849017ce8e32a0321ca337728a4abf21cfe2491b9a0e2cf"
+  },
+  {
+   "term": "egyptian_revival",
+   "query": "egyptian revival jewelry",
+   "status": 200,
+   "sha256": "bc9610a16dc24e09797113c50389a122d709eb68884fe8338bb2a694ea2251a3"
+  },
+  {
+   "term": "georgian",
+   "query": "georgian jewelry",
+   "status": 200,
+   "sha256": "2e058bbe559298c07263cbdb97af74d16146b8311c2c46ae70e7948d0843ef40"
+  },
+  {
+   "term": "gothic",
+   "query": "gothic jewelry",
+   "status": 200,
+   "sha256": "a879858b2b6807c427e82452f71a068f09e539e6e84109592891404153135e66"
+  },
+  {
+   "term": "mid_century_modernist",
+   "query": "mid-century modernist jewelry",
+   "status": 200,
+   "sha256": "91ac88bf6b0f68f1202e500b3919a42b48b5bab45c57f624ec197f4332f1ddde"
+  },
+  {
+   "term": "organic_modern",
+   "query": "organic modern jewelry",
+   "status": 200,
+   "sha256": "65091d6801e0e6e6aa80a2d77f117cc868080535100ce3a4c7dae4b7133bcfe7"
+  },
+  {
+   "term": "retro",
+   "query": "retro jewelry",
+   "status": 200,
+   "sha256": "4d90bb7563ba067169721b1749167cf58822e0fa9b84b6831db894b41945476a"
+  },
+  {
+   "term": "sign_aquarius",
+   "query": "aquarius jewelry",
+   "status": 200,
+   "sha256": "8f4f9af37e8c9526ef61856f7c52ad04d09e2e8eeb144520d4769a4afd87be62"
+  },
+  {
+   "term": "sign_aries",
+   "query": "aries jewelry",
+   "status": 200,
+   "sha256": "fc73bd3ff2e2ea611901722055c49cce4e05162320412bb76bd20bb772f218a4"
+  },
+  {
+   "term": "sign_cancer",
+   "query": "cancer jewelry",
+   "status": 200,
+   "sha256": "86c3ba2c4eb419ed709ecd9c4d2c4a557b48c3376a93488eb82c05f7fbef06d3"
+  },
+  {
+   "term": "sign_capricorn",
+   "query": "capricorn jewelry",
+   "status": 200,
+   "sha256": "0b165db820033f1f7f3e042a55565e7007902918f8322140038a3f7e34e3db41"
+  },
+  {
+   "term": "sign_gemini",
+   "query": "gemini jewelry",
+   "status": 200,
+   "sha256": "69c83658dc479262b5b0054b05661afe6f0ff328b2f4beb4311c55bdcab0abe5"
+  },
+  {
+   "term": "sign_leo",
+   "query": "leo jewelry",
+   "status": 200,
+   "sha256": "663d95946f5c7b3e67ac690976a7cd80e300ad5f7b3e112e24f5d1059231783f"
+  },
+  {
+   "term": "sign_libra",
+   "query": "libra jewelry",
+   "status": 200,
+   "sha256": "b2d3ef91f10006912b75dbb31a8d35bf83baee1e77ce7aa63c96b290c4935779"
+  },
+  {
+   "term": "sign_pisces",
+   "query": "pisces jewelry",
+   "status": 200,
+   "sha256": "0d6dcf7226d20e87f09277b6f7d2fd306608733f7f546e6ed6b4fc0ee4b770c8"
+  },
+  {
+   "term": "sign_sagittarius",
+   "query": "sagittarius jewelry",
+   "status": 200,
+   "sha256": "1aefd392f376c0c60b069aece925cdd67d110baa2d3d61c24b9fbe8482955a20"
+  },
+  {
+   "term": "sign_scorpio",
+   "query": "scorpio jewelry",
+   "status": 200,
+   "sha256": "bcf5e5ac020f152901246805c096c32aae7beea4f8a67249460d900678852e99"
+  },
+  {
+   "term": "sign_taurus",
+   "query": "taurus jewelry",
+   "status": 200,
+   "sha256": "b48c0b361b31772900d8b2d7b1b8ba541ff3dc893640a1196c512f3792cae85d"
+  },
+  {
+   "term": "sign_virgo",
+   "query": "virgo jewelry",
+   "status": 200,
+   "sha256": "1612d47e8eb91c4cbd199a4dbc97504dcc7dd53e0a475519121332b875047a2f"
+  },
+  {
+   "term": "tarot_chariot",
+   "query": "the the chariot tarot necklace",
+   "status": 200,
+   "sha256": "550aefeec42a5041f97525e3c87ba26ec0f1ed7a26e500ce6ffa0e20a8cb7b62"
+  },
+  {
+   "term": "tarot_death",
+   "query": "the death tarot necklace",
+   "status": 200,
+   "sha256": "96b10cae3651360919664769684cf65679b3c4a0673557ea39b2d56731af9d82"
+  },
+  {
+   "term": "tarot_devil",
+   "query": "the the devil tarot necklace",
+   "status": 200,
+   "sha256": "cb2b3e62d1a854eab0f2778b065a2b39788c27583646feb5e995b69374bd344c"
+  },
+  {
+   "term": "tarot_empress",
+   "query": "the the empress tarot necklace",
+   "status": 200,
+   "sha256": "bcf1f6473a925c7539789f9692d7f804eb6324e1871c38a8bdfe9d552c4667e7"
+  },
+  {
+   "term": "tarot_fool",
+   "query": "the the fool tarot necklace",
+   "status": 200,
+   "sha256": "a5e2a41ee99bf42ebf455866a12115943b70cc854d758d4ed5dcc0ecf88b4aaf"
+  },
+  {
+   "term": "tarot_hanged_man",
+   "query": "the the hanged man tarot necklace",
+   "status": 200,
+   "sha256": "269eb1476bbed32fab2a6680126a8cea3590c3ccad70a90d21c94bfde563ee13"
+  },
+  {
+   "term": "tarot_hermit",
+   "query": "the the hermit tarot necklace",
+   "status": 200,
+   "sha256": "abf4e7e92797b149d3febfbf2c76f342c65b473060a141bf0630432444ba3a3d"
+  },
+  {
+   "term": "tarot_high_priestess",
+   "query": "the the high priestess tarot necklace",
+   "status": 200,
+   "sha256": "e1945ab08371a8c769e513ec1e791e27237164de3b41470aa9497e39503c0aef"
+  },
+  {
+   "term": "tarot_judgement",
+   "query": "the judgement tarot necklace",
+   "status": 200,
+   "sha256": "a21245771a43e457adcf0224be5a84525b30411d372d012ffa5ec2c99c07da85"
+  },
+  {
+   "term": "tarot_justice",
+   "query": "the justice tarot necklace",
+   "status": 200,
+   "sha256": "7bbfc43c4dc16532324a10cb356e5a2e291725b28100fa31b2132f8879b75615"
+  },
+  {
+   "term": "tarot_lovers",
+   "query": "the the lovers tarot necklace",
+   "status": 200,
+   "sha256": "58d6d4f3953ce50c79fddd8e2fe132f3dc3e4c9999c18acf38ae83c21b8f4ceb"
+  },
+  {
+   "term": "tarot_magician",
+   "query": "the the magician tarot necklace",
+   "status": 200,
+   "sha256": "1da22865c020fa555fa6604afcd78a0897b12fc560e9d2150ef564cb679e2ca8"
+  },
+  {
+   "term": "tarot_moon",
+   "query": "the the moon tarot necklace",
+   "status": 200,
+   "sha256": "dc7e69b6b27356a22d6f07c03067fcb091f92661e1240d9bff475e129f9d54b3"
+  },
+  {
+   "term": "tarot_star",
+   "query": "the the star tarot necklace",
+   "status": 200,
+   "sha256": "3b2f5854d63629178c02d556bfc9989c9bb482f170bd2e2f6cb1fa3c4a4abf43"
+  },
+  {
+   "term": "tarot_strength",
+   "query": "the strength tarot necklace",
+   "status": 200,
+   "sha256": "33bc3a462f93e2bc717335691968a645dbc5e267be84add523062ff3a6ea5acf"
+  },
+  {
+   "term": "tarot_sun",
+   "query": "the the sun tarot necklace",
+   "status": 200,
+   "sha256": "9b82b8cba08e101f18efb35d3125a71b1e5785d781001d3d1dd30387c8cc9d00"
+  },
+  {
+   "term": "tarot_temperance",
+   "query": "the temperance tarot necklace",
+   "status": 200,
+   "sha256": "e08b9df0b8f6711da8a1d76bba59a831e42d46b13126d64f1041f63d29519ef8"
+  },
+  {
+   "term": "tarot_tower",
+   "query": "the the tower tarot necklace",
+   "status": 200,
+   "sha256": "9a65c384b137a7600221c3749418a7b193c2ca66f13602ce095c0387a266bf80"
+  },
+  {
+   "term": "tarot_wheel_of_fortune",
+   "query": "the wheel of fortune tarot necklace",
+   "status": 200,
+   "sha256": "de07907205e75f785958e289e73f7717a4e86241b28d2aaea9b01c6f9f1f6293"
+  },
+  {
+   "term": "tarot_world",
+   "query": "the the world tarot necklace",
+   "status": 200,
+   "sha256": "6d6fb57edbe140296e8fd73afc7ede637b7bca41d4d864bbe9bf6ac56902c586"
+  },
+  {
+   "term": "victorian",
+   "query": "victorian jewelry",
+   "status": 200,
+   "sha256": "e5c89e2aa6bd2eb8556f759e68e14a335994138305b4d13a6f7ddf1c73cf565e"
+  }
+ ],
+ "similar_calls": [
+  {
+   "term": "art_deco",
+   "product_id": "erbwiSC",
+   "seed_title": "Art Deco Style Jewelry Set",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "404c34b85f557dbffd4a0adfdcaa12f7494bca238f82eb4fdbca4e7180c30929"
+  },
+  {
+   "term": "art_deco",
+   "product_id": "VFuoxH8",
+   "seed_title": "ART DECO NECKLACE",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "58925742212fdb206e86eff8a533bfa3a705cea8a3833c8f862cb383561e0483"
+  },
+  {
+   "term": "art_nouveau",
+   "product_id": "5pj2hag",
+   "seed_title": "GeoCUBE Precious Statement necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "1f7329cb42a846d4b5581548ad6b4c41e229eae18510e4f146aa3d096b528ea9"
+  },
+  {
+   "term": "art_nouveau",
+   "product_id": "nIJjKK1",
+   "seed_title": "Art Nouveau Earring",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "bcfe4919e718520935ea998129e73e72aa0f282414a1db190f981a864d624e08"
+  },
+  {
+   "term": "biker",
+   "product_id": "7Ujs1rF",
+   "seed_title": "Biker Jewelry Dog Tag Style Razor Blade Pendant Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "934595567c456edd849e16e727d2f7c525712bb9816d5537a0afbbff4d296cec"
+  },
+  {
+   "term": "biker",
+   "product_id": "6u7Xw4S",
+   "seed_title": "Handcuff Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "0aad125f6f6d42b84b435058505afea1a41becf080e4acaf9d61b7f710888e1e"
+  },
+  {
+   "term": "brutalist",
+   "product_id": "WGhX6gd",
+   "seed_title": "Jewelry",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "46ead8620534e2e45396f360e4572126ec41e7e104433a0ef9c4d546b88122b4"
+  },
+  {
+   "term": "brutalist",
+   "product_id": "Ceuugeu",
+   "seed_title": "jewelry set",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "f0258805ce6948087957c46af0c89ef5581d8c43e7766818d377f05854956fbd"
+  },
+  {
+   "term": "celestial",
+   "product_id": "4VHGTL8",
+   "seed_title": "Celestial Moon & Star Charm Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "07026541987d3e2f18d388d41f0424e0c070f2ab8ebda54d82ce6bc01610c2d6"
+  },
+  {
+   "term": "celestial",
+   "product_id": "JOvUFN1",
+   "seed_title": "Night Sky Necklace Set",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "50980736596c6bbfcd4b54859583fb0fd286b74db857936a7a78d469710a4f01"
+  },
+  {
+   "term": "edwardian",
+   "product_id": "23UBoRu",
+   "seed_title": "Antique Edwardian Pendant Brooch Peridot Seed Pearls Jewelry",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "f9ea3f7aaa8c97b85ba11c640f9bd3fe7831c70acaa0145e008c995f5242c3b8"
+  },
+  {
+   "term": "edwardian",
+   "product_id": "VYVsQCs",
+   "seed_title": "Edwardian Gia Certified Saltwater Pearl & Old Euro Cut Diamond Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "f0a8f48a8fcfab378524654debb145daf460027baf3efaa292e6825b506def0e"
+  },
+  {
+   "term": "egyptian_revival",
+   "product_id": "Ifo5yMn",
+   "seed_title": "Egyptian Revival Scarab Multi-Stone Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "3e01668617acb67591e688fab2a4eb7c1a713985d7b52ab679ff3f3f8ec60600"
+  },
+  {
+   "term": "egyptian_revival",
+   "product_id": "2Q4fKbM",
+   "seed_title": "Sacred Scarab Amulet Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "8c193e7bb92d9f39ec7b597488d79937af2c3a91a3527c860da68e9bb16164bf"
+  },
+  {
+   "term": "georgian",
+   "product_id": "708bUIQ",
+   "seed_title": "Georgian Diamond Ring",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "b74430039a684dc3f85f38fc50725d7c71fcaaf50ab7ea0ee2d9e97b307bd7e7"
+  },
+  {
+   "term": "georgian",
+   "product_id": "bvAahmB",
+   "seed_title": "Georgian 15k Gold Sugarloaf Garnet Ring",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "767644220e2e303a523b59dd34b5fe3ddad7aff47ddf0934986bcd9914adf7b6"
+  },
+  {
+   "term": "gothic",
+   "product_id": "PJJaB5D",
+   "seed_title": "Petite Gothic Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "bca6c6794c8568729b667e68f50d1706dbeaf754e5f8118c1782ec9813e3012c"
+  },
+  {
+   "term": "gothic",
+   "product_id": "s1ZkaMI",
+   "seed_title": "Gothic Pendant Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "3e8c47fb475fa63e1548dc370173b8dea42fe462d5d06295a50a97e77833e7e6"
+  },
+  {
+   "term": "mid_century_modernist",
+   "product_id": "eE4rhla",
+   "seed_title": "Modernist Jewellery Set",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "78ca5b1896bd2352c94c90c89b14947818f472bd7e7a8ec886ccf340e01c07e4"
+  },
+  {
+   "term": "organic_modern",
+   "product_id": "uKm84DS",
+   "seed_title": "Sea Harmony Jewelry",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "4c3e3af7bfdf1da61de8dcf7e67afe74efe54e43d28f56bae11bee82dd29c07a"
+  },
+  {
+   "term": "organic_modern",
+   "product_id": "sXpmoe8",
+   "seed_title": "Iridescent Dragonfly Jewelry",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "68b4449e66b6848f85d3476d6b8e0e441e897af856628dca97f8f4c6e979cf24"
+  },
+  {
+   "term": "retro",
+   "product_id": "sSaHSRQ",
+   "seed_title": "Retro Fashion Jewelry Set",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "bbc8a3c534fdf3a725296b49d0dd8662c05046bf3817629c2bacd680356f2df7"
+  },
+  {
+   "term": "retro",
+   "product_id": "30WqKMy",
+   "seed_title": "Retro Heart Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "39284deaf4ab43804d1647acb3ad8fef2d5daf7b838855657bfa36e0b4ff52ea"
+  },
+  {
+   "term": "sign_aquarius",
+   "product_id": "xWAwrUI",
+   "seed_title": "Aquarius Black For Men Pour Homme Gift Set",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "eea72ef8513adb46b3b45949cf8ececb73c2d0275e24e9a9a893280412b51ae6"
+  },
+  {
+   "term": "sign_aquarius",
+   "product_id": "egEPeiv",
+   "seed_title": "Aquarius Glitter Puzzle, Grinch Stole Christmas",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "6d336f7db0213c2b41e64e47aa28df296e33bc4969db040eaa9be03a32c9c1a8"
+  },
+  {
+   "term": "sign_aries",
+   "product_id": "z4Vnub3",
+   "seed_title": "Aries Zodiac Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "f7ae12b55fb471a5ba1287306902fe7c9ca3badcaf56ddd7bfc40d5a367f2862"
+  },
+  {
+   "term": "sign_aries",
+   "product_id": "lGTtVU3",
+   "seed_title": "Aries Pearl Charm Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "11de185d72206ecfb2a9895216ba52945a76f406bc170d8d2da4c2d9f230fec9"
+  },
+  {
+   "term": "sign_cancer",
+   "product_id": "mImkXMP",
+   "seed_title": "Cancer Pearl Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "98d6aef3ecdb1e9ab1f63d01296c8545a4e33dc35b8d1cceb80173e49194ad85"
+  },
+  {
+   "term": "sign_cancer",
+   "product_id": "3mFPpaT",
+   "seed_title": "Cancer Symbol Bracelet \u2013 Rellery",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "64e00eb91e79de7058de605c44e7f3790d99467abcf91f8ed6b8241a63ccefc0"
+  },
+  {
+   "term": "sign_capricorn",
+   "product_id": "X9H42r4",
+   "seed_title": "Capricorn Zodiac Necklace with Diamonds in 10K Yellow Gold",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "0df23d3661853acc340aaf5789c87d596ce42e28c1e73dad7bac82af3210efb3"
+  },
+  {
+   "term": "sign_capricorn",
+   "product_id": "MNR1If7",
+   "seed_title": "Capricorn Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "20eaa60d191cb2a226734ab26811cba568ccdd3690b1e3b064d7c14fc712ce0d"
+  },
+  {
+   "term": "sign_gemini",
+   "product_id": "N0nPtMO",
+   "seed_title": "Gemini Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "517e620060a4a4a5c761ca1696ab559b7619d88ba86b7706a2ba2d3a06c0ce0e"
+  },
+  {
+   "term": "sign_gemini",
+   "product_id": "NKx6O7U",
+   "seed_title": "Gemini Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "4408c4dd885b402ef2e913769be2fb8d0d48fbed285ecc950dabc7d9ca1f9476"
+  },
+  {
+   "term": "sign_leo",
+   "product_id": "Sv4Es6m",
+   "seed_title": "Leo Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "b7bd2912ab0770f3dc6ccc689505f4cdab04a9227e97b0802a58227abe744ce3"
+  },
+  {
+   "term": "sign_libra",
+   "product_id": "BdtEphZ",
+   "seed_title": "Libra Lapis Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "e60fed3609d994299cacb842240317b243e1ef699f3f3b8cb7b395bad7b42b8a"
+  },
+  {
+   "term": "sign_pisces",
+   "product_id": "3EbJnB8",
+   "seed_title": "Pisces Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "cc0f9a292df9c379edd4e759cbf433b428a78e467a377972ba7200ff9b629244"
+  },
+  {
+   "term": "sign_pisces",
+   "product_id": "nEgTk3J",
+   "seed_title": "Pisces Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "403a8a9be525a3cc4ab46f0b19fc1e07871e5857b260fab65dbffcb5e39312da"
+  },
+  {
+   "term": "sign_sagittarius",
+   "product_id": "cpZCeB2",
+   "seed_title": "Sagittarius Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "6b9939a2c2c6735cc589feeaaf1a0815a5ce430e887b97bbd6a9975df28c1ff5"
+  },
+  {
+   "term": "sign_sagittarius",
+   "product_id": "JDLytjw",
+   "seed_title": "Bling Jewelry Astrology Horoscope Sagittarius Sign Pendant Necklace .925 Sterling Silver",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "effca770fb8c962f74df8cf7a2ff342a862a5090e102317a933431d14623e843"
+  },
+  {
+   "term": "sign_scorpio",
+   "product_id": "mpRs1hx",
+   "seed_title": "Scorpio Zodiac Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "c446673692a6df0607d65c101a6419802af7fb989f0740dc5abd4c31bc94ba56"
+  },
+  {
+   "term": "sign_scorpio",
+   "product_id": "7T65cMA",
+   "seed_title": "Scorpio Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "404ecb28dd303b495d50b10879790bc9fe5a8138ad7932d97eff5c51abc6fd3c"
+  },
+  {
+   "term": "sign_taurus",
+   "product_id": "gHU1XyB",
+   "seed_title": "Taurus Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "88c47598b973ca2167041ddf991c37b84ce817fb12bb4bfee2b30d28f2ef107a"
+  },
+  {
+   "term": "sign_taurus",
+   "product_id": "tMscG7h",
+   "seed_title": "Taurus Amulet",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "911a83eea00dbe21fcc86b92edfee40ca38dd4de2b1cb07f8505586ba19fa594"
+  },
+  {
+   "term": "sign_virgo",
+   "product_id": "1FyO9SC",
+   "seed_title": "Virgo Zodiac Pendant Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "768f6192fd5c974e99c812331e9a3c077ba54832ba5ddd0304d6dcfd6d3f6883"
+  },
+  {
+   "term": "sign_virgo",
+   "product_id": "ZzHJJiL",
+   "seed_title": "Virgo Zodiac Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "1109faad89d11ff53acdb2abd0878bd88f70efbd2f4dae55b7012905a2da3bfa"
+  },
+  {
+   "term": "tarot_chariot",
+   "product_id": "3eTSSUE",
+   "seed_title": "Tarot Card Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "05687f4ed550d8d76d5b8d7fb577cf7b3f5ba1684506910a6e3a7e1eb669cad5"
+  },
+  {
+   "term": "tarot_chariot",
+   "product_id": "iRqtOTe",
+   "seed_title": "Tarot Card Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "c034d7c0e0bb3f2b485600b809ede2eb5b3856ec30067feb395876450a36f7d2"
+  },
+  {
+   "term": "tarot_death",
+   "product_id": "7tkXQIf",
+   "seed_title": "Death Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "1485fc6d4c0f7b1eee63aefc58f010fafcb80d9eaac04b0a0563d2c3fceb343a"
+  },
+  {
+   "term": "tarot_death",
+   "product_id": "Dn4GtAH",
+   "seed_title": "Tarot Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "4ed4e056161b1f3f3decd109abaf6de8b80875864c85157c0ee46f923406b211"
+  },
+  {
+   "term": "tarot_devil",
+   "product_id": "j8u0hA9",
+   "seed_title": "Tarot Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "701ac1418bdde3fdafa0e3c2a57c64acbb79faada8b167b4654f46f2833c8b0b"
+  },
+  {
+   "term": "tarot_devil",
+   "product_id": "mjiPD4q",
+   "seed_title": "A Dark Song Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "07bd2019ea10ee75b2786d9e65d4af07291251b62ec427abbd2dc79f499e2f2c"
+  },
+  {
+   "term": "tarot_empress",
+   "product_id": "pMB03ya",
+   "seed_title": "The Empress Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "fa02fca5207f86c824e6b4b5e2b65a401e8990f622fc4784cf4e0cb7294ed697"
+  },
+  {
+   "term": "tarot_empress",
+   "product_id": "bwvNfGF",
+   "seed_title": "Tarot Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "d1239df88a5846722fb857bc358ec389bcd60698d666d407a7de3bd390a275fb"
+  },
+  {
+   "term": "tarot_fool",
+   "product_id": "pL5GECH",
+   "seed_title": "The Fool I. Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "57e40761174682cc74cc0abfcaa8276f05b69455b2d54bbb8c725f4ab4d05746"
+  },
+  {
+   "term": "tarot_fool",
+   "product_id": "7wF45Aj",
+   "seed_title": "The Fool II Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "ab3115c7e4655c32a761712235f9a9e5e72fa18d194fdee3f8e6715ac30e220d"
+  },
+  {
+   "term": "tarot_hanged_man",
+   "product_id": "4dV5OAc",
+   "seed_title": "The Hanged One Tarot Card Necklace",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "7a0d05c8a818defcc4394900aaa2c50363dd8c57f697988329c0ded5924f934b"
+  },
+  {
+   "term": "tarot_hanged_man",
+   "product_id": "k7WeP5h",
+   "seed_title": "Sterling Silver The Hanged Man Tarot Card Pendant",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "2c355d75a3b7c8cb1335b84d4aeeec695c1d78622282a9dcf75c181537712027"
+  },
+  {
+   "term": "tarot_hermit",
+   "product_id": "C09vLRN",
+   "seed_title": "The Hermit Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "4e045e7fb09dfd4fe54cb21ceffdc4bbe67d6e28cfefa62f1f5896a89f97977d"
+  },
+  {
+   "term": "tarot_hermit",
+   "product_id": "kMPwNUA",
+   "seed_title": "14k Yellow Gold The Hermit Tarot Card Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "85c493f06146671029a3a06253278b17bad93f995741f52cf3b5265070aa4643"
+  },
+  {
+   "term": "tarot_high_priestess",
+   "product_id": "L6SYVO4",
+   "seed_title": "The High Priestess Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "f9fcdd7c3c9396d4f29347222c02133188b3cadcc6cea9b9ffa6962d4f4fc267"
+  },
+  {
+   "term": "tarot_high_priestess",
+   "product_id": "Pp8tZfK",
+   "seed_title": "Tarot Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "e82f4f28a78e55e7f0139007e6285e771a0855d1a2f838930a9b7516ee422235"
+  },
+  {
+   "term": "tarot_judgement",
+   "product_id": "SlYu6J7",
+   "seed_title": "Tarot Card Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "c626b7ba300d14aed244c3118fa58b4035b3846bcddf76aa88c443807980675b"
+  },
+  {
+   "term": "tarot_judgement",
+   "product_id": "CCZlMFZ",
+   "seed_title": "Justice Tarot Card Necklace 14KY Gold (Pendant & 20\" Chain)",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "711df3a9f45f3fae694ff7ca94c0bbc2471f5a8e6b9976299d766a500d055717"
+  },
+  {
+   "term": "tarot_justice",
+   "product_id": "CCZlMFZ",
+   "seed_title": "Justice Tarot Card Necklace 14KY Gold (Pendant & 20\" Chain)",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "ca44e333c2b96f66e54d3185c7a965a6c629542086bcb3cbe6a72fd782d20464"
+  },
+  {
+   "term": "tarot_justice",
+   "product_id": "Otc8tKy",
+   "seed_title": "Justice Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "e9037c8e1ec946bac3796cfd1ccf4042e5a62a05d0b44ec79e6aecd86b209f2f"
+  },
+  {
+   "term": "tarot_lovers",
+   "product_id": "vG1nx1P",
+   "seed_title": "Lovers Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "be49f94a090197104bd610b177862b2a8f4f55ccb44bc038a99ff2ca242b0f02"
+  },
+  {
+   "term": "tarot_lovers",
+   "product_id": "KYPWRlz",
+   "seed_title": "Diamond The Lovers Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "9e1d6a7f3b694ae4e438c38dced1f4231b5370ba1bff3501e17f87c02edce9f6"
+  },
+  {
+   "term": "tarot_magician",
+   "product_id": "EXNsVjH",
+   "seed_title": "The Magician Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "9933d386a62741c9f64c656c76df066500801c8f8fa94373a7229944384280b1"
+  },
+  {
+   "term": "tarot_magician",
+   "product_id": "mK3BYx0",
+   "seed_title": "The Magician Tarot Card Necklace - 14KY Gold (Pendant)",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "73a05c7aea954951c453958af0536cf988f7134a6f7897326715827466b55963"
+  },
+  {
+   "term": "tarot_moon",
+   "product_id": "o10Kw01",
+   "seed_title": "Diamond The Moon Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "3c6c624e618c58e8f9767c1d2151b8e6d6eb17968fbd375b3f5d3d2b0fc30537"
+  },
+  {
+   "term": "tarot_moon",
+   "product_id": "9E70WIa",
+   "seed_title": "Supreme The Moon Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "c95987a2b48587be25fc5a8a2e9a37150ea6f0365524e117f205bbf15cd57c8d"
+  },
+  {
+   "term": "tarot_star",
+   "product_id": "SFM8yc3",
+   "seed_title": "The Star Tarot Card Necklace 14ky Gold Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "fd5b62010ac370cbba4c49b551ff6fc4c089a62f9337db23ca19a4076cecfdd1"
+  },
+  {
+   "term": "tarot_star",
+   "product_id": "xq02gLy",
+   "seed_title": "The Star Tarot Card Pendant Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "01ab1edc68a090ef9df1519d3a0a62c5570c268a8b2dd5c03930899c545914bc"
+  },
+  {
+   "term": "tarot_strength",
+   "product_id": "GEPWifd",
+   "seed_title": "Strength Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "4301bb8e553f8c79bd8393b2fe0e6039fb5d2372fd7187dd8c5de858cc55b104"
+  },
+  {
+   "term": "tarot_strength",
+   "product_id": "lv75amN",
+   "seed_title": "Tarot Strength Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "31c65f73da5b4b12f2813857841715aacdbe9f6b75ad3e15aa6b7a6d5506e53d"
+  },
+  {
+   "term": "tarot_sun",
+   "product_id": "ZmGyN9e",
+   "seed_title": "The Sun Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "374cfcb8632d7d0be863192ba950208d660d73e8209e71434f9ac8aaf8d06a87"
+  },
+  {
+   "term": "tarot_sun",
+   "product_id": "UEV6ed4",
+   "seed_title": "The Sun Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "134619b458ca1c7c5c3d90c475ca1997b135b1126daea23c75672fe95c43517d"
+  },
+  {
+   "term": "tarot_temperance",
+   "product_id": "mFwjhs3",
+   "seed_title": "Temperance Tarot Card Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "40814f7a721bfe6910d171d12200fdadd6329f9605134232613352654360ae75"
+  },
+  {
+   "term": "tarot_temperance",
+   "product_id": "NfMSuoL",
+   "seed_title": "Tarot Card Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "37536966b165e9016abe21ee05e88a144935e8980e0ed5028201fe4f8593b5b4"
+  },
+  {
+   "term": "tarot_tower",
+   "product_id": "Uv6F9Jb",
+   "seed_title": "Tower Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "98bb1008e105d7dff288a0a5322bfba1ddc512b60b5531db435f50c7abfab7ac"
+  },
+  {
+   "term": "tarot_tower",
+   "product_id": "2hh6caF",
+   "seed_title": "Tarot Card Pendant",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "8b3431c61246f55c9c6d8c35b9aa5315a2a17470e079617a2d0cd0b02f4f9696"
+  },
+  {
+   "term": "tarot_wheel_of_fortune",
+   "product_id": "s9Kv4nY",
+   "seed_title": "Wheel Of Fortune Tarot Card Necklace 14ky Gold",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "264cf64a2d36525e4e5e7c94d2d97333b1d30d6de48371ea40adfe487094262f"
+  },
+  {
+   "term": "tarot_wheel_of_fortune",
+   "product_id": "MtMj3Zd",
+   "seed_title": "Wheel of Fortune Tarot Card Lab-Grown Diamond Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "ab6d5ca4c620ab4fb170503ded11feca8745eac04e75f1daad6a05516d021b01"
+  },
+  {
+   "term": "tarot_world",
+   "product_id": "naU3tHG",
+   "seed_title": "World Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "29130b8b684dbe0faf5f1b740a7de9efd1a1deecc422fc3c800fe4266bc0c0be"
+  },
+  {
+   "term": "tarot_world",
+   "product_id": "UtWaOfO",
+   "seed_title": "The World Tarot Card Necklace",
+   "seed_validation": "query_only",
+   "status": 200,
+   "sha256": "fe86abf04665b7e3ee5eece3163cdfe2bf3273af4519821940698e512584d271"
+  },
+  {
+   "term": "victorian",
+   "product_id": "1yxmztz",
+   "seed_title": "Diamond Dusted Victorian Serpent Ring",
+   "seed_validation": "title_match",
+   "status": 200,
+   "sha256": "2efa1d5331a7de9ff34d3c70f1edd64537f72a2173a91c99d772cacca8d5fc71"
+  }
+ ],
+ "finished_utc": "2026-10-25T06:23:38Z"
+}

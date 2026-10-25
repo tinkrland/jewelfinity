@@ -118,3 +118,16 @@ what term projection honestly yields:
   awaiting explicit owner authorization (standing rule), and they
   would make this family dense: e.g. 67-product goddess x celestial
   overlap is a brand-asserted bridge the vocabulary cannot express
+
+## the algorithmic-similarity family: channel3 /v1/similar (2026-10-25)
+
+build-co-similar.py projects channel3's cross-retailer nearest-neighbor
+model (run c3sim-2026-10-25, 860 neighbors scanned) onto the phrase
+vocabulary: 17 pairs, menu-filtered, self-similarity reported never
+emitted. the recovered pairs are the story: tarot-to-celestial, the
+astro-tarot correspondences (chariot->leo, strength->taurus,
+magician->aquarius, justice->libra), gothic->tarot_devil - independent
+corroboration of the prior's correspondence structure from product
+images alone. loads as (:Term)-[:CO_SIMILAR_WITH]->(:Term); suggest()
+fuses it at weight 0.175 (between prior and seller - opaque third-
+party model, so it corroborates, never dominates).
