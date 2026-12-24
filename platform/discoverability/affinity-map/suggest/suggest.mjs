@@ -192,6 +192,31 @@ if (profile) {
 // ---- axis mode: one latent theme -> every motif carrying it.
 // not fused with term families: an axis is not a term and families are
 // term-keyed. the declared axis weight IS the ranking (deterministic).
+// multiple axes = ONE joint ranking (the plane, not a list): a motif
+// carrying both sides scores on both. additive, capped at 1, like every
+// other family. owner 2026-12-24: femininity splits into softness and
+// rage sides, motherhood on its own axis - joints make that queryable.
+if (axisArgs.length > 1) {
+  const pool = new Map();
+  for (const ax of axisArgs)
+    for (const h of (AXES[ax] || []))
+      (pool.get(h.term) || pool.set(h.term, { term: h.term, klass: h.klass, vocabulary: h.vocabulary, parts: {} }).get(h.term))
+        .parts[ax] = h.raw;
+  const joint = [...pool.values()].map(r => ({
+    ...r,
+    score: Object.values(r.parts).reduce((a, v) => a + v, 0) / axisArgs.length
+  })).sort((a, b) => b.score - a.score || a.term.localeCompare(b.term));
+  const top = joint.slice(0, topN);
+  if (asJson) console.log(JSON.stringify({ axes: axisArgs, terms: top }, null, 1));
+  else {
+    console.log(`suggest() joint axes [${axisArgs.join(" + ")}] - ${joint.length} terms carry at least one`);
+    top.forEach((h, i) => {
+      console.log(`\n${i + 1}. ${NAMES[h.term] || h.term}  —  ${h.score.toFixed(3)}`);
+      console.log(`     · ${Object.entries(h.parts).map(([a, v]) => `${a} ${v.toFixed(2)}`).join(" · ")} · ${h.vocabulary}`);
+    });
+  }
+  process.exit(0);
+}
 if (axisArgs.length) {
   for (const ax of axisArgs) {
     const hits = (AXES[ax] || []).slice()

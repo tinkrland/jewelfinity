@@ -60,3 +60,22 @@ medusa, the aegis, the evil eye"). axes come from the spirituality vertical
   prior + evidence alone (documented, not a bug).
 - the falkordb port lives in suggest-queries.cypher; this file is the
   reference implementation until the instance is live.
+
+## axis seeding, including the split sides (2026-12-24)
+
+`--axis <name>` ranks every term carrying a declared axis facet by its raw
+weight. axes are not fused with term families: an axis is not a term.
+
+the owner's refinement (2026-12-24): femininity is not one scalar. it has
+two orthogonal sides - `softness` and `rage` - and `motherhood` lives on
+its own axis. a motif can carry both sides (demeter: softness .60 AND
+rage .70, the harvest and the famine). two or more `--axis` flags produce
+ONE joint ranking, scored as the mean of the requested axes (0 for an
+axis a term does not carry), so the plane stays comparable:
+
+  --axis femininity --axis rage      -> hera .85, medusa .85, demeter .75, freyja .70
+  --axis femininity --axis softness  -> venus .85, rose .80, demeter .70, isis .70
+  --axis motherhood                  -> demeter .90, isis .90, hera .80
+
+demeter appearing on both sides is the design working: the two sides are
+axes, not camps.
