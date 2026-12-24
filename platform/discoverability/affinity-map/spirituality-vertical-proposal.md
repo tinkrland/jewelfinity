@@ -5,7 +5,16 @@ or spiritual stuff which then connects to mythology (greek roman norse
 etc.) based, some are like yk leaves or plants people hold of importance
 like flowers".
 
-status: proposal only. no vocabulary change, no repository merge, no
+status: APPLIED 2026-12-24 (owner authorization: "authorized, yes").
+scope applied: offerings/styles/spirituality-vocabulary.jsonl v0.1.0 (26
+terms: 10 deities, 9 amulets, 7 plants, every record citation-backed from
+runs qsv-2026-12-24 / c3sv2-2026-12-24); config v0.3.0 (fourth input +
+features/axes facet crosswalk); prior rebuilt (87 terms, 380 checks pass,
+existing pairwise scores invariant); suggest() gains --axis seeding (the
+disparate-yet-affine surface). evidence: 22 channel3 presence queries all
+30/30 stocked; the feminine-cluster probe (venus seed neighborhood carries
+medusa x2, gorgon, rose, moon - weak but real market corroboration).
+original draft follows, unedited except this header.
 terms authored. evidence captured under
 marketplace-evidence/channel3-spirituality-vertical/ (run c3sv-2026-12-24).
 

@@ -4,6 +4,7 @@ the affinity-map taste engine, decoupled from sculptura.
 
 - spec: platform/discoverability/affinity-map.md
 - backend map: platform/discoverability/affinity-map/backend.md (consolidated 2026-12-24)
+- spirituality vertical (applied 2026-12-24): offerings/styles/spirituality-vocabulary.jsonl + --axis surface
 - module: platform/discoverability/affinity-map/ (build + check scripts, config, table, corpus)
   - structural prior: affinity-table.json (61 terms, pinned hashes)
   - evidence families: corpus-co-occurrence/ (seller co-titles, curator

@@ -7,8 +7,9 @@ backend; each component's own readme carries its detail.
 
 ## the shape
 
-    inputs: governed vocabularies (61 terms: 13 style + 44 symbol + 4 wear-context)
-      -> structural prior            affinity-table.json (61 terms, pinned input/output hashes)
+    inputs: governed vocabularies (87 terms: 13 style + 44 symbol + 4 wear-context
+            + 26 spirituality, owner-authorized 2026-12-24)
+      -> structural prior            affinity-table.json (87 terms, pinned input/output hashes)
       -> evidence families (four)    built over committed captures, one jsonl + one cypher each
       -> consumer surface            suggest/suggest.mjs (query-time fusion, provenance trails)
       -> falkordb                    why-layer + the families as separate relationship families
@@ -97,7 +98,9 @@ of the understanding, never a marketing push (spec ruling, unchanged).
 
 | layer              | artifact                          | state                  | evidence |
 |--------------------|-----------------------------------|------------------------|----------|
-| structural prior   | affinity-table.json               | implemented, verified  | 61 terms, pinned hashes |
+| structural prior   | affinity-table.json               | implemented, verified  | 87 terms, pinned hashes, 380 checks |
+| spirituality vert. | spirituality-vocabulary.jsonl     | applied 2026-12-24     | 26 terms, cited, stone-free |
+| axis surface       | suggest.mjs --axis                | applied 2026-12-24     | latent themes: femininity, protection, ... |
 | popularity prior   | suggest/prevalence.jsonl          | implemented            | 25 terms, 20 corpora |
 | seller family      | co-occurrence.jsonl + cypher      | implemented            | 93 pairs / 69 edges |
 | curator family     | co-curation.jsonl + cypher        | empty (gate: storefronts) | 0 rows |

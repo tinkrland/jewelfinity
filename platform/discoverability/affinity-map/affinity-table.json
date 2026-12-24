@@ -6,8 +6,8 @@
     "version": "0.1.0"
   },
   "config": {
-    "version": "0.2.0",
-    "sha256": "cac6b7e0b797bb621602e2ca03a5231051e7dd966303f21c3a485ed46555f93c"
+    "version": "0.3.0",
+    "sha256": "fbd85c429cf7c258fb06577b5f7c3232503eeb1f417b2fd2e5422c3629d730c0"
   },
   "vocabularies": [
     {
@@ -38,12 +38,21 @@
       "versions": {
         "0.1.0": 4
       }
+    },
+    {
+      "key": "spirituality",
+      "path": "offerings/styles/spirituality-vocabulary.jsonl",
+      "sha256": "ee3c891a37aefc5b297c4bdd5fa3813a1620f86bd6c908326d9fc806a5d1709b",
+      "records": 26,
+      "versions": {
+        "0.1.0": 26
+      }
     }
   ],
   "determinism": {
     "schema": "affinity-map-determinism-v1",
-    "input_hash": "2c8a5ea12c42504430f726c6b16036042c37f5b5e07d627b6ef2bde8a4f3621c",
-    "output_hash": "d4512d51abf2de2eee65052921e88380923c5010123b575eb4fba71097b0f073",
+    "input_hash": "670b55337b9dd5e3439effd9608805dbdbf74ef788dea925c6741a9f4f975a9b",
+    "output_hash": "cb5e4a24a6044b86d68cfb11668a4e306a0d162645a0b373a3a59d7f83b4a10e",
     "method": "input hash: sha256 over the engine version, config sha256, and each vocabulary key, path and sha256 in config input order. output hash: sha256 over this table serialized canonically (json, two-space indent, trailing newline) with determinism.output_hash set to null. same inputs and config produce identical output, verified by check-affinity-table.mjs.",
     "corpus": null,
     "corpus_note": "the authored affinity corpus is an open item in the spec. v0.1 is the structural prior from the governed vocabulary alone and blends with real co-occurrence counts deterministically later. decay has no meaning here: the structural prior carries no time component."
@@ -942,43 +951,23 @@
           ]
         },
         {
-          "term": "retro",
-          "vocabulary": "style-vocabulary",
-          "score": 0.2021750522,
+          "term": "lotus",
+          "vocabulary": "spirituality",
+          "score": 0.2314240327,
           "norms": [
             2.2231734075,
-            1.8466185313
+            1.7492855685
           ],
           "shared_facets": [
             {
-              "facet": "ornate",
-              "left": 0.6,
-              "right": 0.5,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.3
-            },
-            {
-              "facet": "antique",
-              "left": 0.7,
-              "right": 0.4,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.28
-            },
-            {
-              "facet": "scrollwork",
-              "left": 0.5,
-              "right": 0.5,
+              "facet": "floral",
+              "left": 0.9,
+              "right": 1,
               "left_class": "feature",
               "right_class": "feature",
               "left_weight": 1,
               "right_weight": 1,
-              "contribution": 0.25
+              "contribution": 0.9
             }
           ]
         }
@@ -3346,23 +3335,23 @@
           ]
         },
         {
-          "term": "celestial",
-          "vocabulary": "style-vocabulary",
-          "score": 0.2516098041,
+          "term": "apollo",
+          "vocabulary": "spirituality",
+          "score": 0.3692744729,
           "norms": [
             1.4142135624,
-            1.9672315573
+            1.723368794
           ],
           "shared_facets": [
             {
               "facet": "sun",
               "left": 1,
-              "right": 0.7,
+              "right": 0.9,
               "left_class": "feature",
               "right_class": "feature",
               "left_weight": 1,
               "right_weight": 1,
-              "contribution": 0.7
+              "contribution": 0.9
             }
           ]
         }
@@ -3481,12 +3470,12 @@
           ]
         },
         {
-          "term": "celestial",
-          "vocabulary": "style-vocabulary",
-          "score": 0.3234983196,
+          "term": "artemis_diana",
+          "vocabulary": "spirituality",
+          "score": 0.3487429162,
           "norms": [
             1.4142135624,
-            1.9672315573
+            1.8248287591
           ],
           "shared_facets": [
             {
@@ -3580,6 +3569,27 @@
           "norms": [
             1.4142135624,
             1.7320508076
+          ],
+          "shared_facets": [
+            {
+              "facet": "venus",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            }
+          ]
+        },
+        {
+          "term": "aphrodite_venus",
+          "vocabulary": "spirituality",
+          "score": 0.3227486122,
+          "norms": [
+            1.4142135624,
+            2.19089023
           ],
           "shared_facets": [
             {
@@ -6459,6 +6469,27 @@
           ]
         },
         {
+          "term": "artemis_diana",
+          "vocabulary": "spirituality",
+          "score": 0.4931969619,
+          "norms": [
+            1,
+            1.8248287591
+          ],
+          "shared_facets": [
+            {
+              "facet": "moon",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        },
+        {
           "term": "celestial",
           "vocabulary": "style-vocabulary",
           "score": 0.457495711,
@@ -6544,6 +6575,27 @@
           ]
         },
         {
+          "term": "apollo",
+          "vocabulary": "spirituality",
+          "score": 0.5222329679,
+          "norms": [
+            1,
+            1.723368794
+          ],
+          "shared_facets": [
+            {
+              "facet": "sun",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        },
+        {
           "term": "celestial",
           "vocabulary": "style-vocabulary",
           "score": 0.3558299974,
@@ -6561,6 +6613,27 @@
               "left_weight": 1,
               "right_weight": 1,
               "contribution": 0.7
+            }
+          ]
+        },
+        {
+          "term": "scarab",
+          "vocabulary": "spirituality",
+          "score": 0.2753713563,
+          "norms": [
+            1,
+            1.4525839046
+          ],
+          "shared_facets": [
+            {
+              "facet": "sun",
+              "left": 1,
+              "right": 0.4,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
             }
           ]
         }
@@ -6634,6 +6707,5886 @@
       "facets": {},
       "norm": 0,
       "neighbors": []
+    },
+    {
+      "term": "aphrodite_venus",
+      "name": "aphrodite / venus",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 8,
+      "facets": {
+        "bird": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "floral": {
+          "raw": 0.7,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "shell": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "venus": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "desire": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "femininity": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "love_beauty": {
+          "raw": 1,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "sea": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 2.19089023,
+      "neighbors": [
+        {
+          "term": "rose",
+          "vocabulary": "spirituality",
+          "score": 0.7579973888,
+          "norms": [
+            2.19089023,
+            1.7944358445
+          ],
+          "shared_facets": [
+            {
+              "facet": "love_beauty",
+              "left": 1,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "floral",
+              "left": 0.7,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.7
+            },
+            {
+              "facet": "desire",
+              "left": 0.8,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            }
+          ]
+        },
+        {
+          "term": "freyja",
+          "vocabulary": "spirituality",
+          "score": 0.5119481508,
+          "norms": [
+            2.19089023,
+            1.6583123952
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "love_beauty",
+              "left": 1,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "bird",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        },
+        {
+          "term": "persephone",
+          "vocabulary": "spirituality",
+          "score": 0.4240981241,
+          "norms": [
+            2.19089023,
+            1.9157244061
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "floral",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "love_beauty",
+              "left": 1,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            }
+          ]
+        },
+        {
+          "term": "lotus",
+          "vocabulary": "spirituality",
+          "score": 0.3235492171,
+          "norms": [
+            2.19089023,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "floral",
+              "left": 0.7,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.7
+            },
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            }
+          ]
+        },
+        {
+          "term": "metal_copper",
+          "vocabulary": "symbol",
+          "score": 0.3227486122,
+          "norms": [
+            2.19089023,
+            1.4142135624
+          ],
+          "shared_facets": [
+            {
+              "facet": "venus",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "medusa",
+      "name": "medusa / gorgoneion",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 7,
+      "facets": {
+        "eye": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "serpent": {
+          "raw": 0.9,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "wings": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "dread": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "femininity": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "war_power": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.8439088915,
+      "neighbors": [
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.6255165932,
+          "norms": [
+            1.8439088915,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            },
+            {
+              "facet": "serpent",
+              "left": 0.9,
+              "right": 0.4,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "war_power",
+              "left": 0.3,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.21
+            },
+            {
+              "facet": "eye",
+              "left": 0.5,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "evil_eye",
+          "vocabulary": "spirituality",
+          "score": 0.4953315553,
+          "norms": [
+            1.8439088915,
+            1.6970562748
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "eye",
+              "left": 0.5,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "hamsa",
+          "vocabulary": "spirituality",
+          "score": 0.4659397635,
+          "norms": [
+            1.8439088915,
+            1.6062378404
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.32
+            },
+            {
+              "facet": "eye",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        },
+        {
+          "term": "isis",
+          "vocabulary": "spirituality",
+          "score": 0.4488947051,
+          "norms": [
+            1.8439088915,
+            1.9209372712
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "wings",
+              "left": 0.4,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "eye_of_horus",
+          "vocabulary": "spirituality",
+          "score": 0.4287699552,
+          "norms": [
+            1.8439088915,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "eye",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "athena_minerva",
+      "name": "athena / minerva",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 8,
+      "facets": {
+        "bird": {
+          "raw": 0.7,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "helmet": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "leaves": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "shield": {
+          "raw": 0.7,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "femininity": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "war_power": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 1,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.9924858845,
+      "neighbors": [
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.6568555077,
+          "norms": [
+            1.9924858845,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "shield",
+              "left": 0.7,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.7
+            },
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "war_power",
+              "left": 0.8,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "femininity",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "odin",
+          "vocabulary": "spirituality",
+          "score": 0.5162848278,
+          "norms": [
+            1.9924858845,
+            1.8275666882
+          ],
+          "shared_facets": [
+            {
+              "facet": "wisdom",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "war_power",
+              "left": 0.8,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "bird",
+              "left": 0.7,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            }
+          ]
+        },
+        {
+          "term": "olive",
+          "vocabulary": "spirituality",
+          "score": 0.4171457283,
+          "norms": [
+            1.9924858845,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "wisdom",
+              "left": 1,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            },
+            {
+              "facet": "leaves",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.28
+            }
+          ]
+        },
+        {
+          "term": "eye_of_horus",
+          "vocabulary": "spirituality",
+          "score": 0.3967971562,
+          "norms": [
+            1.9924858845,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "wisdom",
+              "left": 1,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            },
+            {
+              "facet": "bird",
+              "left": 0.7,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.21
+            }
+          ]
+        },
+        {
+          "term": "medusa",
+          "vocabulary": "spirituality",
+          "score": 0.367450681,
+          "norms": [
+            1.9924858845,
+            1.8439088915
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "femininity",
+              "left": 0.6,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            },
+            {
+              "facet": "war_power",
+              "left": 0.8,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "artemis_diana",
+      "name": "artemis / diana",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 7,
+      "facets": {
+        "bow": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "deer": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "moon": {
+          "raw": 0.9,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "femininity": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "purity": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wild": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.8248287591,
+      "neighbors": [
+        {
+          "term": "tarot_moon",
+          "vocabulary": "symbol",
+          "score": 0.4931969619,
+          "norms": [
+            1.8248287591,
+            1
+          ],
+          "shared_facets": [
+            {
+              "facet": "moon",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        },
+        {
+          "term": "metal_silver",
+          "vocabulary": "symbol",
+          "score": 0.3487429162,
+          "norms": [
+            1.8248287591,
+            1.4142135624
+          ],
+          "shared_facets": [
+            {
+              "facet": "moon",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        },
+        {
+          "term": "lotus",
+          "vocabulary": "spirituality",
+          "score": 0.3007380664,
+          "norms": [
+            1.8248287591,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "purity",
+              "left": 0.6,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            },
+            {
+              "facet": "femininity",
+              "left": 0.7,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            }
+          ]
+        },
+        {
+          "term": "medusa",
+          "vocabulary": "spirituality",
+          "score": 0.3001648255,
+          "norms": [
+            1.8248287591,
+            1.8439088915
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        },
+        {
+          "term": "sign_cancer",
+          "vocabulary": "symbol",
+          "score": 0.2847473987,
+          "norms": [
+            1.8248287591,
+            1.7320508076
+          ],
+          "shared_facets": [
+            {
+              "facet": "moon",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "apollo",
+      "name": "apollo",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 8,
+      "facets": {
+        "arrow": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "laurel": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "lyre": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "sun": {
+          "raw": 0.9,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "healing": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "love_beauty": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "victory": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.723368794,
+      "neighbors": [
+        {
+          "term": "tarot_sun",
+          "vocabulary": "symbol",
+          "score": 0.5222329679,
+          "norms": [
+            1.723368794,
+            1
+          ],
+          "shared_facets": [
+            {
+              "facet": "sun",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        },
+        {
+          "term": "metal_gold",
+          "vocabulary": "symbol",
+          "score": 0.3692744729,
+          "norms": [
+            1.723368794,
+            1.4142135624
+          ],
+          "shared_facets": [
+            {
+              "facet": "sun",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        },
+        {
+          "term": "laurel",
+          "vocabulary": "spirituality",
+          "score": 0.3484842736,
+          "norms": [
+            1.723368794,
+            1.3820274961
+          ],
+          "shared_facets": [
+            {
+              "facet": "victory",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "love_beauty",
+              "left": 0.5,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.6,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            }
+          ]
+        },
+        {
+          "term": "eye_of_horus",
+          "vocabulary": "spirituality",
+          "score": 0.313682077,
+          "norms": [
+            1.723368794,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "healing",
+              "left": 0.8,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.6,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "sign_leo",
+          "vocabulary": "symbol",
+          "score": 0.3015113446,
+          "norms": [
+            1.723368794,
+            1.7320508076
+          ],
+          "shared_facets": [
+            {
+              "facet": "sun",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "persephone",
+      "name": "persephone",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 7,
+      "facets": {
+        "floral": {
+          "raw": 0.8,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "pomegranate": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "seeds": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "death_underworld": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "femininity": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "love_beauty": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "rebirth": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.9157244061,
+      "neighbors": [
+        {
+          "term": "lotus",
+          "vocabulary": "spirituality",
+          "score": 0.5968102183,
+          "norms": [
+            1.9157244061,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "floral",
+              "left": 0.8,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "rebirth",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            }
+          ]
+        },
+        {
+          "term": "rose",
+          "vocabulary": "spirituality",
+          "score": 0.5643399066,
+          "norms": [
+            1.9157244061,
+            1.7944358445
+          ],
+          "shared_facets": [
+            {
+              "facet": "floral",
+              "left": 0.8,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.64
+            },
+            {
+              "facet": "love_beauty",
+              "left": 0.5,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            }
+          ]
+        },
+        {
+          "term": "pomegranate",
+          "vocabulary": "spirituality",
+          "score": 0.4579783071,
+          "norms": [
+            1.9157244061,
+            1.5842979518
+          ],
+          "shared_facets": [
+            {
+              "facet": "death_underworld",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "seeds",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "aphrodite_venus",
+          "vocabulary": "spirituality",
+          "score": 0.4240981241,
+          "norms": [
+            1.9157244061,
+            2.19089023
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "floral",
+              "left": 0.8,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "love_beauty",
+              "left": 0.5,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            }
+          ]
+        },
+        {
+          "term": "freyja",
+          "vocabulary": "spirituality",
+          "score": 0.3525483153,
+          "norms": [
+            1.9157244061,
+            1.6583123952
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "love_beauty",
+              "left": 0.5,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "thor",
+      "name": "thor",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "hammer": {
+          "raw": 0.9,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "oak": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "protection": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "storm": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "war_power": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.7492855685,
+      "neighbors": [
+        {
+          "term": "mjolnir",
+          "vocabulary": "spirituality",
+          "score": 0.9237243484,
+          "norms": [
+            1.7492855685,
+            1.5842979518
+          ],
+          "shared_facets": [
+            {
+              "facet": "hammer",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "war_power",
+              "left": 0.9,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            },
+            {
+              "facet": "storm",
+              "left": 0.8,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        },
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.4612050347,
+          "norms": [
+            1.7492855685,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "war_power",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            }
+          ]
+        },
+        {
+          "term": "valknut",
+          "vocabulary": "spirituality",
+          "score": 0.3816700071,
+          "norms": [
+            1.7492855685,
+            1.5427248621
+          ],
+          "shared_facets": [
+            {
+              "facet": "war_power",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        },
+        {
+          "term": "athena_minerva",
+          "vocabulary": "spirituality",
+          "score": 0.367243403,
+          "norms": [
+            1.7492855685,
+            1.9924858845
+          ],
+          "shared_facets": [
+            {
+              "facet": "war_power",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            }
+          ]
+        },
+        {
+          "term": "oak",
+          "vocabulary": "spirituality",
+          "score": 0.3496526195,
+          "norms": [
+            1.7492855685,
+            1.438749457
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            },
+            {
+              "facet": "storm",
+              "left": 0.8,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "freyja",
+      "name": "freyja",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 7,
+      "facets": {
+        "bird": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "cat": {
+          "raw": 0.3,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "necklace": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "femininity": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "fortune": {
+          "raw": 0.4,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "love_beauty": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "magic": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.6583123952,
+      "neighbors": [
+        {
+          "term": "aphrodite_venus",
+          "vocabulary": "spirituality",
+          "score": 0.5119481508,
+          "norms": [
+            1.6583123952,
+            2.19089023
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "love_beauty",
+              "left": 0.8,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "bird",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        },
+        {
+          "term": "rose",
+          "vocabulary": "spirituality",
+          "score": 0.5107981377,
+          "norms": [
+            1.6583123952,
+            1.7944358445
+          ],
+          "shared_facets": [
+            {
+              "facet": "love_beauty",
+              "left": 0.8,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        },
+        {
+          "term": "isis",
+          "vocabulary": "spirituality",
+          "score": 0.4802992415,
+          "norms": [
+            1.6583123952,
+            1.9209372712
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "magic",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        },
+        {
+          "term": "persephone",
+          "vocabulary": "spirituality",
+          "score": 0.3525483153,
+          "norms": [
+            1.6583123952,
+            1.9157244061
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "love_beauty",
+              "left": 0.8,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        },
+        {
+          "term": "odin",
+          "vocabulary": "spirituality",
+          "score": 0.3101617749,
+          "norms": [
+            1.6583123952,
+            1.8275666882
+          ],
+          "shared_facets": [
+            {
+              "facet": "magic",
+              "left": 0.8,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.64
+            },
+            {
+              "facet": "bird",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "odin",
+      "name": "odin",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 8,
+      "facets": {
+        "bird": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "eye": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "runes": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "spear": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "death_underworld": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "magic": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "war_power": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.8275666882,
+      "neighbors": [
+        {
+          "term": "athena_minerva",
+          "vocabulary": "spirituality",
+          "score": 0.5162848278,
+          "norms": [
+            1.8275666882,
+            1.9924858845
+          ],
+          "shared_facets": [
+            {
+              "facet": "wisdom",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "bird",
+              "left": 0.6,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            }
+          ]
+        },
+        {
+          "term": "valknut",
+          "vocabulary": "spirituality",
+          "score": 0.3440408582,
+          "norms": [
+            1.8275666882,
+            1.5427248621
+          ],
+          "shared_facets": [
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.49
+            },
+            {
+              "facet": "death_underworld",
+              "left": 0.6,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            }
+          ]
+        },
+        {
+          "term": "eye_of_horus",
+          "vocabulary": "spirituality",
+          "score": 0.3327723385,
+          "norms": [
+            1.8275666882,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "eye",
+              "left": 0.4,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.9,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "bird",
+              "left": 0.6,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            }
+          ]
+        },
+        {
+          "term": "freyja",
+          "vocabulary": "spirituality",
+          "score": 0.3101617749,
+          "norms": [
+            1.8275666882,
+            1.6583123952
+          ],
+          "shared_facets": [
+            {
+              "facet": "magic",
+              "left": 0.8,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.64
+            },
+            {
+              "facet": "bird",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "isis",
+          "vocabulary": "spirituality",
+          "score": 0.2050907532,
+          "norms": [
+            1.8275666882,
+            1.9209372712
+          ],
+          "shared_facets": [
+            {
+              "facet": "magic",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "isis",
+      "name": "isis",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 7,
+      "facets": {
+        "ankh": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "throne": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "wings": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "femininity": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "magic": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "motherhood": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.9209372712,
+      "neighbors": [
+        {
+          "term": "freyja",
+          "vocabulary": "spirituality",
+          "score": 0.4802992415,
+          "norms": [
+            1.9209372712,
+            1.6583123952
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "magic",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        },
+        {
+          "term": "medusa",
+          "vocabulary": "spirituality",
+          "score": 0.4488947051,
+          "norms": [
+            1.9209372712,
+            1.8439088915
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "wings",
+              "left": 0.6,
+              "right": 0.4,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.3359940268,
+          "norms": [
+            1.9209372712,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        },
+        {
+          "term": "hamsa",
+          "vocabulary": "spirituality",
+          "score": 0.3208574728,
+          "norms": [
+            1.9209372712,
+            1.6062378404
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "femininity",
+              "left": 0.9,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            }
+          ]
+        },
+        {
+          "term": "triquetra",
+          "vocabulary": "spirituality",
+          "score": 0.3134375397,
+          "norms": [
+            1.9209372712,
+            1.2124355653
+          ],
+          "shared_facets": [
+            {
+              "facet": "magic",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "mjolnir",
+      "name": "mjolnir",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "hammer": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "knot": {
+          "raw": 0.3,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "protection": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "storm": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "war_power": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.5842979518,
+      "neighbors": [
+        {
+          "term": "thor",
+          "vocabulary": "spirituality",
+          "score": 0.9237243484,
+          "norms": [
+            1.5842979518,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "hammer",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "war_power",
+              "left": 0.6,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            },
+            {
+              "facet": "storm",
+              "left": 0.5,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        },
+        {
+          "term": "valknut",
+          "vocabulary": "spirituality",
+          "score": 0.478696798,
+          "norms": [
+            1.5842979518,
+            1.5427248621
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "war_power",
+              "left": 0.6,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            },
+            {
+              "facet": "knot",
+              "left": 0.3,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.4639692893,
+          "norms": [
+            1.5842979518,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "war_power",
+              "left": 0.6,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            }
+          ]
+        },
+        {
+          "term": "athena_minerva",
+          "vocabulary": "spirituality",
+          "score": 0.351634003,
+          "norms": [
+            1.5842979518,
+            1.9924858845
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "war_power",
+              "left": 0.6,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            }
+          ]
+        },
+        {
+          "term": "oak",
+          "vocabulary": "spirituality",
+          "score": 0.3465812453,
+          "norms": [
+            1.5842979518,
+            1.438749457
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            },
+            {
+              "facet": "storm",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "evil_eye",
+      "name": "evil eye / nazar",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 6,
+      "facets": {
+        "bead": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "eye": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "envy": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "femininity": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "fortune": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.6970562748,
+      "neighbors": [
+        {
+          "term": "eye_of_horus",
+          "vocabulary": "spirituality",
+          "score": 0.6450549515,
+          "norms": [
+            1.6970562748,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "eye",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        },
+        {
+          "term": "hamsa",
+          "vocabulary": "spirituality",
+          "score": 0.5906358163,
+          "norms": [
+            1.6970562748,
+            1.6062378404
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "eye",
+              "left": 1,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            },
+            {
+              "facet": "fortune",
+              "left": 0.3,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            },
+            {
+              "facet": "femininity",
+              "left": 0.3,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.12
+            }
+          ]
+        },
+        {
+          "term": "medusa",
+          "vocabulary": "spirituality",
+          "score": 0.4953315553,
+          "norms": [
+            1.6970562748,
+            1.8439088915
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "eye",
+              "left": 1,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            },
+            {
+              "facet": "femininity",
+              "left": 0.3,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.4437059837,
+          "norms": [
+            1.6970562748,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "eye",
+              "left": 1,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "femininity",
+              "left": 0.3,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "mjolnir",
+          "vocabulary": "spirituality",
+          "score": 0.3012672438,
+          "norms": [
+            1.6970562748,
+            1.5842979518
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "hamsa",
+      "name": "hamsa",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "eye": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "hand": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "femininity": {
+          "raw": 0.4,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "fortune": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.6062378404,
+      "neighbors": [
+        {
+          "term": "evil_eye",
+          "vocabulary": "spirituality",
+          "score": 0.5906358163,
+          "norms": [
+            1.6062378404,
+            1.6970562748
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "eye",
+              "left": 0.5,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            },
+            {
+              "facet": "fortune",
+              "left": 0.6,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            },
+            {
+              "facet": "femininity",
+              "left": 0.4,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.12
+            }
+          ]
+        },
+        {
+          "term": "eye_of_horus",
+          "vocabulary": "spirituality",
+          "score": 0.4922139878,
+          "norms": [
+            1.6062378404,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "eye",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        },
+        {
+          "term": "medusa",
+          "vocabulary": "spirituality",
+          "score": 0.4659397635,
+          "norms": [
+            1.6062378404,
+            1.8439088915
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "femininity",
+              "left": 0.4,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.32
+            },
+            {
+              "facet": "eye",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        },
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.4315877611,
+          "norms": [
+            1.6062378404,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "femininity",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            },
+            {
+              "facet": "eye",
+              "left": 0.5,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "clover",
+          "vocabulary": "spirituality",
+          "score": 0.4277280834,
+          "norms": [
+            1.6062378404,
+            1.1789826123
+          ],
+          "shared_facets": [
+            {
+              "facet": "fortune",
+              "left": 0.6,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            },
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "aegis",
+      "name": "aegis",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 6,
+      "facets": {
+        "eye": {
+          "raw": 0.3,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "serpent": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "shield": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "femininity": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "war_power": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.6733200531,
+      "neighbors": [
+        {
+          "term": "athena_minerva",
+          "vocabulary": "spirituality",
+          "score": 0.6568555077,
+          "norms": [
+            1.6733200531,
+            1.9924858845
+          ],
+          "shared_facets": [
+            {
+              "facet": "shield",
+              "left": 1,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.7
+            },
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "femininity",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "medusa",
+          "vocabulary": "spirituality",
+          "score": 0.6255165932,
+          "norms": [
+            1.6733200531,
+            1.8439088915
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "femininity",
+              "left": 0.5,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            },
+            {
+              "facet": "serpent",
+              "left": 0.4,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.21
+            },
+            {
+              "facet": "eye",
+              "left": 0.3,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "mjolnir",
+          "vocabulary": "spirituality",
+          "score": 0.4639692893,
+          "norms": [
+            1.6733200531,
+            1.5842979518
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            }
+          ]
+        },
+        {
+          "term": "thor",
+          "vocabulary": "spirituality",
+          "score": 0.4612050347,
+          "norms": [
+            1.6733200531,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            }
+          ]
+        },
+        {
+          "term": "evil_eye",
+          "vocabulary": "spirituality",
+          "score": 0.4437059837,
+          "norms": [
+            1.6733200531,
+            1.6970562748
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "eye",
+              "left": 0.3,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "femininity",
+              "left": 0.5,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "ankh",
+      "name": "ankh",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 4,
+      "facets": {
+        "ankh": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "life": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "rebirth": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.6431676725,
+      "neighbors": [
+        {
+          "term": "scarab",
+          "vocabulary": "spirituality",
+          "score": 0.4441020271,
+          "norms": [
+            1.6431676725,
+            1.4525839046
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        },
+        {
+          "term": "triquetra",
+          "vocabulary": "spirituality",
+          "score": 0.3262667427,
+          "norms": [
+            1.6431676725,
+            1.2124355653
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "isis",
+          "vocabulary": "spirituality",
+          "score": 0.2692922535,
+          "norms": [
+            1.6431676725,
+            1.9209372712
+          ],
+          "shared_facets": [
+            {
+              "facet": "ankh",
+              "left": 1,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "persephone",
+          "vocabulary": "spirituality",
+          "score": 0.257317963,
+          "norms": [
+            1.6431676725,
+            1.9157244061
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            }
+          ]
+        },
+        {
+          "term": "lotus",
+          "vocabulary": "spirituality",
+          "score": 0.2504897164,
+          "norms": [
+            1.6431676725,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.9,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "eye_of_horus",
+      "name": "eye of horus / wedjat",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "bird": {
+          "raw": 0.3,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "eye": {
+          "raw": 0.9,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "healing": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 0.4,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.4798648587,
+      "neighbors": [
+        {
+          "term": "evil_eye",
+          "vocabulary": "spirituality",
+          "score": 0.6450549515,
+          "norms": [
+            1.4798648587,
+            1.6970562748
+          ],
+          "shared_facets": [
+            {
+              "facet": "eye",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        },
+        {
+          "term": "hamsa",
+          "vocabulary": "spirituality",
+          "score": 0.4922139878,
+          "norms": [
+            1.4798648587,
+            1.6062378404
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "eye",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        },
+        {
+          "term": "medusa",
+          "vocabulary": "spirituality",
+          "score": 0.4287699552,
+          "norms": [
+            1.4798648587,
+            1.8439088915
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "eye",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        },
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.3997920203,
+          "norms": [
+            1.4798648587,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "eye",
+              "left": 0.9,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.27
+            }
+          ]
+        },
+        {
+          "term": "athena_minerva",
+          "vocabulary": "spirituality",
+          "score": 0.3967971562,
+          "norms": [
+            1.4798648587,
+            1.9924858845
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.8,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.4,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            },
+            {
+              "facet": "bird",
+              "left": 0.3,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "scarab",
+      "name": "scarab",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "beetle": {
+          "raw": 0.8,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "sun": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "fortune": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "rebirth": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.4525839046,
+      "neighbors": [
+        {
+          "term": "ankh",
+          "vocabulary": "spirituality",
+          "score": 0.4441020271,
+          "norms": [
+            1.4525839046,
+            1.6431676725
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        },
+        {
+          "term": "triquetra",
+          "vocabulary": "spirituality",
+          "score": 0.3690740084,
+          "norms": [
+            1.4525839046,
+            1.2124355653
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "clover",
+          "vocabulary": "spirituality",
+          "score": 0.350350404,
+          "norms": [
+            1.4525839046,
+            1.1789826123
+          ],
+          "shared_facets": [
+            {
+              "facet": "fortune",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "hamsa",
+          "vocabulary": "spirituality",
+          "score": 0.3214475964,
+          "norms": [
+            1.4525839046,
+            1.6062378404
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "fortune",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "persephone",
+          "vocabulary": "spirituality",
+          "score": 0.2910789228,
+          "norms": [
+            1.4525839046,
+            1.9157244061
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "valknut",
+      "name": "valknut",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 4,
+      "facets": {
+        "knot": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "death_underworld": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "war_power": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.5427248621,
+      "neighbors": [
+        {
+          "term": "triquetra",
+          "vocabulary": "spirituality",
+          "score": 0.5880923624,
+          "norms": [
+            1.5427248621,
+            1.2124355653
+          ],
+          "shared_facets": [
+            {
+              "facet": "knot",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "mjolnir",
+          "vocabulary": "spirituality",
+          "score": 0.478696798,
+          "norms": [
+            1.5427248621,
+            1.5842979518
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            },
+            {
+              "facet": "knot",
+              "left": 1,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "thor",
+          "vocabulary": "spirituality",
+          "score": 0.3816700071,
+          "norms": [
+            1.5427248621,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        },
+        {
+          "term": "aegis",
+          "vocabulary": "spirituality",
+          "score": 0.3641332685,
+          "norms": [
+            1.5427248621,
+            1.6733200531
+          ],
+          "shared_facets": [
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.49
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        },
+        {
+          "term": "odin",
+          "vocabulary": "spirituality",
+          "score": 0.3440408582,
+          "norms": [
+            1.5427248621,
+            1.8275666882
+          ],
+          "shared_facets": [
+            {
+              "facet": "war_power",
+              "left": 0.7,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.49
+            },
+            {
+              "facet": "death_underworld",
+              "left": 0.8,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "triquetra",
+      "name": "triquetra",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 4,
+      "facets": {
+        "knot": {
+          "raw": 0.9,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "magic": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.4,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "rebirth": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.2124355653,
+      "neighbors": [
+        {
+          "term": "valknut",
+          "vocabulary": "spirituality",
+          "score": 0.5880923624,
+          "norms": [
+            1.2124355653,
+            1.5427248621
+          ],
+          "shared_facets": [
+            {
+              "facet": "knot",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "scarab",
+          "vocabulary": "spirituality",
+          "score": 0.3690740084,
+          "norms": [
+            1.2124355653,
+            1.4525839046
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "mjolnir",
+          "vocabulary": "spirituality",
+          "score": 0.3279782327,
+          "norms": [
+            1.2124355653,
+            1.5842979518
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "knot",
+              "left": 0.9,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.27
+            }
+          ]
+        },
+        {
+          "term": "ankh",
+          "vocabulary": "spirituality",
+          "score": 0.3262667427,
+          "norms": [
+            1.2124355653,
+            1.6431676725
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "isis",
+          "vocabulary": "spirituality",
+          "score": 0.3134375397,
+          "norms": [
+            1.2124355653,
+            1.9209372712
+          ],
+          "shared_facets": [
+            {
+              "facet": "magic",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "laurel",
+      "name": "laurel",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "floral": {
+          "raw": 0.2,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "leaves": {
+          "raw": 0.9,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "love_beauty": {
+          "raw": 0.4,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "victory": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.3820274961,
+      "neighbors": [
+        {
+          "term": "olive",
+          "vocabulary": "spirituality",
+          "score": 0.4693885506,
+          "norms": [
+            1.3820274961,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.3,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "clover",
+          "vocabulary": "spirituality",
+          "score": 0.3866486211,
+          "norms": [
+            1.3820274961,
+            1.1789826123
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            }
+          ]
+        },
+        {
+          "term": "apollo",
+          "vocabulary": "spirituality",
+          "score": 0.3484842736,
+          "norms": [
+            1.3820274961,
+            1.723368794
+          ],
+          "shared_facets": [
+            {
+              "facet": "victory",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "love_beauty",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.3,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            }
+          ]
+        },
+        {
+          "term": "oak",
+          "vocabulary": "spirituality",
+          "score": 0.3168390432,
+          "norms": [
+            1.3820274961,
+            1.438749457
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            }
+          ]
+        },
+        {
+          "term": "athena_minerva",
+          "vocabulary": "spirituality",
+          "score": 0.2723637634,
+          "norms": [
+            1.3820274961,
+            1.9924858845
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.3,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "olive",
+      "name": "olive",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "branch": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "leaves": {
+          "raw": 0.9,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "peace": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.4,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.4798648587,
+      "neighbors": [
+        {
+          "term": "laurel",
+          "vocabulary": "spirituality",
+          "score": 0.4693885506,
+          "norms": [
+            1.4798648587,
+            1.3820274961
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.81
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.5,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "clover",
+          "vocabulary": "spirituality",
+          "score": 0.4298647228,
+          "norms": [
+            1.4798648587,
+            1.1789826123
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.12
+            }
+          ]
+        },
+        {
+          "term": "athena_minerva",
+          "vocabulary": "spirituality",
+          "score": 0.4171457283,
+          "norms": [
+            1.4798648587,
+            1.9924858845
+          ],
+          "shared_facets": [
+            {
+              "facet": "wisdom",
+              "left": 0.5,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            },
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.28
+            }
+          ]
+        },
+        {
+          "term": "oak",
+          "vocabulary": "spirituality",
+          "score": 0.4086128522,
+          "norms": [
+            1.4798648587,
+            1.438749457
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "eye_of_horus",
+          "vocabulary": "spirituality",
+          "score": 0.2374429224,
+          "norms": [
+            1.4798648587,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.4,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.32
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.5,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "oak",
+      "name": "oak",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "acorn": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "leaves": {
+          "raw": 0.7,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "protection": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "storm": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "strength": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.438749457,
+      "neighbors": [
+        {
+          "term": "olive",
+          "vocabulary": "spirituality",
+          "score": 0.4086128522,
+          "norms": [
+            1.438749457,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.6,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "clover",
+          "vocabulary": "spirituality",
+          "score": 0.3949864795,
+          "norms": [
+            1.438749457,
+            1.1789826123
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.7,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.49
+            },
+            {
+              "facet": "protection",
+              "left": 0.6,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            }
+          ]
+        },
+        {
+          "term": "thor",
+          "vocabulary": "spirituality",
+          "score": 0.3496526195,
+          "norms": [
+            1.438749457,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.6,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            },
+            {
+              "facet": "storm",
+              "left": 0.5,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        },
+        {
+          "term": "mjolnir",
+          "vocabulary": "spirituality",
+          "score": 0.3465812453,
+          "norms": [
+            1.438749457,
+            1.5842979518
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.6,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            },
+            {
+              "facet": "storm",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        },
+        {
+          "term": "laurel",
+          "vocabulary": "spirituality",
+          "score": 0.3168390432,
+          "norms": [
+            1.438749457,
+            1.3820274961
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "lotus",
+      "name": "lotus",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "floral": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "femininity": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "purity": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "rebirth": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.7492855685,
+      "neighbors": [
+        {
+          "term": "persephone",
+          "vocabulary": "spirituality",
+          "score": 0.5968102183,
+          "norms": [
+            1.7492855685,
+            1.9157244061
+          ],
+          "shared_facets": [
+            {
+              "facet": "floral",
+              "left": 1,
+              "right": 0.8,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "rebirth",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "femininity",
+              "left": 0.6,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            }
+          ]
+        },
+        {
+          "term": "rose",
+          "vocabulary": "spirituality",
+          "score": 0.4714906299,
+          "norms": [
+            1.7492855685,
+            1.7944358445
+          ],
+          "shared_facets": [
+            {
+              "facet": "floral",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "femininity",
+              "left": 0.6,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            }
+          ]
+        },
+        {
+          "term": "aphrodite_venus",
+          "vocabulary": "spirituality",
+          "score": 0.3235492171,
+          "norms": [
+            1.7492855685,
+            2.19089023
+          ],
+          "shared_facets": [
+            {
+              "facet": "floral",
+              "left": 1,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.7
+            },
+            {
+              "facet": "femininity",
+              "left": 0.6,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            }
+          ]
+        },
+        {
+          "term": "artemis_diana",
+          "vocabulary": "spirituality",
+          "score": 0.3007380664,
+          "norms": [
+            1.7492855685,
+            1.8248287591
+          ],
+          "shared_facets": [
+            {
+              "facet": "purity",
+              "left": 0.9,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            },
+            {
+              "facet": "femininity",
+              "left": 0.6,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            }
+          ]
+        },
+        {
+          "term": "scarab",
+          "vocabulary": "spirituality",
+          "score": 0.283354788,
+          "norms": [
+            1.7492855685,
+            1.4525839046
+          ],
+          "shared_facets": [
+            {
+              "facet": "rebirth",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "rose",
+      "name": "rose",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "floral": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "thorns": {
+          "raw": 0.3,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "desire": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "femininity": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "love_beauty": {
+          "raw": 1,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.7944358445,
+      "neighbors": [
+        {
+          "term": "aphrodite_venus",
+          "vocabulary": "spirituality",
+          "score": 0.7579973888,
+          "norms": [
+            1.7944358445,
+            2.19089023
+          ],
+          "shared_facets": [
+            {
+              "facet": "love_beauty",
+              "left": 1,
+              "right": 1,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            },
+            {
+              "facet": "floral",
+              "left": 1,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.7
+            },
+            {
+              "facet": "desire",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            }
+          ]
+        },
+        {
+          "term": "persephone",
+          "vocabulary": "spirituality",
+          "score": 0.5643399066,
+          "norms": [
+            1.7944358445,
+            1.9157244061
+          ],
+          "shared_facets": [
+            {
+              "facet": "floral",
+              "left": 1,
+              "right": 0.8,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.64
+            },
+            {
+              "facet": "love_beauty",
+              "left": 1,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.5
+            }
+          ]
+        },
+        {
+          "term": "freyja",
+          "vocabulary": "spirituality",
+          "score": 0.5107981377,
+          "norms": [
+            1.7944358445,
+            1.6583123952
+          ],
+          "shared_facets": [
+            {
+              "facet": "love_beauty",
+              "left": 1,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.72
+            }
+          ]
+        },
+        {
+          "term": "lotus",
+          "vocabulary": "spirituality",
+          "score": 0.4714906299,
+          "norms": [
+            1.7944358445,
+            1.7492855685
+          ],
+          "shared_facets": [
+            {
+              "facet": "floral",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "femininity",
+              "left": 0.8,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.48
+            }
+          ]
+        },
+        {
+          "term": "laurel",
+          "vocabulary": "spirituality",
+          "score": 0.2419394176,
+          "norms": [
+            1.7944358445,
+            1.3820274961
+          ],
+          "shared_facets": [
+            {
+              "facet": "love_beauty",
+              "left": 1,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            },
+            {
+              "facet": "floral",
+              "left": 1,
+              "right": 0.2,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "pomegranate",
+      "name": "pomegranate",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 5,
+      "facets": {
+        "fruit": {
+          "raw": 0.8,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "seeds": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "death_underworld": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "femininity": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "fertility": {
+          "raw": 0.8,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.5842979518,
+      "neighbors": [
+        {
+          "term": "persephone",
+          "vocabulary": "spirituality",
+          "score": 0.4579783071,
+          "norms": [
+            1.5842979518,
+            1.9157244061
+          ],
+          "shared_facets": [
+            {
+              "facet": "death_underworld",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "femininity",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            },
+            {
+              "facet": "seeds",
+              "left": 0.5,
+              "right": 0.4,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "freyja",
+          "vocabulary": "spirituality",
+          "score": 0.2397934642,
+          "norms": [
+            1.5842979518,
+            1.6583123952
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            }
+          ]
+        },
+        {
+          "term": "valknut",
+          "vocabulary": "spirituality",
+          "score": 0.2291198349,
+          "norms": [
+            1.5842979518,
+            1.5427248621
+          ],
+          "shared_facets": [
+            {
+              "facet": "death_underworld",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            }
+          ]
+        },
+        {
+          "term": "isis",
+          "vocabulary": "spirituality",
+          "score": 0.2070096093,
+          "norms": [
+            1.5842979518,
+            1.9209372712
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            }
+          ]
+        },
+        {
+          "term": "rose",
+          "vocabulary": "spirituality",
+          "score": 0.1969804977,
+          "norms": [
+            1.5842979518,
+            1.7944358445
+          ],
+          "shared_facets": [
+            {
+              "facet": "femininity",
+              "left": 0.7,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "clover",
+      "name": "clover",
+      "vocabulary": "spirituality",
+      "version": "0.1.0",
+      "updated": "2026-12-24",
+      "facet_count": 3,
+      "facets": {
+        "leaves": {
+          "raw": 0.7,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "fortune": {
+          "raw": 0.9,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.1789826123,
+      "neighbors": [
+        {
+          "term": "olive",
+          "vocabulary": "spirituality",
+          "score": 0.4298647228,
+          "norms": [
+            1.1789826123,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.3,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.12
+            }
+          ]
+        },
+        {
+          "term": "hamsa",
+          "vocabulary": "spirituality",
+          "score": 0.4277280834,
+          "norms": [
+            1.1789826123,
+            1.6062378404
+          ],
+          "shared_facets": [
+            {
+              "facet": "fortune",
+              "left": 0.9,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            },
+            {
+              "facet": "protection",
+              "left": 0.3,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.27
+            }
+          ]
+        },
+        {
+          "term": "oak",
+          "vocabulary": "spirituality",
+          "score": 0.3949864795,
+          "norms": [
+            1.1789826123,
+            1.438749457
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.7,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.49
+            },
+            {
+              "facet": "protection",
+              "left": 0.3,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            }
+          ]
+        },
+        {
+          "term": "laurel",
+          "vocabulary": "spirituality",
+          "score": 0.3866486211,
+          "norms": [
+            1.1789826123,
+            1.3820274961
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            }
+          ]
+        },
+        {
+          "term": "scarab",
+          "vocabulary": "spirituality",
+          "score": 0.350350404,
+          "norms": [
+            1.1789826123,
+            1.4525839046
+          ],
+          "shared_facets": [
+            {
+              "facet": "fortune",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            },
+            {
+              "facet": "protection",
+              "left": 0.3,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        }
+      ]
     }
   ],
   "confusable_cross_check": [
@@ -6761,7 +12714,7 @@
       "target": "art_deco",
       "status": "drift",
       "target_score": 0.0517411242,
-      "rank": 15,
+      "rank": 18,
       "in_top_k": false,
       "computed_neighbors": [
         "tarot_star",
@@ -6776,7 +12729,7 @@
       "target": "gothic",
       "status": "drift",
       "target_score": 0.0961724649,
-      "rank": 8,
+      "rank": 11,
       "in_top_k": false,
       "computed_neighbors": [
         "tarot_star",
@@ -6812,14 +12765,15 @@
     }
   ],
   "summary": {
-    "term_count": 61,
+    "term_count": 87,
     "by_vocabulary": {
       "style-vocabulary": 13,
       "symbol": 44,
-      "wear-context": 4
+      "wear-context": 4,
+      "spirituality": 26
     },
-    "neighbor_edge_count": 171,
-    "scored_pair_count": 124,
+    "neighbor_edge_count": 305,
+    "scored_pair_count": 412,
     "empty_neighborhoods": [
       "metal_platinum",
       "tarot_fool",

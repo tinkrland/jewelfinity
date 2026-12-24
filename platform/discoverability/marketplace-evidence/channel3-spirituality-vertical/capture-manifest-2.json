@@ -1,0 +1,93 @@
+{
+ "run_id": "c3sv2-2026-12-24",
+ "searches": {
+  "aphrodite": {
+   "items": 30,
+   "sha256": "4f27157acc93c9d07eca545e5e7e67c99ae9065721eb70d26dbd11fc3b198ce9"
+  },
+  "venus": {
+   "items": 30,
+   "sha256": "90c4a08737ae9ee88cc94dfa553d7a51275a78db5e6c370331c5ee7974334fda"
+  },
+  "artemis": {
+   "items": 30,
+   "sha256": "c6ec56ffaad6056792de2d8aaa8654153ce3512100be66cb04a1ee7e9991c412"
+  },
+  "apollo": {
+   "items": 30,
+   "sha256": "8647a47cabe841496a3396c449590c7a0b0c5909618a42419c894e5e5acc389a"
+  },
+  "freya": {
+   "items": 30,
+   "sha256": "358ba08bece04d3eab22cf94adc658ebcba3456f6de86dca4946b572758c719d"
+  },
+  "odin": {
+   "items": 30,
+   "sha256": "b20dceef391c643c0a41b1b85fdbcab95d10b57596ea45e7e37d2b24828d3142"
+  },
+  "persephone": {
+   "items": 30,
+   "sha256": "ba4c1efb23be45c293c30b9ecf50f239e94919d4bae4690712ec515e9f38ce8a"
+  },
+  "pomegranate": {
+   "items": 30,
+   "sha256": "7a2b52b16528e48a44e94ee6221c15a65502c409927ca05f285a6728487b3856"
+  },
+  "scarab": {
+   "items": 30,
+   "sha256": "35d004fe878b2b850788a010ff838adb63088ba736fbb29fe446887c991525db"
+  },
+  "triquetra": {
+   "items": 30,
+   "sha256": "edafa382765c405c2bb0237a4d68973594a352803892d6ac8b6a4f2feaf4902e"
+  },
+  "oak leaf": {
+   "items": 30,
+   "sha256": "ec73188156ebd5faf95530c8e2f9440d3cd9548c5bc7c614b3de68bdeeca5728"
+  },
+  "yggdrasil": {
+   "items": 30,
+   "sha256": "7260d2cfe772ace353f2b4a402804fc11d1fbf6d4907bec82f8cda436a8cd927"
+  },
+  "runes": {
+   "items": 30,
+   "sha256": "7b21dffab0c7bbb6aa07661c3caed8d2532713ab082599c10e537706b5aaf73a"
+  },
+  "isis": {
+   "items": 30,
+   "sha256": "b9d5e156597c0a99585c1af24fe1326047b9d62be4e2fe66c81a8e3a2dc0772b"
+  }
+ },
+ "similar": {
+  "aphrodite-0": {
+   "seed": "Aphrodite: The Ancient Greek Goddess of Love and Beauty",
+   "nb": 30,
+   "sha256": "4c49687919c3362b7af899f7d72aa3638cc7cd2a84d7269d0c08b750f5e5ff03"
+  },
+  "aphrodite-1": {
+   "seed": "Aphrodite, Goddess of Love Torso Fragment Statue",
+   "nb": 30,
+   "sha256": "0b1e42f844e43f1f3aa9a98e591d139267c798789fc6793709fcfb96b07f80ba"
+  },
+  "aphrodite-2": {
+   "seed": "Costume Kit Aphrodite",
+   "nb": 30,
+   "sha256": "aa2bc73f5f351ff7e4cdab97a6cd8d05b42d77436d0206d6a7fc20495d821ea9"
+  },
+  "venus-0": {
+   "seed": "Cucuteni Feminine Ceramics Venus Ceramic Statue",
+   "nb": 30,
+   "sha256": "099189be77ae9bcaffc9e680d3cedbac8a5f3490e534099dfdfcbe119b8b15b6"
+  },
+  "venus-1": {
+   "seed": "Venus",
+   "nb": 30,
+   "sha256": "c9b89b083ab59f49b3626d5904007bac0c3040f9e9af9b8f3298bb494b7e739a"
+  },
+  "venus-2": {
+   "seed": "Venus for Pubic Hair & Skin Gentle Trimmer",
+   "nb": 30,
+   "sha256": "94b26be842d6693f80072934268ebfac6c7b0d91639d2f022ad8aebb5fa50aca"
+  }
+ }
+}

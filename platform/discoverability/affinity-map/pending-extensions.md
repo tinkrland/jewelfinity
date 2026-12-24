@@ -14,7 +14,10 @@ line below when authorized.
 source: collection-overlaps.jsonl + brand-merchandising-structure/ (23
 themed collections, three brands). the brands' own theme axes, measured:
 
-- goddess / mythic (awe inspired "goddesses", "medusa"; caitlyn
+- goddess / mythic - AUTHORED 2026-12-24 as the spirituality vertical
+  (spirituality-vocabulary.jsonl v0.1.0, see spirituality-vertical-proposal.md;
+  the 67-product goddess x celestial bridge now expressible via shared axes).
+  remaining brand axes below still pending. (awe inspired "goddesses", "medusa"; caitlyn
   "golden goddess"). evidence: 67 products merchandised as both celestial
   and golden-goddess - the strongest measured cross-term bridge the
   vocabulary cannot express today.

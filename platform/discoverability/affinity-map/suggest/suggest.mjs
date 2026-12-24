@@ -52,6 +52,16 @@ const prevalence = Object.fromEntries(
   readJsonl(join(HERE, "prevalence.jsonl")).map(r => [r.term, r.title_count]));
 
 const NAMES = Object.fromEntries(table.terms.map(t => [t.term, t.name]));
+// axis index (2026-12-24): latent cross-cutting facets (femininity,
+// protection, ...) -> [{term, raw, klass, vocabulary}]. axis seeding is
+// the disparate-yet-affine surface: one latent theme, every motif that
+// carries it, regardless of class (deity / amulet / plant / style / symbol).
+const AXES = {};
+for (const t of table.terms) {
+  for (const [f, info] of Object.entries(t.facets || {})) {
+    (AXES[f] ||= []).push({ term: t.term, raw: info.raw, klass: info.class, vocabulary: t.vocabulary });
+  }
+}
 const norm = (v, max) => max > 0 ? Math.min(1, v / max) : 0;
 const MAX = {
   seller: Math.max(...seller.map(r => r.count), 1),
@@ -163,12 +173,14 @@ function suggest(seeds, topN = 10) {
 // cli
 const argv = process.argv.slice(2);
 const seeds = [];
+const axisArgs = [];
 let profile = null, topN = 10, asJson = false;
 for (let i = 0; i < argv.length; i++) {
   if (argv[i] === "--seed") seeds.push(argv[++i]);
   else if (argv[i] === "--profile") profile = argv[++i];
   else if (argv[i] === "--top") topN = +argv[++i];
   else if (argv[i] === "--json") asJson = true;
+  else if (argv[i] === "--axis") axisArgs.push(argv[++i]);
 }
 if (profile) {
   const path = profile.match(/^\//) ? profile : join(AM, "corpus", "profiles", profile.endsWith(".json") ? profile : `${profile}.json`);
@@ -177,7 +189,27 @@ if (profile) {
   else if (p.seeds) seeds.push(...p.seeds);
   else throw new Error(`no seeds found in ${path}`);
 }
-if (!seeds.length) { console.error("usage: suggest.mjs --seed celestial [--profile p-003] [--top 10] [--json]"); process.exit(1); }
+// ---- axis mode: one latent theme -> every motif carrying it.
+// not fused with term families: an axis is not a term and families are
+// term-keyed. the declared axis weight IS the ranking (deterministic).
+if (axisArgs.length) {
+  for (const ax of axisArgs) {
+    const hits = (AXES[ax] || []).slice()
+      .sort((a, b) => b.raw - a.raw || a.term.localeCompare(b.term));
+    if (!hits.length) { console.error(`no terms carry axis '${ax}'`); process.exitCode = 1; continue; }
+    const top = hits.slice(0, topN);
+    if (asJson) console.log(JSON.stringify({ axis: ax, terms: top }, null, 1));
+    else {
+      console.log(`suggest() axis [${ax}] - ${hits.length} terms carry it (declared axis facet, raw weight)`);
+      top.forEach((h, i) => {
+        console.log(`\n${i + 1}. ${NAMES[h.term] || h.term}  —  ${h.raw.toFixed(3)}`);
+        console.log(`     · axis ${ax} ${h.raw.toFixed(2)} (${h.klass}) · ${h.vocabulary}`);
+      });
+    }
+  }
+  process.exit(process.exitCode || 0);
+}
+if (!seeds.length) { console.error("usage: suggest.mjs --seed celestial | --axis femininity [--profile p-003] [--top 10] [--json]"); process.exit(1); }
 
 const results = suggest(seeds, topN);
 if (asJson) console.log(JSON.stringify({ seeds, weights: WEIGHTS, results }, null, 1));

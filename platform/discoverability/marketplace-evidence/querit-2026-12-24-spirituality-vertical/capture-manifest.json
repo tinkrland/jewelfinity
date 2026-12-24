@@ -1,0 +1,101 @@
+{
+ "run_id": "qsv-2026-12-24",
+ "queries": {
+  "venus-aphrodite-attributes": {
+   "query": "Aphrodite Venus attributes sacred animals plants symbols rose dove myrtle copper planet Friday classical mythology",
+   "results": 5,
+   "sha256": "7522fc3b7ed820f260b20f269a8b21fabdbcfe517c974ed3f28b7e6bf4b45019",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Aphrodite_Acidalia",
+    "https://www.theoi.com/Olympios/Aphrodite.html?ref=mitosymas.com",
+    "https://www.britannica.com:443/EBchecked/topic/29573/Aphrodite",
+    "https://www.theoi.com/Olympios/AphroditeTreasures.html?utm_source=chatgpt.com",
+    "https://www.astratalk.com/blog/goddess-aphrodite-guide"
+   ]
+  },
+  "medusa-gorgoneion-aegis": {
+   "query": "Medusa gorgoneion apotropaic protective amulet Athena aegis shield classical mythology evil eye protection",
+   "results": 5,
+   "sha256": "b0d0217932a29e32d58fefbd49773d895ac2be6a23aae4f52b94486f5c4f583e",
+   "urls": [
+    "https://greekreporter.com/?p=724139",
+    "https://ywy-art.com/mythology/theme/gorgon/",
+    "https://greekreporter.com/2026/09/01/gorgoneion-medusa-terrifying-visage-ancient-greek-battles/",
+    "https://mythoskolis.com/en/entities/medusa/",
+    "http://www.arthistoryreference.com/t145/6179.htm"
+   ]
+  },
+  "athena-owl-olive": {
+   "query": "Athena Minerva attributes owl olive tree aegis helmet classical mythology symbols",
+   "results": 5,
+   "sha256": "8663f47ecf7c9f1eac2cb144f40a4b2d9178d86279f14508aacae5037f2b9195",
+   "urls": [
+    "https://www.grecia.cc/en/athena.html",
+    "https://www.madten.com/art/minerva-athena-prints",
+    "https://eclecticlight.co/2020/10/12/goddess-of-the-week-athena-minerva/",
+    "https://pressbooks.openedmb.ca/artisticliteracies/chapter/selected-myths-fables-and-legends-in-art-poetry-and-prose/",
+    "https://www.wikipedia.org/wiki/Athena"
+   ]
+  },
+  "artemis-apollo-moon-sun": {
+   "query": "Artemis Diana Apollo attributes moon deer cypress laurel sun classical mythology symbols",
+   "results": 5,
+   "sha256": "9559c8934c86df48724bf2df64fd87ccbfc18c1f3f9a01ec8a3182a8764323b9",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Artemis?oldid=1306197683",
+    "https://genname.io/mythology/greek/artemis",
+    "https://quicknode.quicknode-ipfs.com/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Artemis_Alphaea.html",
+    "https://en-academic.com/dic.nsf/enwiki/1463/",
+    "http://www.taggedwiki.zubiaga.org/new_content/28fee0ada2b9fd8defacf5207fd073fc"
+   ]
+  },
+  "norse-symbols": {
+   "query": "Norse mythology symbols Mjolnir Thor hammer protective amulet Freyja Valknut Odin Yggdrasil triquetra meaning",
+   "results": 5,
+   "sha256": "1ed24461b2ba32ef5319f742816ec602309868446e552daf8c2113ce9187a6a4",
+   "urls": [
+    "https://www.vikingwarriorshirts.com/blogs/news/norse-mythology-crash-course-for-people-who-dont-have-time-for-sagas",
+    "http://www.intua.net/forums/index.php?p=/discussion/16224/norse-symbols-and-their-meanings-ancient-viking-signs-of-strength-wisdom-and-destiny",
+    "https://www.norsevk.com/2024/03/unveiling-viking-symbols-and-their.html",
+    "https://thevikingherald.com/article/the-most-important-viking-symbols-a-primer/318",
+    "https://thenorsewind.com/blogs/norse-mythology/viking-symbols-their-meanings-the-hidden-power-behind-norse-designs"
+   ]
+  },
+  "egyptian-symbols": {
+   "query": "Egyptian mythology symbols ankh eye of Horus scarab lotus Isis tyet protection meaning",
+   "results": 5,
+   "sha256": "71484fccaf6aba46ca2b4f128ad7c981a05f54da246deeab1d161b791e92feef",
+   "urls": [
+    "https://egypttoursclub.com/en/blog/egyptian-symbols-and-their-meanings-explained-secrets-of-ancient-egypt-revealed",
+    "https://egyptfuntours.com/?p=20959",
+    "https://ancientsymbols.org/egyptian-symbols/page/3/",
+    "https://ancientsymbols.org/egyptian-symbols/page/4/",
+    "https://www.pyramidsland.com/blog/ancient-egyptian-symbols"
+   ]
+  },
+  "sacred-plants": {
+   "query": "sacred plants symbolism laurel Apollo olive Athena oak Zeus pomegranate Persephone lotus rose sacred meaning",
+   "results": 5,
+   "sha256": "a8f56da4df356ffc4f59a5743c104682211caedf4556a17c1611a735411a6b6b",
+   "urls": [
+    "https://www.historyandmyths.com/2026/06/trees-sacred-plants-greek-mythology.html",
+    "https://angelynum.com/?p=84009",
+    "https://sacredwellministries.wordpress.com/tag/magic/",
+    "https://www.lightforcenetwork.com/?p=5123",
+    "https://www.bloomandsong.com/hong-kong-wedding-flowers/a-guide-to-flower-themes-in-roman-mythology"
+   ]
+  },
+  "evil-eye-hamsa": {
+   "query": "evil eye nazar hamsa apotropaic protection amulet Mediterranean culture history",
+   "results": 5,
+   "sha256": "8aaf4317fb7fec73d05d2e5cf43d654b1b21cd4289eb9aa81fbdfd5cabaf5bd6",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Nazarl\u0131k",
+    "https://www.hitchhikersguidetoreligion.com/superstitions/the-evil-eye/",
+    "https://www.mntl.world/why-do-so-many-cultures-invent-protection-talismans/",
+    "https://www.mentalfloss.com/culture/folklore-mythology/meaning-history-evil-eye?utm_source=RSS",
+    "https://www.bbc.com/culture/article/20180216-the-strange-power-of-the-evil-eye"
+   ]
+  }
+ }
+}

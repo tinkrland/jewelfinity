@@ -1,8 +1,8 @@
 {
   "schema": "affinity-map-config-v1",
-  "version": "0.2.0",
-  "updated": "2026-10-10",
-  "description": "scoring configuration for the structural affinity table. every weight and every facet crosswalk choice lives here, never in a code constant and never in a model. changing any value in this file is a versioned config change and changes the output hash. 2026-10-10: v0.2.0 adds the tarot_card facet crosswalk (owner-authorized tarot records; motifs-only, no pseudo-facets).",
+  "version": "0.3.0",
+  "updated": "2026-12-24",
+  "description": "scoring configuration for the structural affinity table. every weight and every facet crosswalk choice lives here, never in a code constant and never in a model. changing any value in this file is a versioned config change and changes the output hash. 2026-10-10: v0.2.0 adds the tarot_card facet crosswalk (owner-authorized tarot records; motifs-only, no pseudo-facets). 2026-12-24: v0.3.0 adds the spirituality vertical (owner-authorized): deities, amulets and sacred plants with features (motif facts) and axes (latent cross-cutting themes: femininity, protection, love_beauty, wisdom, war_power, death_underworld, rebirth, fortune, magic, healing, victory, peace, storm, purity, desire, motherhood, wild, dread, envy, life, fertility, sea, strength). stone-free per the solimet rule.",
   "inputs": [
     {
       "key": "style-vocabulary",
@@ -18,6 +18,11 @@
       "key": "wear-context",
       "path": "offerings/styles/wear-context-vocabulary.jsonl",
       "term_id_field": "context_id"
+    },
+    {
+      "key": "spirituality",
+      "path": "offerings/styles/spirituality-vocabulary.jsonl",
+      "term_id_field": "spiritual_id"
     }
   ],
   "scoring": {
@@ -92,6 +97,18 @@
       {
         "field": "motifs",
         "class": "feature",
+        "weight": 1.0
+      }
+    ],
+    "spirituality": [
+      {
+        "field": "features",
+        "class": "feature",
+        "weight": 1.0
+      },
+      {
+        "field": "axes",
+        "class": "axis",
         "weight": 1.0
       }
     ]
