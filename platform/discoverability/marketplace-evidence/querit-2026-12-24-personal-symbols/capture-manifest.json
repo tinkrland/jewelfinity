@@ -1,0 +1,57 @@
+{
+ "run_id": "qps-2026-12-24",
+ "engine": "querit",
+ "captured": "2026-12-24",
+ "queries": {
+  "birth-flower-jewelry-trend": {
+   "query": "birth flower jewelry trend popularity which birth month flowers most popular necklaces 2025 2026",
+   "results": 5,
+   "sha256": "0598b8b20716cda2e2d61e96e6bd56329912e5d2244698074cca4eed7519e0a2"
+  },
+  "birth-flower-meanings": {
+   "query": "birth month flower meanings list all 12 months january carnation february violet march daffodil",
+   "results": 5,
+   "sha256": "e4b0cb00ddac3aeab0bc646143597b0e1a0b3b661efc1e6f71a2ed52ca6db54a"
+  },
+  "birthstone-jewelry-market": {
+   "query": "birthstone jewelry popularity market share cultural significance which birthstones most popular",
+   "results": 5,
+   "sha256": "d3aba8bfdd075b863d3b328648f8e6b804d4b208239fe2e451cda4f1ee63ba4c"
+  },
+  "birthstone-list": {
+   "query": "official birthstone list by month modern traditional american gem society",
+   "results": 5,
+   "sha256": "80ff335aa5b7715c9ec9c57f9508afce5972114c44d3d65a92c534ecbb63fc8e"
+  },
+  "constellation-jewelry-trend": {
+   "query": "birth constellation jewelry zodiac constellation necklace trend popularity zodiac sign jewelry statistics",
+   "results": 5,
+   "sha256": "475531c0c339ec98bf41c288dd9ec7cb84f0925d0f4ed415ba531afee5634de8"
+  },
+  "angel-number-jewelry": {
+   "query": "angel number jewelry 111 222 333 444 555 777 popularity necklaces pendant trend",
+   "results": 5,
+   "sha256": "8de05e3e751db81ca67760397b9a4727c852d92f7fc19f2bc91aaab0b8f33c5f"
+  },
+  "angel-numbers-1111": {
+   "query": "11:11 angel numbers meaning phenomenon why people see repeating numbers jewelry",
+   "results": 5,
+   "sha256": "9af17ca468df36353b033978404e0567a9d4b6fe3298f8a62a50757f3fd63c7e"
+  },
+  "personalized-jewelry-market": {
+   "query": "personalized jewelry market growth statistics birth flower name necklace best selling category",
+   "results": 5,
+   "sha256": "896541788828e49560385f9a7b20f145ad67b866c20ae75731f3ef29df4b5641"
+  },
+  "zodiac-necklace-demand": {
+   "query": "zodiac sign necklace sales demand statistics Gen Z astrology jewelry trend 2025 2026 which zodiac signs most popular",
+   "results": 5,
+   "sha256": "014ac35896852735236dd1edf5df9e6f3b12417d3b53d5c48291d66f76807b66"
+  },
+  "angel-number-demand": {
+   "query": "444 555 777 angel number necklace sales demand best selling numbers numerology jewelry trend",
+   "results": 5,
+   "sha256": "541d2217a09f2103adbb1e7c8c607f030fd232104d02faeb09f92ddbb76ffbe1"
+  }
+ }
+}
