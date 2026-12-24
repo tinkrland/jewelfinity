@@ -1,0 +1,76 @@
+{
+ "run_id": "c3sv-2026-12-24",
+ "endpoint": "POST /v1/search",
+ "searches": {
+  "medusa": {
+   "query": "medusa necklace",
+   "results": 30,
+   "sha256": "f5f5747791f62a6aa377f4573641b4629e86aecbd96d98757741f89f223c2b6f"
+  },
+  "goddess": {
+   "query": "goddess necklace",
+   "results": 30,
+   "sha256": "4233564354dfaf2a39d8b5c88f1e1c799c8b72cce181ddf685583b5faf10f155"
+  },
+  "athena": {
+   "query": "athena necklace",
+   "results": 30,
+   "sha256": "926c2dd0e683b5c24bb63539066dbe8babf28100e14b783687c83b778fa6c925"
+  },
+  "mjolnir": {
+   "query": "thor hammer necklace",
+   "results": 30,
+   "sha256": "f0e02d3e96ff6d6235e61f693b7e6fd198ded6d31e95cf14b08af2283ab514ae"
+  },
+  "ankh": {
+   "query": "ankh necklace",
+   "results": 30,
+   "sha256": "ae55e33055ae0718e0fe29930e4eccdd3955d8f496ca4ef788890a173bd5aaae"
+  },
+  "horus": {
+   "query": "eye of horus necklace",
+   "results": 30,
+   "sha256": "a27b8b981b3db1e70ca2c08e056524c3c81e4e960c8aeea7c962ddc7b0353882"
+  },
+  "evil-eye": {
+   "query": "evil eye necklace",
+   "results": 30,
+   "sha256": "5c884207f2aeb8d1c560ee0949dbd8331595f318a32549752e6e0c1eb60387e4"
+  },
+  "hamsa": {
+   "query": "hamsa necklace",
+   "results": 30,
+   "sha256": "7a48b2c9d7f5965af88c96c64a739bd4e42d6c049531069b8e73e18672f6903a"
+  },
+  "valknut": {
+   "query": "valknut necklace",
+   "results": 30,
+   "sha256": "17608fb6d48f2ffeb49130de8533c2c89cb68546960badb9724ad3c8f0f15b19"
+  },
+  "laurel": {
+   "query": "laurel necklace",
+   "results": 30,
+   "sha256": "1b9850aec4cee506e8ce3ec0a040cf790f140367705360c5a7d7e596676af504"
+  },
+  "lotus": {
+   "query": "lotus necklace",
+   "results": 30,
+   "sha256": "71257833bcf56b75afa7860774786e2a8cc0bcb7467f345af3b415fa917b66e2"
+  },
+  "rose": {
+   "query": "rose necklace",
+   "results": 29,
+   "sha256": "db75d8b8e2de231b023a57c1426132c4e2793cb82a1136feb9d87b6c8440f0ad"
+  },
+  "olive-leaf": {
+   "query": "olive leaf necklace",
+   "results": 30,
+   "sha256": "13f65e0431b6d522460bacd48f4cf9a405601a078727169d4c177e2e66a5376e"
+  },
+  "clover": {
+   "query": "four leaf clover necklace",
+   "results": 30,
+   "sha256": "d4b4d57999e4395673bccd13111c808d57ed46227da6091b61436c17b76722a4"
+  }
+ }
+}

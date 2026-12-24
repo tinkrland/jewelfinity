@@ -4,6 +4,11 @@ standing rule: no vocabulary change without explicit owner authorization.
 this file is the waiting list, with the evidence each candidate would
 stand on. nothing here is authored into the vocabularies yet.
 
+the mythic/amuletic/botanical arm is scoped in
+spirituality-vertical-proposal.md (draft, 2026-12-24, evidence run
+c3sv-2026-12-24); its candidates supersede the loose 'goddess/mythic'
+line below when authorized.
+
 ## from the brand merchandising register (2026-10-14 capture)
 
 source: collection-overlaps.jsonl + brand-merchandising-structure/ (23

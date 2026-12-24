@@ -1,0 +1,31 @@
+{
+ "run_id": "c3sv-2026-12-24",
+ "endpoint": "POST /v1/similar",
+ "calls": {
+  "medusa": {
+   "seed": "33yvTvQ",
+   "results": 20,
+   "sha256": "8a21154834ad9fd5185310ac1c40ba7a706928131bd630856283d7dd6fb127f4"
+  },
+  "evil-eye": {
+   "seed": "iB84tWm",
+   "results": 20,
+   "sha256": "79761d26d4888360806232ef8ad9e11554db494fd88f8d2a3c4cfbb03482b535"
+  },
+  "mjolnir": {
+   "seed": "EYwUjvE",
+   "results": 20,
+   "sha256": "e315c4934679beda414fbe738813cc3a66cfc95559584498b26cc512b545217f"
+  },
+  "lotus": {
+   "seed": "F34xgje",
+   "results": 20,
+   "sha256": "2cbbbb73b5b414360b8c9ff516ae60749d4d0e06aee5927684dad6d578012986"
+  },
+  "athena": {
+   "seed": "Y1B7mEv",
+   "results": 20,
+   "sha256": "ec974c3fe1849401fc6dce5a6e08cb516ca7f73e4028f8de8769e18cb7b892ea"
+  }
+ }
+}

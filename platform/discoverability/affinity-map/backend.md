@@ -136,3 +136,4 @@ load-all script is the moment it becomes one command.
 - weights are declared priors. they are auditable and one line to change,
   but they are not learned, and nothing here should be read as a trained
   model.
+- spirituality vertical proposal (draft 2026-12-24): mythic/amuletic/botanical, correspondence-chain bridge, evidence captured; awaiting authorization.
