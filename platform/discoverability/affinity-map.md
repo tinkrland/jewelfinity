@@ -105,7 +105,14 @@ provenance-graph/ prototype (schema, deterministic loader, query set)
 defines it; committed artifacts stay primary truth and the graph stays
 derived and rebuildable. the phase-two co-occurrence features - co-saves,
 co-follows, neighborhood queries, the multi-hop association graph - load
-into the same instance as a separate relationship family. falkordb never
+into the same instance as a separate relationship family. built so far
+(2026-10-14..10-25, see affinity-map/backend.md): co_occurs_with (seller
+register, 69 edges), co_curated_with (curator register, empty - awaiting
+storefront-level capture), co_merchandised_with (brand merchandising acts,
+structure captured, 23 collection pairs), co_similar_with (third-party
+algorithmic similarity, 262 edges), and the consumer surface suggest()
+(query-time fusion with provenance trails). true behavioral co-saves and
+co-follows remain unbuilt pending end-user signal data. falkordb never
 holds primary truth, so it can be dropped and rebuilt without losing
 anything.
 

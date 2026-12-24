@@ -1,0 +1,56 @@
+# pending vocabulary extensions (awaiting explicit owner authorization)
+
+standing rule: no vocabulary change without explicit owner authorization.
+this file is the waiting list, with the evidence each candidate would
+stand on. nothing here is authored into the vocabularies yet.
+
+## from the brand merchandising register (2026-10-14 capture)
+
+source: collection-overlaps.jsonl + brand-merchandising-structure/ (23
+themed collections, three brands). the brands' own theme axes, measured:
+
+- goddess / mythic (awe inspired "goddesses", "medusa"; caitlyn
+  "golden goddess"). evidence: 67 products merchandised as both celestial
+  and golden-goddess - the strongest measured cross-term bridge the
+  vocabulary cannot express today.
+- y2k (evryjewels "y2k collection"/"y2k edit", 173 products)
+- pearl (evryjewels pearl collection/edit; caitlyn moonlit amethyst is
+  stone-based - see solimet note)
+- charm (evryjewels charms, charm bundle builder, lucky charm)
+- butterfly, heart, initial, angel number (evryjewels collections)
+- serpent / snake (awe inspired "the snake collection"; note the governed
+  victorian phrase 'serpent ring' already leans here)
+- evil eye (seen in the ltk/creator register; not yet captured as a corpus)
+
+solimet note: goddess/y2k/charm/butterfly/heart/initial/angel-number/
+serpent/evil-eye are all metal-engravable = solimet-native. pearl is
+organic-gem = NOT solimet. keep the distinction when authoring facets.
+
+## from the personal-symbol register (2026-12-24 research)
+
+source: querit-2026-12-24-personal-symbols/ (research note + raws).
+
+- birth flower (12 months, primary + second flower, almanac meanings).
+  solimet-native: engraved/cast flower charms. the personalization form is
+  the strongest-selling jewelry pattern in the register.
+- birth constellation (engraved star-map lines that never name the sign).
+  distinct from sign_* terms: the product form is the constellation, the
+  affinity is celestial-adjacent. solimet-native.
+- angel numbers (111/222/333/444/555/666/777/888/999/1111 + clock
+  11:11/1:11; numerology "vibration of numbers"; personal numbers explain
+  custom-number pieces). solimet-native.
+- birthstone (12 months, modern 1912 vs traditional polish lists).
+  stone-based = outside the stone-free vocabulary. if it ever enters, the
+  solimet-compatible form is birth-month/enamel, not gemstone facets.
+
+## design warnings (do not skip these when authoring)
+
+- birth month/date pairings are calendar FACTS, not learned affinity.
+  they enter as attribute assignments (profile facts), never as
+  similarity edges between terms.
+- the register is personal-identity symbolism, a different semantic layer
+  from the style / symbol / wear-context vocabularies. do not flatten it
+  into the existing facets without a reviewed citation per the spec.
+- extension order suggested by measured demand: birth flower (highest
+  commerce volume), angel numbers, constellation engraving, then the brand
+  axes (goddess first - it has the measured 67-product bridge).

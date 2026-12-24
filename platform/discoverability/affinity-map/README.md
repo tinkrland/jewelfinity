@@ -1,16 +1,21 @@
-# affinity-map v0.1: the structural affinity table
+# affinity-map: the structural prior and the evidence backend
 
-status: implemented cold-start half. this directory implements the structural
-half of the [affinity-map spec](../affinity-map.md): a deterministic
-taste-intelligence engine that sits between engagement capture and ranking
-policy. the policy layer owns every ranking call; this engine only computes.
+status: cold-start half implemented, evidence families and the consumer
+surface built on top (consolidated 2026-12-24). the whole backend is mapped
+in [backend.md](backend.md): the structural prior, the four evidence
+families, suggest(), the graph load, the gates and the honest limits.
+this readme documents the structural table itself, which remains the spine.
+
+the engine is a deterministic taste-intelligence layer between engagement
+capture and ranking policy. the policy layer owns every ranking call; this
+engine only computes.
 
 ## what this is
 
 `affinity-table.json` answers "people who like x also like y" before any
 signal volume exists. it is a structural prior computed from the governed
 vocabulary alone, over the union of all three vocabularies: the 13 styles,
-the 24 symbols and the 4 wear contexts, 41 terms total. later, real
+the 44 symbols and the 4 wear contexts, 61 terms total. later, real
 co-occurrence counts blend with this prior deterministically. it seeds the
 authored affinity corpus without authoring corpus profiles yet: that stays
 an open item in the spec.

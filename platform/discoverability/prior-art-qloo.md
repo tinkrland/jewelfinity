@@ -85,3 +85,16 @@ read their knowledge center: affinity, insights api, score methodology.
   output ("which entities, which attributes"), the provenance graph
   here is the actual computation, edge by edge. that is the honest
   difference worth keeping.
+
+## hands-on recon, 2026-10-15 (recon only, no dependency)
+
+owner supplied a hackathon-tier access key; the insights api was exercised
+directly to see the mechanics: composed signals (interest entities + tags +
+demographics + location) over a typed entity graph, results ranked by a
+per-result affinity score, popularity as a prior, silent-ignore parameter
+handling, and no "why" exposed anywhere. three lessons went into our
+suggest() (2026-10-15, c2fca39): similarity is computed at query time from
+composed signals rather than stored as edges; popularity belongs inside the
+fusion; and the opacity is the gap to beat - our trails show the facets,
+titles and collections behind every score. no qloo code, data or runtime
+dependency entered the repo.

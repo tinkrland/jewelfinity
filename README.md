@@ -3,7 +3,14 @@
 the affinity-map taste engine, decoupled from sculptura.
 
 - spec: platform/discoverability/affinity-map.md
+- backend map: platform/discoverability/affinity-map/backend.md (consolidated 2026-12-24)
 - module: platform/discoverability/affinity-map/ (build + check scripts, config, table, corpus)
+  - structural prior: affinity-table.json (61 terms, pinned hashes)
+  - evidence families: corpus-co-occurrence/ (seller co-titles, curator
+    endorsements, brand merchandising, third-party algorithmic similarity)
+  - consumer surface: suggest/ (query-time fusion, provenance trails)
+  - graph: provenance-graph/ (why-layer loader + load-all.sh for the families)
+  - waiting list: pending-extensions.md (vocabulary candidates, owner-gated)
 - marketplace evidence: platform/discoverability/marketplace-evidence/
 
 ## the research portion: visual data curation and style analysis research
