@@ -92,7 +92,7 @@
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Archive Hedgehog Ring", "solimet_title_check": true, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Archive Lapis & Gold Necklace", "solimet_title_check": false, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Archive Evil Eye Studs", "solimet_title_check": true, "filter": "segment-solimet-v3"}
-{"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Archive Labradorite Necklace / Wrap Bracelet", "solimet_title_check": true, "filter": "segment-solimet-v3"}
+{"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Archive Labradorite Necklace / Wrap Bracelet", "solimet_title_check": false, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Archive Cosmic Wonder Lariat", "solimet_title_check": true, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Archive Dark Jade Ear Cuff", "solimet_title_check": false, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Archive Lunula Chandelier Studs", "solimet_title_check": true, "filter": "segment-solimet-v3"}
@@ -178,7 +178,7 @@
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Diamond Huggie Earrings", "solimet_title_check": false, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Petal Drop Earrings", "solimet_title_check": true, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Mini Petal Drop Earrings", "solimet_title_check": true, "filter": "segment-solimet-v3"}
-{"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Labradorite Boho Kite Earrings", "solimet_title_check": true, "filter": "segment-solimet-v3"}
+{"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Labradorite Boho Kite Earrings", "solimet_title_check": false, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Gemstone Blue Radiant Heart Studs", "solimet_title_check": false, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Collector Huggies Earrings", "solimet_title_check": true, "filter": "segment-solimet-v3"}
 {"source": "aweinspired", "query": "brand catalog", "run_id": null, "title": "Gemstone Tennis Bracelet", "solimet_title_check": false, "filter": "segment-solimet-v3"}

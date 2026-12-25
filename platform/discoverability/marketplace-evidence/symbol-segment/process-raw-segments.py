@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""segment-solimet v3 (v2 + moissanite/spinel stone words; v2 was v1 + non-jewelry media words): process raw segment captures into solimet-checked
+"""segment-solimet v4 (v3 + gem-variety tail; v3 was v2 + moissanite/spinel; v2 was v1 + non-jewelry media words): process raw segment captures into solimet-checked
 jsonl for the segment-inclusive sim corpus.
 
 the raw .json captures (apify/actor dumps) predate the processed jsonl
@@ -12,6 +12,14 @@ for etsy-tarot (94), ebay-tarot (89), etsy-zodiac (71); mercari-us-tarot
 85 vs recorded 88 and shein-tarot 79 vs recorded 80 - the earlier
 inline passes were not perfectly uniform; this gate is the conservative
 variant (title names a stone/plastic/non-jewelry term -> flagged).
+
+v4 calibration (2026-12-24, owner "patch it"): re-ran over every raw
+capture; the gem tail flags exactly 3 titles, all in the shopify brand
+catalogs (aweinspired: "Archive Labradorite Necklace / Wrap Bracelet",
+"Labradorite Boho Kite Earrings"; caitlynminimalist: "Tiger's Eye Vine
+Drop Studs"). platform segment corpora byte-identical; co-occurrence
+pairs unchanged (hash-only), co-similar clean-counters on 43 pairs
+tightened, edge count unchanged at 262, suggest() unchanged.
 
 usage: python3 process-raw-segments.py   (writes *.solimet.jsonl)
 """
@@ -32,7 +40,24 @@ STONE = ["diamond", "diamonds", "cz", "cubic zirconia", "zircon", "zirconia",
     # wear-battery regate showed 122 moissanite-set bands (eternity/anniversary/
     # wedding/promise) passing as solimet-clean. both are stones, zero
     # collision risk on metal-only titles.
-    "moissanite", "spinel"]
+    "moissanite", "spinel",
+    # segment-solimet v4 (2026-12-24): the gem-variety tail. the
+    # storefront run c3store-2026-12-24 measured the gap directly:
+    # labradorite x2 and hematite x4 in karma & luck collection titles
+    # passed v3 as solimet-clean. gem-heavy storefronts (spiritual
+    # brands especially) name varieties, not categories. collision rule
+    # unchanged: a title naming a stone variety is flagged; metal-only
+    # titles carry none of these words. bare stone/stones/gem/gems were
+    # already present in v1 - a projection-script copy missing them was
+    # the 'Multi-Stone slips' observation, not a gate defect.
+    "labradorite", "hematite", "aventurine", "sunstone", "larimar",
+    "kunzite", "sodalite", "howlite", "unakite", "prehnite", "moldavite",
+    "azurite", "scolecite", "tanzanite", "morganite", "iolite", "kyanite",
+    "pyrite", "fluorite", "sardonyx", "bloodstone", "tiger's eye",
+    "tigers eye", "chrysoprase", "chalcedony", "amazonite", "apatite",
+    "danburite", "dumortierite", "epidote", "heliodor", "hiddenite",
+    "rhodonite", "rhodochrosite", "seraphinite", "shungite", "smithsonite",
+    "sugilite", "variscite", "charoite", "zoisite", "thulite"]
 PLASTIC = ["resin", "acrylic", "plastic", "polymer", "clay"]
 NON_JEWELRY = ["t-shirt", "tee shirt", "shoe charm", "gift card", "sticker",
     # segment-solimet-v2 (2026-10-11): non-jewelry MEDIA register, added after

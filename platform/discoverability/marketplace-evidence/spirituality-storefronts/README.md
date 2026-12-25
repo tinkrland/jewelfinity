@@ -45,3 +45,13 @@ carry ZERO vocabulary phrases.
 - projection unit for future storefront batteries should be collections +
   product titles, with collections weighted first (they are the brand's own
   taxonomy, not keyword luck).
+
+## gate v4 correction (2026-12-24, owner "patch it")
+
+the earlier note here claimed "Multi-Stone slips v3" and gift cards pass -
+both were artifacts of this capture's projection script carrying an
+incomplete copy of the gate. the real v3 list already contains bare
+stone/stones/gem/gems and "gift card". the genuine gap was the
+gem-variety tail only: labradorite x2, hematite x4 in these catalogs.
+gate bumped to v4 (42 variety words), re-ran every corpus: exactly 3
+titles flagged, all shopify brand catalogs; platform corpora unchanged.
