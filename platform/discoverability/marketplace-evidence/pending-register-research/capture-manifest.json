@@ -1,0 +1,104 @@
+{
+ "run": "c3pr-2026-12-24",
+ "kind": "channel3-presence",
+ "queries": {
+  "y2k": {
+   "query": "y2k jewelry",
+   "results": 30,
+   "sha256": "2356e489a147b35f673f8ffb96cdf7e20198fc0a6cf4c7466eceb9a8b5918d59"
+  },
+  "pearl": {
+   "query": "pearl necklace",
+   "results": 30,
+   "sha256": "3ba0a46a76ed2db88249259d0a5e0bb6adc0944dc8b309fad384f6fec1e07fac"
+  },
+  "butterfly": {
+   "query": "butterfly necklace",
+   "results": 30,
+   "sha256": "d4f1b38864ef8cee7677020827d8d33929623df4bf65091ce4adb6904d702fb5"
+  },
+  "initial": {
+   "query": "initial necklace",
+   "results": 30,
+   "sha256": "c86c8de6e4ee24be4f4de973da1f64b00866b60c48f03e5494ace7617158b1f2"
+  },
+  "angel-number": {
+   "query": "angel number bracelet",
+   "results": 30,
+   "sha256": "0ce1da51dcaad0857e0ea09289108d8760bd4443a59dce56c6965df5cfa1a00a"
+  },
+  "omamori": {
+   "query": "omamori charm",
+   "results": 30,
+   "sha256": "6e7863849c7b2b60340a2496e510548254930e269ce942a09aa926670dcc1ef3"
+  },
+  "numerology": {
+   "query": "numerology necklace",
+   "results": 30,
+   "sha256": "9d63a03c82730297cf80fa086f7496e70669b86f08d418e651008779347a2fcf"
+  },
+  "birth-flower": {
+   "query": "birth flower charm",
+   "results": 30,
+   "sha256": "5b12f73f54328e061382e977877a68d54504e2f6c6354d41f5717e5783e77edf"
+  },
+  "tree-of-life": {
+   "query": "tree of life necklace",
+   "results": 30,
+   "sha256": "da072f33b6bca10757fa7f6b52a2c1bce26f497e3db915777920806c52ca4c35"
+  },
+  "serpent": {
+   "query": "snake necklace",
+   "results": 30,
+   "sha256": "40402f5b0266bc02698cc387e0dea20784d59e159af1ffffa443274cc451659f"
+  }
+ },
+ "bridges": {
+  "omamori": {
+   "seed": "DJt6KJu",
+   "neighbors": 15,
+   "hits": {
+    "charm": 3,
+    "eye": 8,
+    "evil eye": 6
+   },
+   "sha256": "50cd43a4925ee428fcb0822afef29d4b28f95e335032a969b03bdce381d50243"
+  },
+  "angel-number": {
+   "seed": "0AZcVmG",
+   "neighbors": 15,
+   "hits": {
+    "number": 10
+   },
+   "sha256": "38cdde07b418cce5f0717c611a0882e6c8d3da1da1d290b4524562852ebfa9d2"
+  }
+ },
+ "storefront": {
+  "kl-angel-numbers": {
+   "url": "https://www.karmaandluck.com/collections/angel-numbers-by-spiritual-gangster-and-karma-and-luck",
+   "success": true,
+   "titles": 41,
+   "sample": [
+    "Moonlit Wisdom Owl Opal Necklace",
+    "Lunar Blessings Multi-Charm Bracelet",
+    "Celestial Balance Opal Mandala Necklace",
+    "Serene Protection Pearl Evil Eye Lotus Bracelet",
+    "Moonlit Awakening Labradorite Lotus Necklace"
+   ],
+   "sha256": "6e3be50deeb33ccc09bd2b7aedc8f7fffff441ed5fa28f5f7f2d8ec262a4acd4"
+  },
+  "kl-omamori": {
+   "url": "https://www.karmaandluck.com/collections/new-omamori-collection",
+   "success": true,
+   "titles": 38,
+   "sample": [
+    "Moonlit Wisdom Owl Opal Necklace",
+    "Lunar Blessings Multi-Charm Bracelet",
+    "Celestial Balance Opal Mandala Necklace",
+    "Serene Protection Pearl Evil Eye Lotus Bracelet",
+    "Moonlit Awakening Labradorite Lotus Necklace"
+   ],
+   "sha256": "10736d5ec9705a3de6689ec61f021d0f1e153551f280e6c022e193a8c58c58e4"
+  }
+ }
+}
