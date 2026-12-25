@@ -62,3 +62,13 @@ source: querit-2026-12-24-personal-symbols/ (research note + raws).
 - extension order suggested by measured demand: birth flower (highest
   commerce volume), angel numbers, constellation engraving, then the brand
   axes (goddess first - it has the measured 67-product bridge).
+
+## storefront evidence added (2026-12-24, run c3store-2026-12-24)
+
+firecrawl captures of karmaandluck.com and tohumdesign.com (see
+marketplace-evidence/spirituality-storefronts/): evil eye has dedicated
+collections at BOTH brands - the strongest merchandising evidence for the
+amuletic arm. karma & luck also merchandises angel numbers, numerology and
+omamori. NEW candidates from the storefront taxonomy: omamori (japanese
+protective amulet), numerology axis. solimet gate gap flagged: labradorite,
+hematite pass v3 as clean.

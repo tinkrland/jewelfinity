@@ -1,0 +1,17 @@
+{
+ "run": "c3store-2026-12-24",
+ "captures": {
+  "karmaandluck-all": {
+   "url": "https://www.karmaandluck.com/collections/all",
+   "success": true,
+   "markdown_len": 75245,
+   "sha256": "268937e23eb820d78b53288fc734a64bc8dbe94be4fe21fa0515f4ccda8633af"
+  },
+  "tohumdesign-all": {
+   "url": "https://www.tohumdesign.com/collections/all",
+   "success": true,
+   "markdown_len": 41887,
+   "sha256": "e0238b9d7c08216a4f8f7e3287e2884f90977bb30329c68650c50383ca7003dc"
+  }
+ }
+}
