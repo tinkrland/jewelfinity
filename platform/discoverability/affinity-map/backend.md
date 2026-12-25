@@ -80,6 +80,23 @@ of the understanding, never a marketing push (spec ruling, unchanged).
      families are separate relationship types; the why-layer never depends
      on them.
 
+## verticals (owner 2026-12-24: "spirituality is another vertical")
+
+four separate layers: style, symbol, wear-context, spirituality. each
+vocabulary input declares its vertical (config v0.3.1). separation rules,
+enforced in suggest.mjs:
+
+- axes never merge across verticals. an axis belongs to the vertical whose
+  terms carry it (femininity -> spirituality); an axis spanning verticals
+  is refused as a dilution bug, not celebrated as breadth.
+- joint axis queries (--axis a --axis b) must resolve to ONE vertical.
+- --vertical scopes the SURFACE (which vertical's terms may appear in
+  results). it never cuts the evidence: cross-vertical affinity (prior,
+  families) still flows - celestial's neighbors are tarot cards, which is
+  the point of the union. scoping and scoring are different concerns.
+- axes inside a vertical stay separate too: softness, rage and motherhood
+  are distinct axes, never collapsed into one femininity scalar.
+
 ## gates and policies (hold for every family)
 
 - solimet v3 title gate on all corpus work (stone-free).

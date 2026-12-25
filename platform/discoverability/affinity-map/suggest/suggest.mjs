@@ -62,6 +62,20 @@ for (const t of table.terms) {
     (AXES[f] ||= []).push({ term: t.term, raw: info.raw, klass: info.class, vocabulary: t.vocabulary });
   }
 }
+// verticals (owner 2026-12-24: "axes separation is important to not dilute
+// it down. spirituality is another vertical"). an axis belongs to the
+// vertical whose terms carry it; an axis spanning verticals is a dilution
+// bug, not a feature, and is refused. --vertical scopes the surface only -
+// cross-vertical evidence (prior, families) is never cut.
+const VERTICAL_OF = { "style-vocabulary": "style", "symbol": "symbol",
+  "wear-context": "wear-context", "spirituality": "spirituality" };
+const axisVertical = (ax) => {
+  const verts = new Set((AXES[ax] || []).map(h => VERTICAL_OF[h.vocabulary] || h.vocabulary));
+  if (verts.size > 1) throw new Error(`axis '${ax}' spans verticals (${[...verts].join(", ")}) - dilution guard`);
+  return [...verts][0] || null;
+};
+const TERM_VERTICAL = Object.fromEntries(
+  table.terms.map(t => [t.term, VERTICAL_OF[t.vocabulary] || t.vocabulary]));
 const norm = (v, max) => max > 0 ? Math.min(1, v / max) : 0;
 const MAX = {
   seller: Math.max(...seller.map(r => r.count), 1),
@@ -174,12 +188,13 @@ function suggest(seeds, topN = 10) {
 const argv = process.argv.slice(2);
 const seeds = [];
 const axisArgs = [];
-let profile = null, topN = 10, asJson = false;
+let profile = null, topN = 10, asJson = false, verticalArg = null;
 for (let i = 0; i < argv.length; i++) {
   if (argv[i] === "--seed") seeds.push(argv[++i]);
   else if (argv[i] === "--profile") profile = argv[++i];
   else if (argv[i] === "--top") topN = +argv[++i];
   else if (argv[i] === "--json") asJson = true;
+  else if (argv[i] === "--vertical") verticalArg = argv[++i];
   else if (argv[i] === "--axis") axisArgs.push(argv[++i]);
 }
 if (profile) {
@@ -197,6 +212,8 @@ if (profile) {
 // other family. owner 2026-12-24: femininity splits into softness and
 // rage sides, motherhood on its own axis - joints make that queryable.
 if (axisArgs.length > 1) {
+  const jv = new Set(axisArgs.map(axisVertical));
+  if (jv.size > 1) { console.error(`joint axes span verticals (${[...jv].join(", ")}) - refused: one vertical per joint query`); process.exit(1); }
   const pool = new Map();
   for (const ax of axisArgs)
     for (const h of (AXES[ax] || []))
@@ -225,7 +242,7 @@ if (axisArgs.length) {
     const top = hits.slice(0, topN);
     if (asJson) console.log(JSON.stringify({ axis: ax, terms: top }, null, 1));
     else {
-      console.log(`suggest() axis [${ax}] - ${hits.length} terms carry it (declared axis facet, raw weight)`);
+      console.log(`suggest() axis [${ax}] (vertical: ${axisVertical(ax)}) - ${hits.length} terms carry it (declared axis facet, raw weight)`);
       top.forEach((h, i) => {
         console.log(`\n${i + 1}. ${NAMES[h.term] || h.term}  —  ${h.raw.toFixed(3)}`);
         console.log(`     · axis ${ax} ${h.raw.toFixed(2)} (${h.klass}) · ${h.vocabulary}`);
@@ -236,7 +253,11 @@ if (axisArgs.length) {
 }
 if (!seeds.length) { console.error("usage: suggest.mjs --seed celestial | --axis femininity [--profile p-003] [--top 10] [--json]"); process.exit(1); }
 
-const results = suggest(seeds, topN);
+let results = suggest(seeds, topN);
+// --vertical scopes the SURFACE (which vertical's terms may appear);
+// evidence still flows across verticals - the prior and families are
+// never cut by this flag (owner 2026-12-24).
+if (verticalArg) results = results.filter(r => TERM_VERTICAL[r.term] === verticalArg);
 if (asJson) console.log(JSON.stringify({ seeds, weights: WEIGHTS, results }, null, 1));
 else {
   console.log(`suggest() for [${seeds.join(", ")}]  (weights: ${JSON.stringify(WEIGHTS)})`);

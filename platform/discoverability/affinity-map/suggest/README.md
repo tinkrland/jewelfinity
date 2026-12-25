@@ -79,3 +79,11 @@ axis a term does not carry), so the plane stays comparable:
 
 demeter appearing on both sides is the design working: the two sides are
 axes, not camps.
+
+## verticals and axis scoping (2026-12-24)
+
+verticals are separate layers (style, symbol, wear-context, spirituality).
+`--axis` names a latent theme inside ONE vertical (axes spanning verticals
+are refused - dilution guard). `--vertical <v>` scopes the surface to that
+vertical's terms without cutting cross-vertical evidence. axes inside a
+vertical stay separate (softness / rage / motherhood), never collapsed.

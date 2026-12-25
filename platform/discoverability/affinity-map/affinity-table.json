@@ -6,8 +6,8 @@
     "version": "0.1.0"
   },
   "config": {
-    "version": "0.3.0",
-    "sha256": "fbd85c429cf7c258fb06577b5f7c3232503eeb1f417b2fd2e5422c3629d730c0"
+    "version": "0.3.1",
+    "sha256": "cb6566e2f3d1415433e36fc930f1fd1888b97ca7094ec2a63296c57b20e0682d"
   },
   "vocabularies": [
     {
@@ -51,8 +51,8 @@
   ],
   "determinism": {
     "schema": "affinity-map-determinism-v1",
-    "input_hash": "dfc874e8f93f7237afbedb91356779904d05ee8d223d589354feb259a02a75ba",
-    "output_hash": "d1b61422ce620e546f68415629b77a4238674066fd6f1ee64d6b9b6a1eb76d21",
+    "input_hash": "19cff81caaa66d6836d7bd63e9811284712701f9d6f8def43a869737ee8eaad5",
+    "output_hash": "8b2db430bca7e3345cce670048fcea4869374c2b3b43aa9953f6bc85cc6a94ed",
     "method": "input hash: sha256 over the engine version, config sha256, and each vocabulary key, path and sha256 in config input order. output hash: sha256 over this table serialized canonically (json, two-space indent, trailing newline) with determinism.output_hash set to null. same inputs and config produce identical output, verified by check-affinity-table.mjs.",
     "corpus": null,
     "corpus_note": "the authored affinity corpus is an open item in the spec. v0.1 is the structural prior from the governed vocabulary alone and blends with real co-occurrence counts deterministically later. decay has no meaning here: the structural prior carries no time component."
