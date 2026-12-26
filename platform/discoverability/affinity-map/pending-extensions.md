@@ -90,3 +90,16 @@ railing case), gargoyle, crown, ouroboros, pentagram, mandala, unalome,
 chai, infinity, key, anchor, sunburst, horseshoe. note: railing scroll
 reaches metal_iron + acanthus/arabesque via the scrollwork facet but not
 the gothic style term (its facet vector is too diffuse for top_k=5).
+
+## gothic tracery typology (2026-12-26, applied)
+
+owner: 'break it into different types of gothic architecture pattern designs'.
+motif_gothic_tracery replaced by 10 typed terms: geometric / flamboyant /
+reticulated / curvilinear tracery, lancet / ogee arch, fan vault, flying
+buttress, pinnacle, crocket. flamboyant carries whiplash_curve, so the
+historical ancestor line flamboyant -> art nouveau is now measurable in
+facet space. crocket carries leaves (gothic's botanical edge -> acanthus,
+quatrefoil). evidence note: the types are DESIGN vocabulary, not shopper
+phrases - channel3 titles register only 'gothic' (30/30) and 'arch' (12/30);
+lancet/ogee/tracery are near-zero at title level. seller-family evidence for
+these terms will be thin by nature; their value is composition description.

@@ -42,18 +42,17 @@
     {
       "key": "spirituality",
       "path": "offerings/styles/spirituality-vocabulary.jsonl",
-      "sha256": "01c18791188d723b315c1e300a8c5ec690a329cfe6c69248baf36902c3b891d8",
-      "records": 85,
+      "sha256": "f97a2c28a363491e20a4fa857e8512f794a54e2b2296b32b2088c93edfc879ca",
+      "records": 94,
       "versions": {
-        "0.2.0": 65,
-        "0.3.0": 20
+        "0.4.0": 94
       }
     }
   ],
   "determinism": {
     "schema": "affinity-map-determinism-v1",
-    "input_hash": "a990b0a8a0a10471c58ef5ee2916fa04e89e2d2b0ed9c94f28f296f3a8ab9b0a",
-    "output_hash": "4b3e1fcc6e43866e7f18cf8b559b0dea46c5a0f191ebc354344a8bfa9afd9e67",
+    "input_hash": "0bfac1ce62a7acb489963361651a8005464aa09af6e356c72d67b29596ba2ad1",
+    "output_hash": "dd49e13e00d06b722fd4d80a36e19c7102b159155ebe1107405fc82031f1cce6",
     "method": "input hash: sha256 over the engine version, config sha256, and each vocabulary key, path and sha256 in config input order. output hash: sha256 over this table serialized canonically (json, two-space indent, trailing newline) with determinism.output_hash set to null. same inputs and config produce identical output, verified by check-affinity-table.mjs.",
     "corpus": null,
     "corpus_note": "the authored affinity corpus is an open item in the spec. v0.1 is the structural prior from the governed vocabulary alone and blends with real co-occurrence counts deterministically later. decay has no meaning here: the structural prior carries no time component."
@@ -932,23 +931,33 @@
           ]
         },
         {
-          "term": "poppy",
+          "term": "motif_flamboyant_tracery",
           "vocabulary": "spirituality",
-          "score": 0.2906486469,
+          "score": 0.2940483402,
           "norms": [
             2.2231734075,
-            1.3928388277
+            1.5297058541
           ],
           "shared_facets": [
             {
-              "facet": "floral",
-              "left": 0.9,
-              "right": 1,
+              "facet": "whiplash_curve",
+              "left": 1,
+              "right": 0.7,
               "left_class": "feature",
               "right_class": "feature",
               "left_weight": 1,
               "right_weight": 1,
-              "contribution": 0.9
+              "contribution": 0.7
+            },
+            {
+              "facet": "scrollwork",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
             }
           ]
         }
@@ -1385,6 +1394,27 @@
           ]
         },
         {
+          "term": "motif_reticulated_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.1643306523,
+          "norms": [
+            2.4561148182,
+            1.337908816
+          ],
+          "shared_facets": [
+            {
+              "facet": "geometric_step",
+              "left": 0.9,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.54
+            }
+          ]
+        },
+        {
           "term": "georgian",
           "vocabulary": "style-vocabulary",
           "score": 0.1441987968,
@@ -1406,6 +1436,27 @@
           ]
         },
         {
+          "term": "motif_fan_vault",
+          "vocabulary": "spirituality",
+          "score": 0.1384984217,
+          "norms": [
+            2.4561148182,
+            1.3228756555
+          ],
+          "shared_facets": [
+            {
+              "facet": "geometric_step",
+              "left": 0.9,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        },
+        {
           "term": "motif_sunburst",
           "vocabulary": "spirituality",
           "score": 0.1384984217,
@@ -1423,48 +1474,6 @@
               "left_weight": 1,
               "right_weight": 1,
               "contribution": 0.45
-            }
-          ]
-        },
-        {
-          "term": "mid_century_modernist",
-          "vocabulary": "style-vocabulary",
-          "score": 0.116656161,
-          "norms": [
-            2.4561148182,
-            1.9544820286
-          ],
-          "shared_facets": [
-            {
-              "facet": "clean",
-              "left": 0.7,
-              "right": 0.8,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.56
-            }
-          ]
-        },
-        {
-          "term": "victorian",
-          "vocabulary": "style-vocabulary",
-          "score": 0.1057799168,
-          "norms": [
-            2.4561148182,
-            2.0784609691
-          ],
-          "shared_facets": [
-            {
-              "facet": "antique",
-              "left": 0.6,
-              "right": 0.9,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.54
             }
           ]
         }
@@ -6757,7 +6766,7 @@
       "term": "aegis",
       "name": "aegis",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 8,
       "facets": {
@@ -7139,7 +7148,7 @@
       "term": "ankh",
       "name": "ankh",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -7367,7 +7376,7 @@
       "term": "aphrodite_venus",
       "name": "aphrodite / venus",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 11,
       "facets": {
@@ -7733,7 +7742,7 @@
       "term": "apollo",
       "name": "apollo",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 10,
       "facets": {
@@ -8031,7 +8040,7 @@
       "term": "artemis_diana",
       "name": "artemis / diana",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 10,
       "facets": {
@@ -8349,7 +8358,7 @@
       "term": "athena_minerva",
       "name": "athena / minerva",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 11,
       "facets": {
@@ -8755,7 +8764,7 @@
       "term": "bee",
       "name": "bee",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -8943,7 +8952,7 @@
       "term": "butterfly",
       "name": "butterfly",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -9151,7 +9160,7 @@
       "term": "cherry_blossom",
       "name": "cherry blossom",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -9369,7 +9378,7 @@
       "term": "clover",
       "name": "clover",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -9589,7 +9598,7 @@
       "term": "crane",
       "name": "crane",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -9827,7 +9836,7 @@
       "term": "daisy",
       "name": "daisy",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -10055,7 +10064,7 @@
       "term": "deer",
       "name": "deer",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -10281,7 +10290,7 @@
       "term": "demeter",
       "name": "demeter",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 10,
       "facets": {
@@ -10669,7 +10678,7 @@
       "term": "dove",
       "name": "dove",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -10925,7 +10934,7 @@
       "term": "dragon",
       "name": "dragon",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 7,
       "facets": {
@@ -11199,7 +11208,7 @@
       "term": "dragonfly",
       "name": "dragonfly",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -11415,7 +11424,7 @@
       "term": "eucalyptus",
       "name": "eucalyptus",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 3,
       "facets": {
@@ -11446,6 +11455,27 @@
       },
       "norm": 1.3453624047,
       "neighbors": [
+        {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.5462074161,
+          "norms": [
+            1.3453624047,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        },
         {
           "term": "motif_trefoil",
           "vocabulary": "spirituality",
@@ -11529,27 +11559,6 @@
               "contribution": 0.9
             }
           ]
-        },
-        {
-          "term": "motif_quatrefoil",
-          "vocabulary": "spirituality",
-          "score": 0.4539267838,
-          "norms": [
-            1.3453624047,
-            1.1789826123
-          ],
-          "shared_facets": [
-            {
-              "facet": "leaves",
-              "left": 0.9,
-              "right": 0.8,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.72
-            }
-          ]
         }
       ]
     },
@@ -11557,7 +11566,7 @@
       "term": "evil_eye",
       "name": "evil eye / nazar",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 8,
       "facets": {
@@ -11909,7 +11918,7 @@
       "term": "eye_of_horus",
       "name": "eye of horus / wedjat",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 7,
       "facets": {
@@ -12243,7 +12252,7 @@
       "term": "fern",
       "name": "fern",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 3,
       "facets": {
@@ -12337,6 +12346,27 @@
           ]
         },
         {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.5802588532,
+          "norms": [
+            1.4071247279,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            }
+          ]
+        },
+        {
           "term": "maple",
           "vocabulary": "spirituality",
           "score": 0.5403116768,
@@ -12377,27 +12407,6 @@
               "contribution": 1
             }
           ]
-        },
-        {
-          "term": "eucalyptus",
-          "vocabulary": "spirituality",
-          "score": 0.4754125333,
-          "norms": [
-            1.4071247279,
-            1.3453624047
-          ],
-          "shared_facets": [
-            {
-              "facet": "leaves",
-              "left": 1,
-              "right": 0.9,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.9
-            }
-          ]
         }
       ]
     },
@@ -12405,7 +12414,7 @@
       "term": "forget_me_not",
       "name": "forget me not",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 3,
       "facets": {
@@ -12587,7 +12596,7 @@
       "term": "freyja",
       "name": "freyja",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 10,
       "facets": {
@@ -12985,7 +12994,7 @@
       "term": "hamsa",
       "name": "hamsa",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 8,
       "facets": {
@@ -13317,7 +13326,7 @@
       "term": "hera",
       "name": "hera",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 8,
       "facets": {
@@ -13689,7 +13698,7 @@
       "term": "horse",
       "name": "horse",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -13897,7 +13906,7 @@
       "term": "hummingbird",
       "name": "hummingbird",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -14115,7 +14124,7 @@
       "term": "iris",
       "name": "iris",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -14305,7 +14314,7 @@
       "term": "isis",
       "name": "isis",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 9,
       "facets": {
@@ -14685,7 +14694,7 @@
       "term": "ivy",
       "name": "ivy",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 3,
       "facets": {
@@ -14744,6 +14753,27 @@
               "left_weight": 1,
               "right_weight": 1,
               "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.5802588532,
+          "norms": [
+            1.4071247279,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
             }
           ]
         },
@@ -14809,27 +14839,6 @@
               "contribution": 1
             }
           ]
-        },
-        {
-          "term": "motif_quatrefoil",
-          "vocabulary": "spirituality",
-          "score": 0.4822252998,
-          "norms": [
-            1.4071247279,
-            1.1789826123
-          ],
-          "shared_facets": [
-            {
-              "facet": "leaves",
-              "left": 1,
-              "right": 0.8,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.8
-            }
-          ]
         }
       ]
     },
@@ -14837,7 +14846,7 @@
       "term": "koi",
       "name": "koi",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -14995,7 +15004,7 @@
       "term": "laurel",
       "name": "laurel",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 7,
       "facets": {
@@ -15110,6 +15119,27 @@
           ]
         },
         {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.4988465959,
+          "norms": [
+            1.4730919863,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            }
+          ]
+        },
+        {
           "term": "clover",
           "vocabulary": "spirituality",
           "score": 0.4664776937,
@@ -15181,27 +15211,6 @@
               "contribution": 0.9
             }
           ]
-        },
-        {
-          "term": "fern",
-          "vocabulary": "spirituality",
-          "score": 0.4341902305,
-          "norms": [
-            1.4730919863,
-            1.4071247279
-          ],
-          "shared_facets": [
-            {
-              "facet": "leaves",
-              "left": 0.9,
-              "right": 1,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.9
-            }
-          ]
         }
       ]
     },
@@ -15209,7 +15218,7 @@
       "term": "lavender",
       "name": "lavender",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -15427,7 +15436,7 @@
       "term": "lily",
       "name": "lily",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -15637,7 +15646,7 @@
       "term": "lion",
       "name": "lion",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -15788,6 +15797,37 @@
           ]
         },
         {
+          "term": "motif_flying_buttress",
+          "vocabulary": "spirituality",
+          "score": 0.4298741804,
+          "norms": [
+            1.6852299546,
+            1.3527749258
+          ],
+          "shared_facets": [
+            {
+              "facet": "strength",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        },
+        {
           "term": "mjolnir",
           "vocabulary": "spirituality",
           "score": 0.4030957118,
@@ -15817,37 +15857,6 @@
               "contribution": 0.48
             }
           ]
-        },
-        {
-          "term": "aegis",
-          "vocabulary": "spirituality",
-          "score": 0.3966049774,
-          "norms": [
-            1.6852299546,
-            1.7804493815
-          ],
-          "shared_facets": [
-            {
-              "facet": "protection",
-              "left": 0.7,
-              "right": 0.9,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.63
-            },
-            {
-              "facet": "war_power",
-              "left": 0.8,
-              "right": 0.7,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.56
-            }
-          ]
         }
       ]
     },
@@ -15855,7 +15864,7 @@
       "term": "lotus",
       "name": "lotus",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 8,
       "facets": {
@@ -16167,7 +16176,7 @@
       "term": "maple",
       "name": "maple",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 3,
       "facets": {
@@ -16198,6 +16207,27 @@
       },
       "norm": 1.3152946438,
       "neighbors": [
+        {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.6207708552,
+          "norms": [
+            1.3152946438,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            }
+          ]
+        },
         {
           "term": "motif_trefoil",
           "vocabulary": "spirituality",
@@ -16291,27 +16321,6 @@
               "contribution": 1
             }
           ]
-        },
-        {
-          "term": "motif_quatrefoil",
-          "vocabulary": "spirituality",
-          "score": 0.5158928815,
-          "norms": [
-            1.3152946438,
-            1.1789826123
-          ],
-          "shared_facets": [
-            {
-              "facet": "leaves",
-              "left": 1,
-              "right": 0.8,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.8
-            }
-          ]
         }
       ]
     },
@@ -16319,7 +16328,7 @@
       "term": "medusa",
       "name": "medusa / gorgoneion",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 10,
       "facets": {
@@ -16707,7 +16716,7 @@
       "term": "mjolnir",
       "name": "mjolnir",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -16993,7 +17002,7 @@
       "term": "motif_acanthus",
       "name": "acanthus",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -17040,6 +17049,57 @@
       },
       "norm": 1.5329709717,
       "neighbors": [
+        {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.9107864266,
+          "norms": [
+            1.5329709717,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "rebirth",
+              "left": 0.7,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.21
+            },
+            {
+              "facet": "scrollwork",
+              "left": 0.5,
+              "right": 0.4,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
         {
           "term": "motif_trefoil",
           "vocabulary": "spirituality",
@@ -17153,37 +17213,6 @@
               "contribution": 1
             }
           ]
-        },
-        {
-          "term": "motif_arabesque",
-          "vocabulary": "spirituality",
-          "score": 0.4672097788,
-          "norms": [
-            1.5329709717,
-            1.2845232579
-          ],
-          "shared_facets": [
-            {
-              "facet": "scrollwork",
-              "left": 0.5,
-              "right": 1,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.5
-            },
-            {
-              "facet": "grace",
-              "left": 0.6,
-              "right": 0.7,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.42
-            }
-          ]
         }
       ]
     },
@@ -17191,7 +17220,7 @@
       "term": "motif_anchor",
       "name": "anchor",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -17361,7 +17390,7 @@
       "term": "motif_arabesque",
       "name": "arabesque",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 3,
       "facets": {
@@ -17420,6 +17449,68 @@
               "left_weight": 1,
               "right_weight": 1,
               "contribution": 0.28
+            }
+          ]
+        },
+        {
+          "term": "motif_flamboyant_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.5190990941,
+          "norms": [
+            1.2845232579,
+            1.5297058541
+          ],
+          "shared_facets": [
+            {
+              "facet": "scrollwork",
+              "left": 1,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            },
+            {
+              "facet": "grace",
+              "left": 0.7,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            }
+          ]
+        },
+        {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.4767312946,
+          "norms": [
+            1.2845232579,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "scrollwork",
+              "left": 1,
+              "right": 0.4,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            },
+            {
+              "facet": "grace",
+              "left": 0.7,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
             }
           ]
         },
@@ -17484,68 +17575,6 @@
               "contribution": 0.24
             }
           ]
-        },
-        {
-          "term": "motif_gothic_tracery",
-          "vocabulary": "spirituality",
-          "score": 0.3161338044,
-          "norms": [
-            1.2845232579,
-            1.4282856857
-          ],
-          "shared_facets": [
-            {
-              "facet": "grace",
-              "left": 0.7,
-              "right": 0.6,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.42
-            },
-            {
-              "facet": "magic",
-              "left": 0.4,
-              "right": 0.4,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.16
-            }
-          ]
-        },
-        {
-          "term": "iris",
-          "vocabulary": "spirituality",
-          "score": 0.3124730023,
-          "norms": [
-            1.2845232579,
-            1.3453624047
-          ],
-          "shared_facets": [
-            {
-              "facet": "grace",
-              "left": 0.7,
-              "right": 0.6,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.42
-            },
-            {
-              "facet": "magic",
-              "left": 0.4,
-              "right": 0.3,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.12
-            }
-          ]
         }
       ]
     },
@@ -17553,7 +17582,7 @@
       "term": "motif_chai",
       "name": "chai",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -17750,10 +17779,210 @@
       ]
     },
     {
+      "term": "motif_crocket",
+      "name": "crocket",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 4,
+      "facets": {
+        "leaves": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "scrollwork": {
+          "raw": 0.4,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "grace": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "rebirth": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.2247448714,
+      "neighbors": [
+        {
+          "term": "motif_acanthus",
+          "vocabulary": "spirituality",
+          "score": 0.9107864266,
+          "norms": [
+            1.2247448714,
+            1.5329709717
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "rebirth",
+              "left": 0.3,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.21
+            },
+            {
+              "facet": "scrollwork",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "motif_quatrefoil",
+          "vocabulary": "spirituality",
+          "score": 0.7271705291,
+          "norms": [
+            1.2247448714,
+            1.1789826123
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 0.8,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            }
+          ]
+        },
+        {
+          "term": "motif_trefoil",
+          "vocabulary": "spirituality",
+          "score": 0.7245688373,
+          "norms": [
+            1.2247448714,
+            1.1832159566
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "rebirth",
+              "left": 0.3,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "maple",
+          "vocabulary": "spirituality",
+          "score": 0.6207708552,
+          "norms": [
+            1.2247448714,
+            1.3152946438
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            }
+          ]
+        },
+        {
+          "term": "fern",
+          "vocabulary": "spirituality",
+          "score": 0.5802588532,
+          "norms": [
+            1.2247448714,
+            1.4071247279
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "term": "motif_crown",
       "name": "crown",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -17950,10 +18179,744 @@
       ]
     },
     {
+      "term": "motif_curvilinear_tracery",
+      "name": "curvilinear tracery",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 4,
+      "facets": {
+        "tracery": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "whiplash_curve": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "grace": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "magic": {
+          "raw": 0.2,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.2845232579,
+      "neighbors": [
+        {
+          "term": "motif_flamboyant_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.8702543636,
+          "norms": [
+            1.2845232579,
+            1.5297058541
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "whiplash_curve",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "motif_reticulated_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.7564406597,
+          "norms": [
+            1.2845232579,
+            1.337908816
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "motif_geometric_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.7412792655,
+          "norms": [
+            1.2845232579,
+            1.4282856857
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "magic",
+              "left": 0.2,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.06
+            }
+          ]
+        },
+        {
+          "term": "motif_rose_window",
+          "vocabulary": "spirituality",
+          "score": 0.6293666391,
+          "norms": [
+            1.2845232579,
+            1.6822603841
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "magic",
+              "left": 0.2,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.1
+            }
+          ]
+        },
+        {
+          "term": "motif_ogee_arch",
+          "vocabulary": "spirituality",
+          "score": 0.4000445608,
+          "norms": [
+            1.2845232579,
+            1.303840481
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "whiplash_curve",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "magic",
+              "left": 0.2,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.06
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "motif_fan_vault",
+      "name": "fan vault",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 5,
+      "facets": {
+        "circle": {
+          "raw": 0.3,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "geometric_step": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "rib": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "grace": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "magic": {
+          "raw": 0.4,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.3228756555,
+      "neighbors": [
+        {
+          "term": "motif_geometric_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.4234048992,
+          "norms": [
+            1.3228756555,
+            1.4282856857
+          ],
+          "shared_facets": [
+            {
+              "facet": "geometric_step",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "circle",
+              "left": 0.3,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            },
+            {
+              "facet": "magic",
+              "left": 0.4,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.12
+            }
+          ]
+        },
+        {
+          "term": "motif_mandala",
+          "vocabulary": "spirituality",
+          "score": 0.4071830197,
+          "norms": [
+            1.3228756555,
+            1.6522711642
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            },
+            {
+              "facet": "circle",
+              "left": 0.3,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "magic",
+              "left": 0.4,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "motif_reticulated_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.361605006,
+          "norms": [
+            1.3228756555,
+            1.337908816
+          ],
+          "shared_facets": [
+            {
+              "facet": "geometric_step",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "circle",
+              "left": 0.3,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.09
+            }
+          ]
+        },
+        {
+          "term": "motif_rose_window",
+          "vocabulary": "spirituality",
+          "score": 0.359482493,
+          "norms": [
+            1.3228756555,
+            1.6822603841
+          ],
+          "shared_facets": [
+            {
+              "facet": "circle",
+              "left": 0.3,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "magic",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            }
+          ]
+        },
+        {
+          "term": "motif_quatrefoil",
+          "vocabulary": "spirituality",
+          "score": 0.3334086931,
+          "norms": [
+            1.3228756555,
+            1.1789826123
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "circle",
+              "left": 0.3,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            },
+            {
+              "facet": "magic",
+              "left": 0.4,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "term": "motif_flamboyant_tracery",
+      "name": "flamboyant tracery",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 6,
+      "facets": {
+        "scrollwork": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "tracery": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "whiplash_curve": {
+          "raw": 0.7,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "dread": {
+          "raw": 0.2,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "grace": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "transformation": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.5297058541,
+      "neighbors": [
+        {
+          "term": "motif_curvilinear_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.8702543636,
+          "norms": [
+            1.5297058541,
+            1.2845232579
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "whiplash_curve",
+              "left": 0.7,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "motif_reticulated_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.6351976872,
+          "norms": [
+            1.5297058541,
+            1.337908816
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "motif_geometric_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.5950046227,
+          "norms": [
+            1.5297058541,
+            1.4282856857
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "motif_arabesque",
+          "vocabulary": "spirituality",
+          "score": 0.5190990941,
+          "norms": [
+            1.5297058541,
+            1.2845232579
+          ],
+          "shared_facets": [
+            {
+              "facet": "scrollwork",
+              "left": 0.6,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            }
+          ]
+        },
+        {
+          "term": "motif_rose_window",
+          "vocabulary": "spirituality",
+          "score": 0.4896315549,
+          "norms": [
+            1.5297058541,
+            1.6822603841
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
       "term": "motif_fleur_de_lis",
       "name": "fleur de lis",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -18178,10 +19141,218 @@
       ]
     },
     {
+      "term": "motif_flying_buttress",
+      "name": "flying buttress",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 5,
+      "facets": {
+        "arch": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "structure": {
+          "raw": 0.8,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "dread": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "strength": {
+          "raw": 0.7,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.3527749258,
+      "neighbors": [
+        {
+          "term": "thistle",
+          "vocabulary": "spirituality",
+          "score": 0.4710735852,
+          "norms": [
+            1.3527749258,
+            1.2083045974
+          ],
+          "shared_facets": [
+            {
+              "facet": "strength",
+              "left": 0.7,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "motif_lancet_arch",
+          "vocabulary": "spirituality",
+          "score": 0.4490851462,
+          "norms": [
+            1.3527749258,
+            1.1357816692
+          ],
+          "shared_facets": [
+            {
+              "facet": "arch",
+              "left": 0.6,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            },
+            {
+              "facet": "dread",
+              "left": 0.3,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.09
+            }
+          ]
+        },
+        {
+          "term": "oak",
+          "vocabulary": "spirituality",
+          "score": 0.4475086169,
+          "norms": [
+            1.3527749258,
+            1.5362291496
+          ],
+          "shared_facets": [
+            {
+              "facet": "strength",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "lion",
+          "vocabulary": "spirituality",
+          "score": 0.4298741804,
+          "norms": [
+            1.3527749258,
+            1.6852299546
+          ],
+          "shared_facets": [
+            {
+              "facet": "strength",
+              "left": 0.7,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "motif_gargoyle",
+          "vocabulary": "spirituality",
+          "score": 0.3531916991,
+          "norms": [
+            1.3527749258,
+            1.2767145335
+          ],
+          "shared_facets": [
+            {
+              "facet": "protection",
+              "left": 0.5,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            },
+            {
+              "facet": "dread",
+              "left": 0.3,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.21
+            }
+          ]
+        }
+      ]
+    },
+    {
       "term": "motif_gargoyle",
       "name": "gargoyle",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -18426,15 +19597,23 @@
       ]
     },
     {
-      "term": "motif_gothic_tracery",
-      "name": "gothic tracery",
+      "term": "motif_geometric_tracery",
+      "name": "geometric tracery",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
-      "facet_count": 5,
+      "facet_count": 6,
       "facets": {
-        "arch": {
+        "circle": {
           "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "geometric_step": {
+          "raw": 0.5,
           "class": "feature",
           "weight": 1,
           "sources": [
@@ -18449,16 +19628,8 @@
             "features"
           ]
         },
-        "dread": {
-          "raw": 0.4,
-          "class": "axis",
-          "weight": 1,
-          "sources": [
-            "axes"
-          ]
-        },
         "grace": {
-          "raw": 0.6,
+          "raw": 0.5,
           "class": "axis",
           "weight": 1,
           "sources": [
@@ -18466,7 +19637,15 @@
           ]
         },
         "magic": {
-          "raw": 0.4,
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 0.3,
           "class": "axis",
           "weight": 1,
           "sources": [
@@ -18477,9 +19656,60 @@
       "norm": 1.4282856857,
       "neighbors": [
         {
+          "term": "motif_reticulated_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.9053249804,
+          "norms": [
+            1.4282856857,
+            1.337908816
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "geometric_step",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "circle",
+              "left": 0.6,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            }
+          ]
+        },
+        {
           "term": "motif_rose_window",
           "vocabulary": "spirituality",
-          "score": 0.6076374805,
+          "score": 0.8115706075,
           "norms": [
             1.4282856857,
             1.6822603841
@@ -18496,133 +19726,19 @@
               "contribution": 0.9
             },
             {
-              "facet": "grace",
+              "facet": "circle",
               "left": 0.6,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
               "right": 0.6,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.36
-            },
-            {
-              "facet": "magic",
-              "left": 0.4,
-              "right": 0.5,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.2
-            }
-          ]
-        },
-        {
-          "term": "motif_arabesque",
-          "vocabulary": "spirituality",
-          "score": 0.3161338044,
-          "norms": [
-            1.4282856857,
-            1.2845232579
-          ],
-          "shared_facets": [
-            {
-              "facet": "grace",
-              "left": 0.6,
-              "right": 0.7,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.42
-            },
-            {
-              "facet": "magic",
-              "left": 0.4,
-              "right": 0.4,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.16
-            }
-          ]
-        },
-        {
-          "term": "motif_mandala",
-          "vocabulary": "spirituality",
-          "score": 0.2796710599,
-          "norms": [
-            1.4282856857,
-            1.6522711642
-          ],
-          "shared_facets": [
-            {
-              "facet": "grace",
-              "left": 0.6,
-              "right": 0.7,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.42
-            },
-            {
-              "facet": "magic",
-              "left": 0.4,
-              "right": 0.6,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.24
-            }
-          ]
-        },
-        {
-          "term": "iris",
-          "vocabulary": "spirituality",
-          "score": 0.2497967975,
-          "norms": [
-            1.4282856857,
-            1.3453624047
-          ],
-          "shared_facets": [
-            {
-              "facet": "grace",
-              "left": 0.6,
-              "right": 0.6,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.36
-            },
-            {
-              "facet": "magic",
-              "left": 0.4,
-              "right": 0.3,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.12
-            }
-          ]
-        },
-        {
-          "term": "motif_quatrefoil",
-          "vocabulary": "spirituality",
-          "score": 0.2494174338,
-          "norms": [
-            1.4282856857,
-            1.1789826123
-          ],
-          "shared_facets": [
-            {
-              "facet": "grace",
-              "left": 0.6,
-              "right": 0.5,
               "left_class": "axis",
               "right_class": "axis",
               "left_weight": 1,
@@ -18631,13 +19747,126 @@
             },
             {
               "facet": "magic",
-              "left": 0.4,
-              "right": 0.3,
+              "left": 0.3,
+              "right": 0.5,
               "left_class": "axis",
               "right_class": "axis",
               "left_weight": 1,
               "right_weight": 1,
-              "contribution": 0.12
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
+          "term": "motif_curvilinear_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.7412792655,
+          "norms": [
+            1.4282856857,
+            1.2845232579
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "magic",
+              "left": 0.3,
+              "right": 0.2,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.06
+            }
+          ]
+        },
+        {
+          "term": "motif_flamboyant_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.5950046227,
+          "norms": [
+            1.4282856857,
+            1.5297058541
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "motif_mandala",
+          "vocabulary": "spirituality",
+          "score": 0.4788307541,
+          "norms": [
+            1.4282856857,
+            1.6522711642
+          ],
+          "shared_facets": [
+            {
+              "facet": "circle",
+              "left": 0.6,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            },
+            {
+              "facet": "magic",
+              "left": 0.3,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
             }
           ]
         }
@@ -18647,7 +19876,7 @@
       "term": "motif_horseshoe",
       "name": "horseshoe",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 3,
       "facets": {
@@ -18829,7 +20058,7 @@
       "term": "motif_infinity",
       "name": "infinity",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -18973,33 +20202,23 @@
           ]
         },
         {
-          "term": "motif_trefoil",
+          "term": "motif_geometric_tracery",
           "vocabulary": "spirituality",
-          "score": 0.2730534266,
+          "score": 0.3016027532,
           "norms": [
             1.3928388277,
-            1.1832159566
+            1.4282856857
           ],
           "shared_facets": [
             {
               "facet": "circle",
               "left": 1,
-              "right": 0.3,
+              "right": 0.6,
               "left_class": "feature",
               "right_class": "feature",
               "left_weight": 1,
               "right_weight": 1,
-              "contribution": 0.3
-            },
-            {
-              "facet": "rebirth",
-              "left": 0.3,
-              "right": 0.5,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.15
+              "contribution": 0.6
             }
           ]
         }
@@ -19009,7 +20228,7 @@
       "term": "motif_key",
       "name": "key",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -19216,10 +20435,210 @@
       ]
     },
     {
+      "term": "motif_lancet_arch",
+      "name": "lancet arch",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 4,
+      "facets": {
+        "arch": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "dread": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "grace": {
+          "raw": 0.4,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "wisdom": {
+          "raw": 0.2,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.1357816692,
+      "neighbors": [
+        {
+          "term": "motif_ogee_arch",
+          "vocabulary": "spirituality",
+          "score": 0.8373410242,
+          "norms": [
+            1.1357816692,
+            1.303840481
+          ],
+          "shared_facets": [
+            {
+              "facet": "arch",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.4,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "motif_flying_buttress",
+          "vocabulary": "spirituality",
+          "score": 0.4490851462,
+          "norms": [
+            1.1357816692,
+            1.3527749258
+          ],
+          "shared_facets": [
+            {
+              "facet": "arch",
+              "left": 1,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            },
+            {
+              "facet": "dread",
+              "left": 0.3,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.09
+            }
+          ]
+        },
+        {
+          "term": "iris",
+          "vocabulary": "spirituality",
+          "score": 0.2355962417,
+          "norms": [
+            1.1357816692,
+            1.3453624047
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.4,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.2,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.12
+            }
+          ]
+        },
+        {
+          "term": "motif_pinnacle",
+          "vocabulary": "spirituality",
+          "score": 0.2135183103,
+          "norms": [
+            1.1357816692,
+            1.1958260743
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            },
+            {
+              "facet": "dread",
+              "left": 0.3,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.09
+            }
+          ]
+        },
+        {
+          "term": "motif_unalome",
+          "vocabulary": "spirituality",
+          "score": 0.206573408,
+          "norms": [
+            1.1357816692,
+            1.4491376746
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.4,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            },
+            {
+              "facet": "wisdom",
+              "left": 0.2,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.14
+            }
+          ]
+        }
+      ]
+    },
+    {
       "term": "motif_mandala",
       "name": "mandala",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -19502,10 +20921,210 @@
       ]
     },
     {
+      "term": "motif_ogee_arch",
+      "name": "ogee arch",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 4,
+      "facets": {
+        "arch": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "whiplash_curve": {
+          "raw": 0.5,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "grace": {
+          "raw": 0.6,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "magic": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.303840481,
+      "neighbors": [
+        {
+          "term": "motif_lancet_arch",
+          "vocabulary": "spirituality",
+          "score": 0.8373410242,
+          "norms": [
+            1.303840481,
+            1.1357816692
+          ],
+          "shared_facets": [
+            {
+              "facet": "arch",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
+          "term": "motif_curvilinear_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.4000445608,
+          "norms": [
+            1.303840481,
+            1.2845232579
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "whiplash_curve",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "magic",
+              "left": 0.3,
+              "right": 0.2,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.06
+            }
+          ]
+        },
+        {
+          "term": "motif_flamboyant_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.3559802956,
+          "norms": [
+            1.303840481,
+            1.5297058541
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.36
+            },
+            {
+              "facet": "whiplash_curve",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "motif_flying_buttress",
+          "vocabulary": "spirituality",
+          "score": 0.3401741003,
+          "norms": [
+            1.303840481,
+            1.3527749258
+          ],
+          "shared_facets": [
+            {
+              "facet": "arch",
+              "left": 1,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            }
+          ]
+        },
+        {
+          "term": "motif_arabesque",
+          "vocabulary": "spirituality",
+          "score": 0.3224239744,
+          "norms": [
+            1.303840481,
+            1.2845232579
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.42
+            },
+            {
+              "facet": "magic",
+              "left": 0.3,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
       "term": "motif_ouroboros",
       "name": "ouroboros",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -19781,7 +21400,7 @@
       "term": "motif_pentagram",
       "name": "pentagram",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -19978,10 +21597,170 @@
       ]
     },
     {
+      "term": "motif_pinnacle",
+      "name": "pinnacle",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 4,
+      "facets": {
+        "spire": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "dread": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "grace": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "victory": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.1958260743,
+      "neighbors": [
+        {
+          "term": "motif_arabesque",
+          "vocabulary": "spirituality",
+          "score": 0.2278547326,
+          "norms": [
+            1.1958260743,
+            1.2845232579
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "motif_lancet_arch",
+          "vocabulary": "spirituality",
+          "score": 0.2135183103,
+          "norms": [
+            1.1958260743,
+            1.1357816692
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.4,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.2
+            },
+            {
+              "facet": "dread",
+              "left": 0.3,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.09
+            }
+          ]
+        },
+        {
+          "term": "swan",
+          "vocabulary": "spirituality",
+          "score": 0.2011455703,
+          "norms": [
+            1.1958260743,
+            1.8708286934
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.9,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.45
+            }
+          ]
+        },
+        {
+          "term": "crane",
+          "vocabulary": "spirituality",
+          "score": 0.2002579984,
+          "norms": [
+            1.1958260743,
+            1.6703293088
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.8,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.4
+            }
+          ]
+        },
+        {
+          "term": "hummingbird",
+          "vocabulary": "spirituality",
+          "score": 0.1977779942,
+          "norms": [
+            1.1958260743,
+            1.4798648587
+          ],
+          "shared_facets": [
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
+            }
+          ]
+        }
+      ]
+    },
+    {
       "term": "motif_quatrefoil",
       "name": "quatrefoil",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -20076,6 +21855,37 @@
               "left_weight": 1,
               "right_weight": 1,
               "contribution": 0.09
+            }
+          ]
+        },
+        {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.7271705291,
+          "norms": [
+            1.1789826123,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.8,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.8
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
             }
           ]
         },
@@ -20181,25 +21991,252 @@
               "contribution": 0.18
             }
           ]
+        }
+      ]
+    },
+    {
+      "term": "motif_reticulated_tracery",
+      "name": "reticulated tracery",
+      "vocabulary": "spirituality",
+      "version": "0.4.0",
+      "updated": "2026-12-26",
+      "facet_count": 5,
+      "facets": {
+        "circle": {
+          "raw": 0.3,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
         },
+        "geometric_step": {
+          "raw": 0.6,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "tracery": {
+          "raw": 1,
+          "class": "feature",
+          "weight": 1,
+          "sources": [
+            "features"
+          ]
+        },
+        "grace": {
+          "raw": 0.5,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        },
+        "protection": {
+          "raw": 0.3,
+          "class": "axis",
+          "weight": 1,
+          "sources": [
+            "axes"
+          ]
+        }
+      },
+      "norm": 1.337908816,
+      "neighbors": [
         {
-          "term": "maple",
+          "term": "motif_geometric_tracery",
           "vocabulary": "spirituality",
-          "score": 0.5158928815,
+          "score": 0.9053249804,
           "norms": [
-            1.1789826123,
-            1.3152946438
+            1.337908816,
+            1.4282856857
           ],
           "shared_facets": [
             {
-              "facet": "leaves",
-              "left": 0.8,
+              "facet": "tracery",
+              "left": 1,
               "right": 1,
               "left_class": "feature",
               "right_class": "feature",
               "left_weight": 1,
               "right_weight": 1,
-              "contribution": 0.8
+              "contribution": 1
+            },
+            {
+              "facet": "geometric_step",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "circle",
+              "left": 0.3,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.18
+            }
+          ]
+        },
+        {
+          "term": "motif_curvilinear_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.7564406597,
+          "norms": [
+            1.337908816,
+            1.2845232579
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "motif_rose_window",
+          "vocabulary": "spirituality",
+          "score": 0.6664560669,
+          "norms": [
+            1.337908816,
+            1.6822603841
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 0.9,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "circle",
+              "left": 0.3,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "motif_flamboyant_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.6351976872,
+          "norms": [
+            1.337908816,
+            1.5297058541
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 1,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 1
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "motif_fan_vault",
+          "vocabulary": "spirituality",
+          "score": 0.361605006,
+          "norms": [
+            1.337908816,
+            1.3228756555
+          ],
+          "shared_facets": [
+            {
+              "facet": "geometric_step",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "grace",
+              "left": 0.5,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.25
+            },
+            {
+              "facet": "circle",
+              "left": 0.3,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.09
             }
           ]
         }
@@ -20209,7 +22246,7 @@
       "term": "motif_rose_window",
       "name": "rose window",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -20264,6 +22301,57 @@
       },
       "norm": 1.6822603841,
       "neighbors": [
+        {
+          "term": "motif_geometric_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.8115706075,
+          "norms": [
+            1.6822603841,
+            1.4282856857
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "circle",
+              "left": 1,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "magic",
+              "left": 0.5,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
         {
           "term": "motif_mandala",
           "vocabulary": "spirituality",
@@ -20326,12 +22414,53 @@
           ]
         },
         {
-          "term": "motif_gothic_tracery",
+          "term": "motif_reticulated_tracery",
           "vocabulary": "spirituality",
-          "score": 0.6076374805,
+          "score": 0.6664560669,
           "norms": [
             1.6822603841,
-            1.4282856857
+            1.337908816
+          ],
+          "shared_facets": [
+            {
+              "facet": "tracery",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "circle",
+              "left": 1,
+              "right": 0.3,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            },
+            {
+              "facet": "grace",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
+          "term": "motif_curvilinear_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.6293666391,
+          "norms": [
+            1.6822603841,
+            1.2845232579
           ],
           "shared_facets": [
             {
@@ -20357,115 +22486,33 @@
             {
               "facet": "magic",
               "left": 0.5,
-              "right": 0.4,
+              "right": 0.2,
               "left_class": "axis",
               "right_class": "axis",
               "left_weight": 1,
               "right_weight": 1,
-              "contribution": 0.2
+              "contribution": 0.1
             }
           ]
         },
         {
-          "term": "motif_quatrefoil",
+          "term": "motif_flamboyant_tracery",
           "vocabulary": "spirituality",
-          "score": 0.4789861848,
+          "score": 0.4896315549,
           "norms": [
             1.6822603841,
-            1.1789826123
+            1.5297058541
           ],
           "shared_facets": [
             {
-              "facet": "circle",
-              "left": 1,
-              "right": 0.5,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.5
-            },
-            {
-              "facet": "grace",
-              "left": 0.6,
-              "right": 0.5,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.3
-            },
-            {
-              "facet": "magic",
-              "left": 0.5,
-              "right": 0.3,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.15
-            }
-          ]
-        },
-        {
-          "term": "lily",
-          "vocabulary": "spirituality",
-          "score": 0.4536895556,
-          "norms": [
-            1.6822603841,
-            1.5198684154
-          ],
-          "shared_facets": [
-            {
-              "facet": "floral",
-              "left": 0.5,
+              "facet": "tracery",
+              "left": 0.9,
               "right": 1,
               "left_class": "feature",
               "right_class": "feature",
               "left_weight": 1,
               "right_weight": 1,
-              "contribution": 0.5
-            },
-            {
-              "facet": "purity",
-              "left": 0.4,
-              "right": 0.9,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.36
-            },
-            {
-              "facet": "grace",
-              "left": 0.6,
-              "right": 0.5,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.3
-            }
-          ]
-        },
-        {
-          "term": "iris",
-          "vocabulary": "spirituality",
-          "score": 0.4462609325,
-          "norms": [
-            1.6822603841,
-            1.3453624047
-          ],
-          "shared_facets": [
-            {
-              "facet": "floral",
-              "left": 0.5,
-              "right": 1,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.5
+              "contribution": 0.9
             },
             {
               "facet": "grace",
@@ -20476,16 +22523,6 @@
               "left_weight": 1,
               "right_weight": 1,
               "contribution": 0.36
-            },
-            {
-              "facet": "magic",
-              "left": 0.5,
-              "right": 0.3,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.15
             }
           ]
         }
@@ -20495,7 +22532,7 @@
       "term": "motif_sunburst",
       "name": "sunburst",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -20683,7 +22720,7 @@
       "term": "motif_trefoil",
       "name": "trefoil",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -20782,6 +22819,37 @@
           ]
         },
         {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.7245688373,
+          "norms": [
+            1.1832159566,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.9,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.9
+            },
+            {
+              "facet": "rebirth",
+              "left": 0.5,
+              "right": 0.3,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.15
+            }
+          ]
+        },
+        {
           "term": "motif_acanthus",
           "vocabulary": "spirituality",
           "score": 0.689147308,
@@ -20863,27 +22931,6 @@
               "contribution": 0.9
             }
           ]
-        },
-        {
-          "term": "ivy",
-          "vocabulary": "spirituality",
-          "score": 0.5405624776,
-          "norms": [
-            1.1832159566,
-            1.4071247279
-          ],
-          "shared_facets": [
-            {
-              "facet": "leaves",
-              "left": 0.9,
-              "right": 1,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.9
-            }
-          ]
         }
       ]
     },
@@ -20891,7 +22938,7 @@
       "term": "motif_unalome",
       "name": "unalome",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -21081,7 +23128,7 @@
       "term": "motif_wrought_iron_scroll",
       "name": "wrought iron scroll",
       "vocabulary": "spirituality",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -21212,6 +23259,37 @@
           ]
         },
         {
+          "term": "motif_flamboyant_tracery",
+          "vocabulary": "spirituality",
+          "score": 0.3605183418,
+          "norms": [
+            1.5231546212,
+            1.5297058541
+          ],
+          "shared_facets": [
+            {
+              "facet": "scrollwork",
+              "left": 1,
+              "right": 0.6,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
+            },
+            {
+              "facet": "grace",
+              "left": 0.4,
+              "right": 0.6,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.24
+            }
+          ]
+        },
+        {
           "term": "thistle",
           "vocabulary": "spirituality",
           "score": 0.3586109243,
@@ -21241,37 +23319,6 @@
               "contribution": 0.24
             }
           ]
-        },
-        {
-          "term": "motif_acanthus",
-          "vocabulary": "spirituality",
-          "score": 0.3169230276,
-          "norms": [
-            1.5231546212,
-            1.5329709717
-          ],
-          "shared_facets": [
-            {
-              "facet": "scrollwork",
-              "left": 1,
-              "right": 0.5,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.5
-            },
-            {
-              "facet": "grace",
-              "left": 0.4,
-              "right": 0.6,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.24
-            }
-          ]
         }
       ]
     },
@@ -21279,7 +23326,7 @@
       "term": "oak",
       "name": "oak",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 7,
       "facets": {
@@ -21446,6 +23493,37 @@
           ]
         },
         {
+          "term": "motif_flying_buttress",
+          "vocabulary": "spirituality",
+          "score": 0.4475086169,
+          "norms": [
+            1.5362291496,
+            1.3527749258
+          ],
+          "shared_facets": [
+            {
+              "facet": "strength",
+              "left": 0.9,
+              "right": 0.7,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.63
+            },
+            {
+              "facet": "protection",
+              "left": 0.6,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.3
+            }
+          ]
+        },
+        {
           "term": "motif_quatrefoil",
           "vocabulary": "spirituality",
           "score": 0.4416991722,
@@ -21475,57 +23553,6 @@
               "contribution": 0.24
             }
           ]
-        },
-        {
-          "term": "thor",
-          "vocabulary": "spirituality",
-          "score": 0.4393396463,
-          "norms": [
-            1.5362291496,
-            1.9261360284
-          ],
-          "shared_facets": [
-            {
-              "facet": "protection",
-              "left": 0.6,
-              "right": 0.8,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.48
-            },
-            {
-              "facet": "rage",
-              "left": 0.5,
-              "right": 0.8,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.4
-            },
-            {
-              "facet": "storm",
-              "left": 0.5,
-              "right": 0.8,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.4
-            },
-            {
-              "facet": "softness",
-              "left": 0.2,
-              "right": 0.1,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.02
-            }
-          ]
         }
       ]
     },
@@ -21533,7 +23560,7 @@
       "term": "odin",
       "name": "odin",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 9,
       "facets": {
@@ -21853,7 +23880,7 @@
       "term": "olive",
       "name": "olive",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 7,
       "facets": {
@@ -22117,7 +24144,7 @@
       "term": "owl",
       "name": "owl",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -22383,7 +24410,7 @@
       "term": "peacock",
       "name": "peacock",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -22639,7 +24666,7 @@
       "term": "peony",
       "name": "peony",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -22849,7 +24876,7 @@
       "term": "persephone",
       "name": "persephone",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 10,
       "facets": {
@@ -23237,7 +25264,7 @@
       "term": "phoenix",
       "name": "phoenix",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -23443,7 +25470,7 @@
       "term": "pomegranate",
       "name": "pomegranate",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 8,
       "facets": {
@@ -23795,7 +25822,7 @@
       "term": "poppy",
       "name": "poppy",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -23985,7 +26012,7 @@
       "term": "rabbit",
       "name": "rabbit",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -24183,7 +26210,7 @@
       "term": "raven",
       "name": "raven",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -24421,7 +26448,7 @@
       "term": "rose",
       "name": "rose",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 7,
       "facets": {
@@ -24745,7 +26772,7 @@
       "term": "scarab",
       "name": "scarab",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -24991,7 +27018,7 @@
       "term": "serpent",
       "name": "serpent",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -25267,7 +27294,7 @@
       "term": "sunflower",
       "name": "sunflower",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -25457,7 +27484,7 @@
       "term": "swan",
       "name": "swan",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -25723,7 +27750,7 @@
       "term": "thistle",
       "name": "thistle",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -25897,24 +27924,14 @@
           ]
         },
         {
-          "term": "dragon",
+          "term": "motif_flying_buttress",
           "vocabulary": "spirituality",
-          "score": 0.406133719,
+          "score": 0.4710735852,
           "norms": [
             1.2083045974,
-            1.7117242769
+            1.3527749258
           ],
           "shared_facets": [
-            {
-              "facet": "protection",
-              "left": 0.7,
-              "right": 0.6,
-              "left_class": "axis",
-              "right_class": "axis",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.42
-            },
             {
               "facet": "strength",
               "left": 0.6,
@@ -25924,6 +27941,16 @@
               "left_weight": 1,
               "right_weight": 1,
               "contribution": 0.42
+            },
+            {
+              "facet": "protection",
+              "left": 0.7,
+              "right": 0.5,
+              "left_class": "axis",
+              "right_class": "axis",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.35
             }
           ]
         }
@@ -25933,7 +27960,7 @@
       "term": "thor",
       "name": "thor",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 7,
       "facets": {
@@ -26257,7 +28284,7 @@
       "term": "triquetra",
       "name": "triquetra",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -26513,7 +28540,7 @@
       "term": "tulip",
       "name": "tulip",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 3,
       "facets": {
@@ -26725,7 +28752,7 @@
       "term": "turtle",
       "name": "turtle",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -26901,7 +28928,7 @@
       "term": "valknut",
       "name": "valknut",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 5,
       "facets": {
@@ -27169,7 +29196,7 @@
       "term": "violet",
       "name": "violet",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -27419,7 +29446,7 @@
       "term": "wheat",
       "name": "wheat",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 4,
       "facets": {
@@ -27486,6 +29513,27 @@
               "left_weight": 1,
               "right_weight": 1,
               "contribution": 0.35
+            }
+          ]
+        },
+        {
+          "term": "motif_crocket",
+          "vocabulary": "spirituality",
+          "score": 0.3713906764,
+          "norms": [
+            1.3190905958,
+            1.2247448714
+          ],
+          "shared_facets": [
+            {
+              "facet": "leaves",
+              "left": 0.6,
+              "right": 1,
+              "left_class": "feature",
+              "right_class": "feature",
+              "left_weight": 1,
+              "right_weight": 1,
+              "contribution": 0.6
             }
           ]
         },
@@ -27561,27 +29609,6 @@
               "contribution": 0.6
             }
           ]
-        },
-        {
-          "term": "fern",
-          "vocabulary": "spirituality",
-          "score": 0.3232540919,
-          "norms": [
-            1.3190905958,
-            1.4071247279
-          ],
-          "shared_facets": [
-            {
-              "facet": "leaves",
-              "left": 0.6,
-              "right": 1,
-              "left_class": "feature",
-              "right_class": "feature",
-              "left_weight": 1,
-              "right_weight": 1,
-              "contribution": 0.6
-            }
-          ]
         }
       ]
     },
@@ -27589,7 +29616,7 @@
       "term": "wolf",
       "name": "wolf",
       "vocabulary": "spirituality",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "updated": "2026-12-26",
       "facet_count": 6,
       "facets": {
@@ -27872,10 +29899,17 @@
     {
       "term": "art_deco",
       "target": "mid_century_modernist",
-      "status": "confirmed",
+      "status": "drift",
       "target_score": 0.116656161,
-      "rank": 4,
-      "in_top_k": true
+      "rank": 7,
+      "in_top_k": false,
+      "computed_neighbors": [
+        "egyptian_revival",
+        "motif_reticulated_tracery",
+        "georgian",
+        "motif_fan_vault",
+        "motif_sunburst"
+      ]
     },
     {
       "term": "art_deco",
@@ -27988,15 +30022,15 @@
     }
   ],
   "summary": {
-    "term_count": 146,
+    "term_count": 155,
     "by_vocabulary": {
       "style-vocabulary": 13,
       "symbol": 44,
       "wear-context": 4,
-      "spirituality": 85
+      "spirituality": 94
     },
-    "neighbor_edge_count": 604,
-    "scored_pair_count": 2243,
+    "neighbor_edge_count": 649,
+    "scored_pair_count": 2607,
     "empty_neighborhoods": [
       "metal_platinum",
       "tarot_fool",
@@ -28022,8 +30056,8 @@
       "ceremony_commitment"
     ],
     "confusable_edge_count": 19,
-    "confusable_confirmed": 16,
-    "confusable_drift": 3,
+    "confusable_confirmed": 15,
+    "confusable_drift": 4,
     "confusable_unknown_targets": 0,
     "top_k": 5,
     "min_score": 0

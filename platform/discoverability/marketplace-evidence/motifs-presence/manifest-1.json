@@ -115,5 +115,71 @@
   "n": 30,
   "attr_shape": "<class 'NoneType'>",
   "attr_sample": "None"
+ },
+ "gothic necklace": {
+  "n": 30,
+  "title_hits": {
+   "gothic": 30,
+   "cathedral": 0,
+   "arch": 0,
+   "tracery": 0,
+   "lancet": 0,
+   "ogee": 0
+  }
+ },
+ "cathedral necklace": {
+  "n": 30,
+  "title_hits": {
+   "gothic": 3,
+   "cathedral": 0,
+   "arch": 0,
+   "tracery": 0,
+   "lancet": 0,
+   "ogee": 0
+  }
+ },
+ "pointed arch necklace": {
+  "n": 30,
+  "title_hits": {
+   "gothic": 0,
+   "cathedral": 0,
+   "arch": 12,
+   "tracery": 0,
+   "lancet": 0,
+   "ogee": 0
+  }
+ },
+ "lancet necklace": {
+  "n": 30,
+  "title_hits": {
+   "gothic": 0,
+   "cathedral": 0,
+   "arch": 0,
+   "tracery": 0,
+   "lancet": 0,
+   "ogee": 0
+  }
+ },
+ "ogee necklace": {
+  "n": 30,
+  "title_hits": {
+   "gothic": 0,
+   "cathedral": 0,
+   "arch": 0,
+   "tracery": 0,
+   "lancet": 0,
+   "ogee": 1
+  }
+ },
+ "tracery necklace": {
+  "n": 30,
+  "title_hits": {
+   "gothic": 1,
+   "cathedral": 0,
+   "arch": 0,
+   "tracery": 3,
+   "lancet": 0,
+   "ogee": 0
+  }
  }
 }
