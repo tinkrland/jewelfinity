@@ -1,0 +1,30 @@
+{
+ "run": "qmf-2026-12-26",
+ "queries": {
+  "gothic-architecture-jewelry": {
+   "query": "gothic architecture jewelry tracery rose window motif meaning gothic revival",
+   "n": 5,
+   "sha256": "4e5ec32748735d80a6fe678e7369e2ef0c47fecbfeeaeb2cb0556fb8b34f65d1"
+  },
+  "heraldic-ornament": {
+   "query": "fleur de lis trefoil quatrefoil acanthus symbolism jewelry meaning",
+   "n": 5,
+   "sha256": "bd62bbd37d6881fe6f736cbf675f1d4bc1d69d29430a3671be195bd717a73326"
+  },
+  "wrought-iron-patterns": {
+   "query": "wrought iron railing patterns scrollwork volute c-scroll s-scroll design history",
+   "n": 5,
+   "sha256": "282b4512118be4f661ca015b3840394d42e806d0b6e6278871a00539dc7efe30"
+  },
+  "esoteric-motifs": {
+   "query": "ouroboros pentagram mandala unalome chai symbol meaning jewelry",
+   "n": 5,
+   "sha256": "f47f25040080717ff7c314193582e4a19510157e83cfc835712d8dddac700463"
+  },
+  "jewelry-leitmotifs": {
+   "query": "key anchor infinity sunburst horseshoe crown jewelry symbolism meaning",
+   "n": 5,
+   "sha256": "644bd7934c3eafd7bf3b5256530dc11740c853e84c339c629dedecf7d5255b70"
+  }
+ }
+}

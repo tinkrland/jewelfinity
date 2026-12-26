@@ -1,0 +1,119 @@
+{
+ "gothic tracery necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "Petite Gothic Necklace",
+   "Old English Chunky Gothic Lettering Necklace"
+  ]
+ },
+ "rose window necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "Carved Rose Victorian Frame Necklace",
+   "Rose Des Vents Necklace"
+  ]
+ },
+ "fleur de lis necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "Fleur de Lis Necklace",
+   "Fleur De Lis Necklace"
+  ]
+ },
+ "trefoil necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "18K Yellow Gold Diamond Trefoil Necklace",
+   "Trefoil Cross Pendant Necklace"
+  ]
+ },
+ "acanthus necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "Lunar Moth Pendant Necklace",
+   "The Acanthus Pin"
+  ]
+ },
+ "ouroboros necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "Sunkissed Sterling Ouroboros Snake Necklace",
+   "Snake Ouroboros Pendant Necklace For Renewal Sterling Silver"
+  ]
+ },
+ "pentagram necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "SISGEM Pentagram Necklace Sterling Silver Wiccan Tetragrammaton Pentacle Necklace Gift for Women",
+   "Pentagram Pentacle Necklace Sterling Silver Pentagram Pentacle Moonstone Pendant"
+  ]
+ },
+ "mandala necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "Stainless Steel Silver Mandala Necklace",
+   "Mandala Necklace"
+  ]
+ },
+ "unalome necklace": {
+  "n": 30,
+  "patterns": {},
+  "sample": [
+   "Love Yourself Unalome Necklace -Gold -",
+   "Sterling Silver Necklace With Horn Hand Pendant"
+  ]
+ },
+ "chai necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ },
+ "infinity necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ },
+ "key necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ },
+ "anchor necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ },
+ "sunburst necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ },
+ "horseshoe necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ },
+ "crown necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ },
+ "gargoyle necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ },
+ "scrollwork railing necklace": {
+  "n": 30,
+  "attr_shape": "<class 'NoneType'>",
+  "attr_sample": "None"
+ }
+}

@@ -16,7 +16,7 @@ engine only computes.
 signal volume exists. it is a structural prior computed from the governed
 vocabulary alone, over the union of all three vocabularies: the 13 styles,
 the 44 symbols, the 4 wear contexts and the 26 spirituality terms
-(owner-authorized 2026-12-24), 87 terms total. later, real
+(owner-authorized 2026-12-24), 146 terms total. later, real
 co-occurrence counts blend with this prior deterministically. it seeds the
 authored affinity corpus without authoring corpus profiles yet: that stays
 an open item in the spec.
@@ -178,7 +178,7 @@ and it is honest: a moon-card pendant is a moon pendant). the 17
 other cards carry empty facet vectors: phrase/detection structure
 and evidence anchors, not padded facets.
 
-table: 126 terms, 501 edges, 536 checks pass. celestial-dreamer's
+table: 146 terms, 501 edges, 536 checks pass. celestial-dreamer's
 pinned top-5 now leads with tarot_moon 0.626, tarot_star 0.305 -
 the profile reads as "moon pendant buyer" through the tarot layer.
 sims unchanged (rates 0.0513 / 0 / 0 / 0.125): tarot phrases on

@@ -79,3 +79,14 @@ serpent and butterfly are now authored fauna terms (with the full botany
 expansion); the fauna arm itself covers the animal-motif register. still
 open: y2k, pearl, charm, initial, angel number, omamori, numerology,
 evil eye (creator register), birth flowers (calendar-fact layer).
+
+## motif arm authored (2026-12-26, v0.3.0)
+
+owner: 'do other symbol motifs / leitmotifs. sometimes gothic
+architecture railing patterns.' 20 cited motif terms now in the
+spirituality vertical: gothic tracery, rose window, fleur de lis,
+trefoil, quatrefoil, acanthus, arabesque, wrought iron scroll (the
+railing case), gargoyle, crown, ouroboros, pentagram, mandala, unalome,
+chai, infinity, key, anchor, sunburst, horseshoe. note: railing scroll
+reaches metal_iron + acanthus/arabesque via the scrollwork facet but not
+the gothic style term (its facet vector is too diffuse for top_k=5).
