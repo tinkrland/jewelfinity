@@ -1,0 +1,35 @@
+{
+ "run": "qbf-2026-12-26",
+ "queries": {
+  "flower-symbolism": {
+   "query": "flower symbolism meanings lily tulip daisy violet forget me not peony sunflower iris symbolic meaning",
+   "n": 5,
+   "sha256": "3a1b5ee763df15af4674f72955899c6bbf791ed6eb5a66169b7aba359aadc17f"
+  },
+  "language-of-flowers": {
+   "query": "language of flowers victorian floriography jewelry history botanical jewelry trend",
+   "n": 5,
+   "sha256": "90195f99451b9274261d8e3ade8735483b0e33487654842f47de8b254cf5f818"
+  },
+  "sacred-animals-greek": {
+   "query": "sacred animals of greek gods dove aphrodite owl athena deer artemis swan zeus peacock hera",
+   "n": 5,
+   "sha256": "5f88635f5d6cc8b940e6be8ffa9613c6bf3de7144f7e97f35286a57be14b8377"
+  },
+  "norse-animals": {
+   "query": "norse mythology animals ravens huginn muninn wolves geri freki horse sleipnir boar symbolism",
+   "n": 5,
+   "sha256": "71cb96d1c6a97843d48311d6676c03c9d8416540b602fef69f66c50436e03cef"
+  },
+  "animal-jewelry-symbolism": {
+   "query": "animal symbolism jewelry butterfly transformation bee turtle koi crane phoenix dragon meaning",
+   "n": 5,
+   "sha256": "640e1fb9e33b24ab8d3b5643c3a22f5838f9680929c07e90d94b11b3d87ad715"
+  },
+  "botanical-jewelry-market": {
+   "query": "botanical jewelry trend leaf fern ivy maple leaf necklace flower charm 2025 2026 market",
+   "n": 5,
+   "sha256": "7c2e90dbc70cb7065f7c3aec3ea9f583a3683567c2fcdf891350f320eb7ba7ec"
+  }
+ }
+}

@@ -178,7 +178,7 @@ and it is honest: a moon-card pendant is a moon pendant). the 17
 other cards carry empty facet vectors: phrase/detection structure
 and evidence anchors, not padded facets.
 
-table: 61 terms, 171 edges, 273 checks pass. celestial-dreamer's
+table: 126 terms, 501 edges, 536 checks pass. celestial-dreamer's
 pinned top-5 now leads with tarot_moon 0.626, tarot_star 0.305 -
 the profile reads as "moon pendant buyer" through the tarot layer.
 sims unchanged (rates 0.0513 / 0 / 0 / 0.125): tarot phrases on

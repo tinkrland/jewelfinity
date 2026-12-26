@@ -97,6 +97,17 @@ enforced in suggest.mjs:
 - axes inside a vertical stay separate too: softness, rage and motherhood
   are distinct axes, never collapsed into one femininity scalar.
 
+## the spirituality vertical arms (v0.2.0, 2026-12-26)
+
+deities 12, amulets 9, plants 24, animals 20. botany expanded (lily, tulip,
+daisy, sunflower, forget-me-not, violet, iris, peony, cherry blossom, fern,
+ivy, maple, thistle, poppy, lavender, eucalyptus, wheat) and the fauna arm
+added (dove, swan, owl, deer, serpent, butterfly, bee, raven, wolf, horse,
+lion, turtle, koi, crane, rabbit, dragonfly, phoenix, peacock, dragon,
+hummingbird) - each cited from querit run qbf-2026-12-26, presence measured
+at channel3 run c3bf-2026-12-26 (28/28 families stocked 30/30). new axes:
+fidelity, grace, transformation, freedom, prosperity, endurance, longevity.
+
 ## gates and policies (hold for every family)
 
 - solimet v3 title gate on all corpus work (stone-free).

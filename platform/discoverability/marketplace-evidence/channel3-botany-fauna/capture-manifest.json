@@ -1,0 +1,285 @@
+{
+ "run": "c3bf-2026-12-26",
+ "searches": {
+  "dove": {
+   "query": "dove necklace",
+   "n": 30,
+   "sha256": "59006583d8513529a090666bd717d3dae91ebdd9d37000b7d1b12b9fa29d5765",
+   "top_patterns": {
+    "Birds": 9,
+    "Solid": 5,
+    "Texture": 2
+   }
+  },
+  "swan": {
+   "query": "swan necklace",
+   "n": 30,
+   "sha256": "ee806826412ace5605794b67f5d06c2ad6f95a69941542d5de1b9aa299f29020",
+   "top_patterns": {
+    "Animal": 8,
+    "Solid": 2,
+    "Graphic": 1
+   }
+  },
+  "owl": {
+   "query": "owl necklace",
+   "n": 30,
+   "sha256": "3b69b9f7460279726bb9453d6c0f0a566abe41280187e694b59796db37387e69",
+   "top_patterns": {
+    "Animal": 21,
+    "Organic": 3,
+    "Birds": 1
+   }
+  },
+  "deer": {
+   "query": "deer necklace",
+   "n": 30,
+   "sha256": "4e3649547f3984facbe97dd13a33d5f805d6614002898f1c37894b8f46362f10",
+   "top_patterns": {
+    "Animal": 21,
+    "Solid": 3,
+    "Organic": 2
+   }
+  },
+  "serpent": {
+   "query": "snake necklace",
+   "n": 30,
+   "sha256": "50efdfaafb030e32a390a1df2a00f32b575ae1c3671988db379d384787500f9b",
+   "top_patterns": {
+    "Animal": 14,
+    "Scale": 8,
+    "Herringbone": 4
+   }
+  },
+  "bee": {
+   "query": "bee necklace",
+   "n": 30,
+   "sha256": "d6e815fb1b222d199859f85d3da6b630fa51cbf3ed5d63cc2f9a847fe4889458",
+   "top_patterns": {
+    "Animal": 15,
+    "Organic": 2,
+    "Geometric": 2
+   }
+  },
+  "raven": {
+   "query": "raven necklace",
+   "n": 30,
+   "sha256": "1f7850456abd80aea59dd01415d63bad7ef57b83d0cc6ce9152560b89f7fdf37",
+   "top_patterns": {
+    "Animal": 9,
+    "Solid": 3,
+    "Birds": 3
+   }
+  },
+  "wolf": {
+   "query": "wolf necklace",
+   "n": 30,
+   "sha256": "9fb1dc48bdd4f35d6f60f9be82fb926e263bd6e33182aec079171b5fced7533b",
+   "top_patterns": {
+    "Animal": 18,
+    "Texture": 7,
+    "Solid": 4
+   }
+  },
+  "horse": {
+   "query": "horse necklace",
+   "n": 30,
+   "sha256": "8a6afb6469601e9bc4faf468e8152d528af2c4ea54b1e947fc839b48cf98e65e",
+   "top_patterns": {
+    "Animal": 19,
+    "Solid": 6,
+    "Stars": 2
+   }
+  },
+  "lion": {
+   "query": "lion necklace",
+   "n": 30,
+   "sha256": "109b50dd93b68f763f021cc4476f7d4dc96ccb8398f043be83087882ad6c211e",
+   "top_patterns": {
+    "Animal": 23,
+    "Organic": 2,
+    "Geometric": 2
+   }
+  },
+  "turtle": {
+   "query": "turtle necklace",
+   "n": 30,
+   "sha256": "7e8c42b156d85bd8de4b2ecdb280e27db4cf7e0505ea645cafd80e0f7b3a6520",
+   "top_patterns": {
+    "Animal": 16,
+    "Texture": 3,
+    "Solid": 3
+   }
+  },
+  "koi": {
+   "query": "koi fish necklace",
+   "n": 30,
+   "sha256": "9669239a1525da6e3a4ea698187916b0f3b5539090a3dc7adbce6fa0777d9042",
+   "top_patterns": {
+    "Animal": 20,
+    "Solid": 4,
+    "Organic": 2
+   }
+  },
+  "crane": {
+   "query": "crane necklace",
+   "n": 30,
+   "sha256": "2060baab5fbbecd0b5b31ffd37cee30e354f3322b9bd3b7e02481702fda6ca62",
+   "top_patterns": {
+    "Animal": 11,
+    "Birds": 8,
+    "Solid": 5
+   }
+  },
+  "rabbit": {
+   "query": "rabbit necklace",
+   "n": 30,
+   "sha256": "5378078b5cf7be504890efed2a01c6b5ce357bf1589c4256cd53ed566aa3d293",
+   "top_patterns": {
+    "Animal": 20,
+    "Solid": 3,
+    "Texture": 2
+   }
+  },
+  "dragonfly": {
+   "query": "dragonfly necklace",
+   "n": 30,
+   "sha256": "39e4f2f9195a4cc0973ea8b1173f3e887fa4877805e0e38797fd1907ce79737d",
+   "top_patterns": {
+    "Animal": 13,
+    "Organic": 4,
+    "Texture": 3
+   }
+  },
+  "phoenix": {
+   "query": "phoenix necklace",
+   "n": 30,
+   "sha256": "e4b7fe93f41fce04fecab6bb96f94f639d084e8bef50df74fdc72c5f465e5869",
+   "top_patterns": {
+    "Animal": 11,
+    "Solid": 7,
+    "Birds": 4
+   }
+  },
+  "peacock": {
+   "query": "peacock necklace",
+   "n": 30,
+   "sha256": "26d0255d04f3e3f36de0f24963b498170de556dedeb7484fda7d626d9798f913",
+   "top_patterns": {
+    "Animal": 14,
+    "Solid": 6,
+    "Organic": 3
+   }
+  },
+  "dragon": {
+   "query": "dragon necklace",
+   "n": 30,
+   "sha256": "40d4d816c310175aade3fe15aa99ece1766ac83a1f5e1ec857e0d5e45568e91d",
+   "top_patterns": {
+    "Animal": 18,
+    "Solid": 2,
+    "Diamond": 1
+   }
+  },
+  "lily": {
+   "query": "lily necklace",
+   "n": 30,
+   "sha256": "346d9563d2722c86d30b956fc0b0a9e4adfd6661d7f252f4786f330e88a8e3e2",
+   "top_patterns": {
+    "Floral": 14,
+    "Solid": 5,
+    "Stars": 2
+   }
+  },
+  "tulip": {
+   "query": "tulip necklace",
+   "n": 30,
+   "sha256": "4f0c12243ad5bc0be88603c70fbfa317f216e117bcfd59edca2bf6a7868b4aec",
+   "top_patterns": {
+    "Floral": 20,
+    "Solid": 3,
+    "Leaves": 2
+   }
+  },
+  "daisy": {
+   "query": "daisy necklace",
+   "n": 30,
+   "sha256": "711443d1ca0443fa35120788da975c64bdb703e66e42d85ec746083976dd1216",
+   "top_patterns": {
+    "Floral": 29,
+    "Solid": 1,
+    "Dots": 1
+   }
+  },
+  "sunflower": {
+   "query": "sunflower necklace",
+   "n": 30,
+   "sha256": "8d4e7d41c30a6444ea3cc051a387a14f32db3a4d3cade96ce9ff9cf4915ade54",
+   "top_patterns": {
+    "Floral": 26,
+    "Texture": 2,
+    "Solid": 2
+   }
+  },
+  "peony": {
+   "query": "peony necklace",
+   "n": 30,
+   "sha256": "d34080ae008339eaf2be96e1cdb06184b4841993e78b26e3710fb58298d2a53b",
+   "top_patterns": {
+    "Floral": 21,
+    "Solid": 4,
+    "Abstract": 1
+   }
+  },
+  "fern": {
+   "query": "fern necklace",
+   "n": 30,
+   "sha256": "a8a9da61ac7eb48a1b4b140609dc0264c24e81403ab8a5671c987cad734f9de2",
+   "top_patterns": {
+    "Leaves": 12,
+    "Organic": 5,
+    "Floral": 3
+   }
+  },
+  "ivy": {
+   "query": "ivy leaf necklace",
+   "n": 30,
+   "sha256": "64a30a44145554ddbf34456f12b443a9e092ab2209ff08b16c73350f05afced0",
+   "top_patterns": {
+    "Leaves": 14,
+    "Floral": 5,
+    "Texture": 4
+   }
+  },
+  "maple": {
+   "query": "maple leaf necklace",
+   "n": 30,
+   "sha256": "12ec1f2d499a436d0a8087703dcd1cd1b81aa1026bb9e0dcc91eab78f187e429",
+   "top_patterns": {
+    "Leaves": 15,
+    "Floral": 5,
+    "Logo": 4
+   }
+  },
+  "forget_me_not": {
+   "query": "forget me not necklace",
+   "n": 30,
+   "sha256": "b9f4a0f18264b82fbd82f8294aa39ecb9bf131669f537c1b9a7dfdbb1f772d0e",
+   "top_patterns": {
+    "Floral": 26,
+    "Graphic": 2,
+    "Geometric": 1
+   }
+  },
+  "cherry_blossom": {
+   "query": "cherry blossom necklace",
+   "n": 30,
+   "sha256": "2759fcc7a8951274222551b642c1dfc3c072c97c76dbe4c7a44a980eaa3b8434",
+   "top_patterns": {
+    "Floral": 18,
+    "Organic": 3,
+    "Leaves": 2
+   }
+  }
+ }
+}

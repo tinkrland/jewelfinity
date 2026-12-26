@@ -72,3 +72,10 @@ amuletic arm. karma & luck also merchandises angel numbers, numerology and
 omamori. NEW candidates from the storefront taxonomy: omamori (japanese
 protective amulet), numerology axis. solimet gate gap flagged: labradorite,
 hematite pass v3 as clean.
+
+## resolved 2026-12-26 (v0.2.0)
+
+serpent and butterfly are now authored fauna terms (with the full botany
+expansion); the fauna arm itself covers the animal-motif register. still
+open: y2k, pearl, charm, initial, angel number, omamori, numerology,
+evil eye (creator register), birth flowers (calendar-fact layer).
